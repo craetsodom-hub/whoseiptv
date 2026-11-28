@@ -83,3 +83,11 @@ test('a Canadian hockey package cannot be applied to games outside its stated en
     ]
   )
 })
+
+test('US Serie A prices require a current matching store price for each named plan',async()=>{
+  const {addUsStorePlans}=await import('../scripts/catalog/local-plans.mjs')
+  const b=batch('serie-a',[{country:'US',name:'Paramount+',type:'service',destinationId:'paramount-us'}])
+  const rights='Paramount+ Essential plan ($8.99/month or $89.99/year) or Paramount+ Premium plan ($13.99/month or $139.99/year) will get you full access to all Serie A matches.'
+  addUsStorePlans(b,'In-App Purchases Yes Paramount+ Essential $9.99 Paramount+ Premium $13.99 Learn More',rights,{})
+  assert.deepEqual(b.offers.map(o=>[o.plan,o.amountMinor,o.billingPeriod]),[['Paramount+ Premium',1399,'month']])
+})

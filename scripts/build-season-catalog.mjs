@@ -14,7 +14,7 @@ import {
   premierLeague, premierLeagueConflicts, resolvePremierLeagueConflict, sportsEntitlementsUrl, sportsPricingUrl
 } from './catalog/sources.mjs'
 
-import { localPlanSources, addFrenchPlans, addUnlimitedPlans, addCanadianHockeyPlans, addFreeBundesliga, bundesligaFreeSource } from './catalog/local-plans.mjs'
+import { usSubscriptionPages, addUsStorePlans, localPlanSources, addFrenchPlans, addUnlimitedPlans, addCanadianHockeyPlans, addFreeBundesliga, bundesligaFreeSource } from './catalog/local-plans.mjs'
 import { addClassicAirings, classicAnnouncement, loadMlbSeason, loadNflSeason } from './catalog/us-leagues.mjs'
 import { addLaLigaViewing, addStanViewing, footballViewing, addMlsViewing, appleMlsPage, mlsMarkets } from './catalog/european-broadcasts.mjs'
 import { domesticLeagues, europeanCups, loadDomesticLeague, loadEuropeanCup } from './catalog/european-leagues.mjs'
@@ -290,6 +290,13 @@ if (!timesOnly) {
     addFrenchPlans(batch, frenchPlans, verificationTimes())
     addUnlimitedPlans(batch, espnPrices, unlimited, footballViewing.espnPrice, verificationTimes())
     if (batch.competitions[0].id === 'nhl') addCanadianHockeyPlans(batch, canadianHockey, verificationTimes())
+  }
+  const [serieRights, paramountStore, peacockStore] = await Promise.all(
+    [usSubscriptionPages.serieA, usSubscriptionPages.paramountStore, usSubscriptionPages.peacockStore].map(optionalPage))
+  for (const batch of expanded) {
+    const id = batch.competitions[0].id
+    if (id === 'serie-a') addUsStorePlans(batch, paramountStore, serieRights, verificationTimes())
+    if (id === 'nba') addUsStorePlans(batch, peacockStore, '', verificationTimes())
   }
   const bundesliga = expanded.find(batch => batch.competitions[0].id === 'bundesliga')
   if (bundesliga) addFreeBundesliga(bundesliga, await optionalPage(bundesligaFreeSource), verificationTimes())

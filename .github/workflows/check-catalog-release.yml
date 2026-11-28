@@ -48,7 +48,7 @@ jobs:
             (.counts | to_entries[] | "| " + .key + " | " + (.value|tostring) + " |"),
             "\n| Outstanding check | Count |\n|---|---:|",
             (.issues | to_entries[] | "| " + .key + " | " + (.value.count|tostring) + " |")
-          ' "$report" >> "$GITHUB_STEP_SUMMARY"
+          ' "$report" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Save the dated audit
         uses: actions/upload-artifact@v4
         with:
