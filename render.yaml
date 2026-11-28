@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: whoseiptv-sports-api
+    runtime: docker
+    plan: starter
+    numInstances: 1
+    healthCheckPath: /livez
+    autoDeployTrigger: commit
+    disk:
+      name: catalog
+      mountPath: /var/lib/whoseiptv
+      sizeGB: 1
+    envVars:
+      - key: CATALOG_TOKEN
+        generateValue: true
+      - key: CATALOG_WORLDWIDE
+        value: "1"
+      - key: CATALOG_REFRESH_MINUTES
+        value: "180"

@@ -1,0 +1,58 @@
+name: Check worldwide sales readiness
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4,16 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/check-catalog-release.yml'
+      - 'scripts/catalog/**'
+      - 'scripts/build-season-catalog.mjs'
+      - 'scripts/audit-season-catalog.mjs'
+      - 'config/official-event-broadcasters.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: worldwide-catalog-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Build full catalog with broadcaster prices
+        run: npm run catalog:build -- "$RUNNER_TEMP/catalog.json"
+      - name: Check release and summarize verified coverage
+        shell: bash
+        run: |
+          report="$RUNNER_TEMP/worldwide-release.json"
+          if ! node scripts/audit-season-catalog.mjs "$RUNNER_TEMP/catalog.json" --worldwide > "$report"; then
+            jq -e '.worldwide == true and .ready == false and (.issues | length > 0)' "$report" > /dev/null
+          fi
+          jq -r '
+            "## Worldwide sales readiness\n",
+            (if .ready then "Worldwide catalog checks passed." else "Sales are blocked pending complete coverage." end),
+            "\nChecked at " + .checkedAt,
+            "\n| Coverage | Count |\n|---|---:|",
+            (.counts | to_entries[] | "| " + .key + " | " + (.value|tostring) + " |"),
+            "\n| Outstanding check | Count |\n|---|---:|",
+            (.issues | to_entries[] | "| " + .key + " | " + (.value.count|tostring) + " |")
+          ' "$report" >> "$GITHUB_STEP_SUMMARY"
+      - name: Save the dated audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: worldwide-release
+          path: ${{ runner.temp }}/worldwide-release.json
+          if-no-files-found: error
+          retention-days: 30

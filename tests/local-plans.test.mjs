@@ -1,0 +1,85 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import {
+  addFreeBundesliga,
+  addFrenchPlans,
+  addUnlimitedPlans,
+  addCanadianHockeyPlans
+} from '../scripts/catalog/local-plans.mjs'
+
+const batch = (id, broadcasts) => ({
+  competitions: [{ id }],
+  seasons: [{ markets: [] }],
+  fixtures: [{ id: 'game', startStatus: 'scheduled', broadcasts }]
+})
+test('French prices are per-market and keep the 12-month commitment visible', () => {
+  const b = batch('laliga', [])
+  const page =
+    'Saison sportive 2026/2027 DAZN L’intégralité de la Serie A, la Coppa Italia et la Supercoppa en exclusivité 100% de LALIGA Prix (Euros) DAZN Prix avec engagement de 12 mois : 10.99€/mois (engagement) Prix sans engagement: 15.99€/mois Abonnements et plans précédents'
+  addFrenchPlans(b, page.replace('2026/2027', '2025/2026'), {})
+  assert.equal(b.offers, undefined)
+  addFrenchPlans(b, page, {})
+  assert.deepEqual(
+    b.offers.map((o) => [o.country, o.amountMinor]),
+    [
+      ['FR', 1599],
+      ['FR', 1099]
+    ]
+  )
+  assert.match(b.offers[1].terms, /12-month/)
+})
+test('US plan covers only explicitly listed networks in the same market', () => {
+  const b = batch('nba', [
+    { name: 'ESPN', country: 'US', type: 'channel', destinationId: 'us1' },
+    { name: 'ESPN', country: 'CA', type: 'channel', destinationId: 'ca1' },
+    { name: 'ABC', country: 'US', type: 'channel', destinationId: 'us2' }
+  ])
+  addUnlimitedPlans(
+    b,
+    'ESPN Unlimited Monthly Subscription $31.99/Month',
+    'ESPN Unlimited plan subscribers have access to all ESPN networks and ESPN+. This plan includes ESPN, ESPN2, and ESPN on ABC.',
+    'https://example.org',
+    {}
+  )
+  assert.deepEqual(b.offers[0].destinationIds, ['us1'])
+  assert.equal(b.offers[0].amountMinor, 3199)
+})
+test('free Bundesliga broadcasts require both Fandango listings and season evidence', () => {
+  const b = batch('bundesliga', [
+    { country: 'US', name: 'Fandango', type: 'service', destinationId: 'fandango-us' }
+  ])
+  b.fixtures.push({
+    id: 'other',
+    broadcasts: [{ country: 'US', name: 'USA Network', type: 'channel', destinationId: 'usa' }]
+  })
+  addFreeBundesliga(
+    b,
+    'upcoming 2026/27 season with matches on USA Network each season with all other matches available to stream for free on Fandango',
+    {}
+  )
+  assert.deepEqual(
+    b.offers.map((o) => [o.amountMinor, o.billingPeriod, o.fixtureIds]),
+    [[0, 'free', ['game']]]
+  )
+})
+test('a Canadian hockey package cannot be applied to games outside its stated entitlement', () => {
+  const b = batch('nhl', [{ country: 'CA', name: 'SN+', type: 'service', destinationId: 'sn-plus' }])
+  b.organizations = [
+    { id: 'a', country: 'US' },
+    { id: 'b', country: 'CA' }
+  ]
+  b.fixtures[0].participants = [{ organizationId: 'a' }, { organizationId: 'b' }]
+  const page =
+    'Everything in STANDARD including All US vs US matchups monthly Choose Plan $44.99 Per month Annual Choose Plan SAVE 37% $344.99 Per year'
+  addCanadianHockeyPlans(b, page, {})
+  assert.equal(b.offers, undefined)
+  b.organizations[1].country = 'US'
+  addCanadianHockeyPlans(b, page, {})
+  assert.deepEqual(
+    b.offers.map((o) => [o.amountMinor, o.fixtureIds]),
+    [
+      [4499, ['game']],
+      [34499, ['game']]
+    ]
+  )
+})
