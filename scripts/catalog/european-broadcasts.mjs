@@ -12,7 +12,7 @@ export const footballViewing = {
   stan: (id) => 'https://www.stan.com.au/watch/sport/football/' + id
 }
 
-function words(html) {
+export function words(html) {
   return html
     .replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
     .replace(/<[^>]+>/g, ' ')

@@ -14,6 +14,7 @@ import {
   premierLeague, premierLeagueConflicts, resolvePremierLeagueConflict, sportsEntitlementsUrl, sportsPricingUrl
 } from './catalog/sources.mjs'
 
+import { localPlanSources, addFrenchPlans, addUnlimitedPlans, addCanadianHockeyPlans, addFreeBundesliga, bundesligaFreeSource } from './catalog/local-plans.mjs'
 import { addClassicAirings, classicAnnouncement, loadMlbSeason, loadNflSeason } from './catalog/us-leagues.mjs'
 import { addLaLigaViewing, addStanViewing, footballViewing, addMlsViewing, appleMlsPage, mlsMarkets } from './catalog/european-broadcasts.mjs'
 import { domesticLeagues, europeanCups, loadDomesticLeague, loadEuropeanCup } from './catalog/european-leagues.mjs'
@@ -277,12 +278,21 @@ if (!timesOnly) {
     const pages = await Promise.all(Object.keys(mlsMarkets).map(async country => [country, await optionalPage(appleMlsPage(country))]))
     for (const [country, html] of pages) addMlsViewing(mls, country, html, verificationTimes())
   }
+  const [espnPrices, unlimited, frenchPlans, canadianHockey] = await Promise.all(
+    [footballViewing.espnPrice, localPlanSources.unlimited, localPlanSources.france, localPlanSources.canada].map(optionalPage))
   const laliga = batches.find(b => b.competitions.some(c => c.id === 'laliga'))
   if (laliga) {
-    const keys = ['espnAccess','espnPrice','france','disneyPrice']
+    const keys = ['espnAccess','france','disneyPrice']
     const pages = Object.fromEntries(await Promise.all(keys.map(async k => [k, await optionalPage(footballViewing[k])])))
-    addLaLigaViewing(laliga,pages,verificationTimes())
+    addLaLigaViewing(laliga,{...pages,espnPrice:espnPrices},verificationTimes())
   }
+  for (const batch of [football, racing, ...expanded].filter(Boolean)) {
+    addFrenchPlans(batch, frenchPlans, verificationTimes())
+    addUnlimitedPlans(batch, espnPrices, unlimited, footballViewing.espnPrice, verificationTimes())
+    if (batch.competitions[0].id === 'nhl') addCanadianHockeyPlans(batch, canadianHockey, verificationTimes())
+  }
+  const bundesliga = expanded.find(batch => batch.competitions[0].id === 'bundesliga')
+  if (bundesliga) addFreeBundesliga(bundesliga, await optionalPage(bundesligaFreeSource), verificationTimes())
   const stanPricing = await optionalPage(footballViewing.stanPrice)
   await Promise.all(batches.filter(b => ['premier-league', ...europeanCups.map(c => c.id)].includes(b.competitions[0]?.id)).map(async b => {
     const html = await optionalPage(footballViewing.stan(b.competitions[0].id))

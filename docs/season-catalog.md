@@ -61,6 +61,12 @@ The server runs the audit on startup and on snapshot updates when binding public
 
 ## Deploy the API
 
+The Render Blueprint configures the production service under the name `whoseiptv-sports-api`, an automatically generated access token, a 1 GB persistent disk, and the worldwide release check. The Starter instance and disk incur hosting charges when deployed. The Blueprint opens in the seller’s own Render account. [Deploy the catalog](https://dashboard.render.com/blueprint/new?repo=https://github.com/craetsodom-hub/whoseiptv)
+
+For Apify, the **Prepare private Apify Actor** GitHub workflow uses the authenticated seller’s username to find or create the private `whoseiptv-season-catalog` Actor. Set the repository variable `CATALOG_PUBLIC_URL` to the actual HTTPS origin Render assigned, and add repository secrets `CATALOG_TOKEN` and `APIFY_TOKEN`. The workflow configures the catalog credential as a runtime secret and verifies the built commit. Marketplace publishing and subscription tests use the steps below.
+
+The **Check worldwide sales readiness** workflow builds the full catalog twice a day and saves the dated worldwide audit. Its summary reports whether sales can open. An execution error fails the workflow. An outstanding coverage issue keeps sales blocked.
+
 Use the repository's Docker image on an always-running host with persistent storage. The included Compose file runs one API process, keeps the accepted snapshot on disk and serves HTTPS. Point the API hostname at the host and make ports 80 and 443 available. Set the hostname and at least one credential in the deployment environment.
 
 ```sh

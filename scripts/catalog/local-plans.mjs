@@ -1,0 +1,205 @@
+import { updateMarket } from './european-leagues.mjs'
+import { words } from './european-broadcasts.mjs'
+
+export const localPlanSources = {
+  france: 'https://www.dazn.com/fr-FR/help/articles/16184063399709-abonnements-prix-et-contenu-de-dazn',
+  unlimited:
+    'https://support.espn.com/hc/en-us/articles/40375771733652-What-is-the-available-content-on-ESPN-Unlimited',
+  canada: 'https://www.sportsnetplus.ca/pricing'
+}
+
+const toMinor = (price) => Math.round(Number(price.replace(',', '.')) * 100)
+
+export function addFrenchPlans(batch, html, evidence) {
+  const competition = batch.competitions[0].id
+  const plan = competition === 'ligue-1' ? 'Ligue 1+' : 'DAZN'
+  if (!['laliga', 'serie-a', 'ligue-1'].includes(competition)) return
+  // Isolate the current season. The same help page also lists prior prices.
+  const season = words(html).match(
+    /Saison sportive 2026\/2027\s+(.*?)\s+Abonnements et plans précédents/i
+  )?.[1]
+  if (!season) return
+  const [benefits, prices] = season.split('Prix (Euros)')
+  const rights =
+    competition === 'ligue-1'
+      ? /Ligue 1\+ Toute la Ligue 1 McDonald.s via le service Ligue1\+\. 9 matchs en live/i
+      : /DAZN L.intégralité de la Serie A, la Coppa Italia et la Supercoppa en exclusivité 100% de LALIGA/i
+  if (!rights.test(benefits) || !prices) return
+  // Standalone plan names occur immediately after the previous plan's price or terms.
+  const name = plan.replace('+', '\\+')
+  const block = prices.match(
+    new RegExp(
+      '(?:^|\\)|€)\\s*' +
+        name +
+        ' Prix avec engagement de 12 mois\\s*:\\s*(\\d+[.,]\\d{2})\\s*€/mois[^:]*?Prix sans engagement\\s*:\\s*(\\d+[.,]\\d{2})\\s*€/mois',
+      'i'
+    )
+  )
+  if (!block) return
+  const destinationId = plan === 'DAZN' ? 'dazn-fr' : 'ligue-1-plus-fr'
+  const sourceUrl = localPlanSources.france
+  for (const fixture of batch.fixtures) {
+    if (['cancelled', 'postponed'].includes(fixture.startStatus)) continue
+    if (!fixture.broadcasts.some((b) => b.country === 'FR' && b.destinationId === destinationId)) {
+      fixture.broadcasts.push({
+        ...evidence,
+        country: 'FR',
+        destinationId,
+        name: plan,
+        type: 'service',
+        kind: competition === 'ligue-1' ? 'live' : 'unspecified',
+        airsAt: null,
+        sourceUrl
+      })
+    }
+  }
+  updateMarket(batch, 'FR', sourceUrl, evidence)
+  const offers = (batch.offers ??= [])
+  for (const [suffix, price, terms] of [
+    ['flex', block[2], 'Monthly rolling plan. A 30-day cancellation notice applies.'],
+    ['commitment', block[1], 'Monthly instalment with a minimum 12-month commitment.']
+  ]) {
+    offers.push({
+      ...evidence,
+      id: 'fr-' + competition + '-' + suffix,
+      country: 'FR',
+      currency: 'EUR',
+      provider: 'DAZN',
+      plan,
+      billingPeriod: 'month',
+      amountMinor: toMinor(price),
+      competitionIds: [competition],
+      destinationIds: [destinationId],
+      terms,
+      sourceUrl,
+      entitlementSourceUrl: sourceUrl
+    })
+  }
+}
+
+export function addUnlimitedPlans(batch, pricingHtml, benefitsHtml, pricingUrl, evidence) {
+  const page = words(benefitsHtml)
+  const sourceUrl = localPlanSources.unlimited
+  const included = page.match(/This plan includes ([^.]+)\./i)?.[1]
+  if (!included || !/ESPN Unlimited plan subscribers have access to all ESPN networks and ESPN\+/i.test(page))
+    return
+  const channels = new Set(
+    included
+      .replace(/, and /g, ', ')
+      .split(', ')
+      .map((s) => s.trim())
+  )
+  const competition = batch.competitions[0].id
+  const eligible = new Set()
+  for (const f of batch.fixtures)
+    for (const b of f.broadcasts) {
+      if (b.country === 'US' && ['service', 'channel'].includes(b.type) && channels.has(b.name))
+        eligible.add(b.destinationId)
+    }
+  if (!eligible.size) return
+  for (const [billingPeriod, pattern] of [
+    ['month', /ESPN Unlimited Monthly Subscription \$(\d+\.\d{2})\/Month/i],
+    ['year', /ESPN Unlimited Annual Subscription \$(\d+\.\d{2})\/Year/i]
+  ]) {
+    const price = words(pricingHtml).match(pattern)
+    if (!price) continue
+    const offers = (batch.offers ??= [])
+    offers.push({
+      ...evidence,
+      id: 'us-espn-unlimited-' + competition + '-' + billingPeriod,
+      country: 'US',
+      currency: 'USD',
+      provider: 'ESPN',
+      plan: 'ESPN Unlimited',
+      amountMinor: toMinor(price[1]),
+      billingPeriod,
+      competitionIds: [competition],
+      destinationIds: [...eligible],
+      terms: 'Direct US subscription. Local blackout rules can apply.',
+      sourceUrl: pricingUrl,
+      entitlementSourceUrl: sourceUrl
+    })
+  }
+}
+
+export function addCanadianHockeyPlans(batch, html, evidence) {
+  const page = words(html)
+  const premium = page.match(
+    /Everything in STANDARD.{0,300}All US vs US matchups.{0,280}monthly Choose Plan \$(\d+\.\d{2}) Per month Annual Choose Plan (?:SAVE \d+% )?\$(\d+\.\d{2}) Per year/i
+  )
+  if (!premium) return
+  const countries = new Map(batch.organizations.map((o) => [o.id, o.country]))
+  const destinationIds = new Set(),
+    fixtureIds = []
+  for (const f of batch.fixtures) {
+    if (f.participants.length !== 2 || !f.participants.every((p) => countries.get(p.organizationId) === 'US'))
+      continue
+    const listing = f.broadcasts.find((b) => b.country === 'CA' && b.type === 'service' && b.name === 'SN+')
+    if (listing) {
+      destinationIds.add(listing.destinationId)
+      fixtureIds.push(f.id)
+    }
+  }
+  if (!fixtureIds.length) return
+  const offers = (batch.offers ??= [])
+  for (const [i, billingPeriod] of ['month', 'year'].entries()) {
+    offers.push({
+      ...evidence,
+      id: 'ca-sportsnet-premium-nhl-' + billingPeriod,
+      country: 'CA',
+      currency: 'CAD',
+      provider: 'Sportsnet+',
+      plan: 'Premium',
+      amountMinor: toMinor(premium[i + 1]),
+      billingPeriod,
+      competitionIds: ['nhl'],
+      destinationIds: [...destinationIds],
+      fixtureIds,
+      sourceUrl: localPlanSources.canada,
+      entitlementSourceUrl: localPlanSources.canada,
+      terms: 'Standard Canadian subscription. Regional feed restrictions can apply.'
+    })
+  }
+}
+
+export const bundesligaFreeSource =
+  'https://www.bundesliga.com/en/bundesliga/news/bundesliga-broadens-broadcast-accessibility-for-fans-in-us-with-new-deals-versants-usa-sports-nbcuniversals-telemundo-38268'
+
+export function addFreeBundesliga(batch, html, evidence) {
+  const article = words(html)
+  if (
+    !/upcoming 2026\/27 season/i.test(article) ||
+    !/matches on USA Network each season with all other matches available to stream for free on Fandango/i.test(
+      article
+    )
+  )
+    return
+  const fixtureIds = [],
+    destinationIds = new Set()
+  for (const fixture of batch.fixtures) {
+    const stream = fixture.broadcasts.find(
+      (b) => b.country === 'US' && b.name === 'Fandango' && b.type === 'service'
+    )
+    if (!stream) continue
+    fixtureIds.push(fixture.id)
+    destinationIds.add(stream.destinationId)
+  }
+  if (!fixtureIds.length) return
+  const offers = (batch.offers ??= [])
+  offers.push({
+    ...evidence,
+    id: 'us-bundesliga-fandango-free',
+    provider: 'Fandango',
+    plan: 'Free stream',
+    country: 'US',
+    currency: 'USD',
+    amountMinor: 0,
+    billingPeriod: 'free',
+    competitionIds: ['bundesliga'],
+    destinationIds: [...destinationIds],
+    fixtureIds,
+    sourceUrl: bundesligaFreeSource,
+    entitlementSourceUrl: bundesligaFreeSource,
+    terms: 'US fixtures explicitly listed on Fandango.'
+  })
+}
