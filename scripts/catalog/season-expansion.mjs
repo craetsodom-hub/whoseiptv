@@ -293,7 +293,10 @@ export function parseAshes(fixturesHtml, broadcastsHtml, australiaHtml, evidence
       throw new Error('Incomplete ' + editionName + ' schedule')
     }
     return fixtureBatch({ id: competitionId, name: editionName, sport: 'cricket', kind: 'series',
-      leagueCountry: 'GB', organizerId: ecb.id }, [ecb, ca, england, australia], {
+      leagueCountry: 'GB', organizerId: ecb.id,
+      logo: { kind: 'feed-created',
+        url: 'https://raw.githubusercontent.com/craetsodom-hub/whoseiptv/main/assets/competition-badges/' + seasonId + '.png',
+        sourceUrl: 'https://github.com/craetsodom-hub/whoseiptv/tree/main/assets/competition-badges' } }, [ecb, ca, england, australia], {
       ...evidence, id: seasonId, label: '2027', sourceUrl: ashes.fixtures, startsOn: fixtures[0].date,
       endsOn: fixtures.at(-1).endsOn, markets: markets.map(country => ({
         ...evidence, country, sourceUrl: broadcastSource, expectedListedFixtureIds: fixtures.map(row => row.id)

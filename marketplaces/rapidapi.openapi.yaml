@@ -225,6 +225,7 @@ components:
     Logo:
       type: object
       properties:
+        kind: { type: string, enum: [feed-created], description: Identifies an original badge created by this feed. }
         url: { type: string, format: uri }
         sourceUrl: { type: string, format: uri }
     Organization:
