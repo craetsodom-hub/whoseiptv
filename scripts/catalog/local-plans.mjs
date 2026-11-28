@@ -203,3 +203,49 @@ export function addFreeBundesliga(batch, html, evidence) {
     terms: 'US fixtures explicitly listed on Fandango.'
   })
 }
+
+export const usSubscriptionPages = {
+  serieA: 'https://www.paramountplus.com/sneak-peak/how-to-watch-milan-vs-inter-october-31-2026/',
+  paramountStore: 'https://apps.apple.com/us/app/paramount/id530168168',
+  peacockStore: 'https://apps.apple.com/us/app/peacock-tv-stream-tv-movies/id1508186374'
+}
+
+export function addUsStorePlans(batch, storeHtml, rightsHtml, evidence) {
+  const competition = batch.competitions[0].id
+  const store = words(storeHtml)
+  const purchases = store.split('In-App Purchases Yes ').at(-1)
+  if (purchases === store) return
+  const plans = []
+  let service, sourceUrl, entitlementSourceUrl
+  if (competition === 'serie-a') {
+    service = 'Paramount+'
+    sourceUrl = usSubscriptionPages.paramountStore
+    entitlementSourceUrl = usSubscriptionPages.serieA
+    const rights = words(rightsHtml).match(/Paramount\+ Essential plan \(\$(\d+\.\d{2})\/month or \$\d+\.\d{2}\/year\) or Paramount\+ Premium plan \(\$(\d+\.\d{2})\/month or \$\d+\.\d{2}\/year\) will get you full access to all Serie A matches/i)
+    if (!rights) return
+    for (const [i, tier] of ['Essential', 'Premium'].entries()) {
+      const name = service + ' ' + tier
+      if (purchases.includes(name + ' $' + rights[i+1] + ' ') || purchases.includes(name + ': Monthly $' + rights[i+1] + ' ')) {
+        plans.push([name, 'month', rights[i+1]])
+      }
+    }
+  } else if (competition === 'nba') {
+    service = 'Peacock'
+    sourceUrl = entitlementSourceUrl = usSubscriptionPages.peacockStore
+    if (!/With PEACOCK PREMIUM, stream the full library of movies, episodes, and seasons .{0,10}plus live sports and events/i.test(store)) return
+    for (const [period, pattern] of [['month',/Peacock Premium \$(\d+\.\d{2}) /],['year',/Peacock Premium Annual \$(\d+\.\d{2}) /]]) {
+      const price = purchases.match(pattern)
+      if (price) plans.push(['Peacock Premium', period, price[1]])
+    }
+  } else return
+  const destinations = new Set(batch.fixtures.flatMap(f => f.broadcasts.filter(b =>
+    b.country === 'US' && b.type === 'service' && b.name === service).map(b => b.destinationId)))
+  if (!destinations.size) return
+  for (const [plan, billingPeriod, price] of plans) {
+    const offers = batch.offers ??= []
+    offers.push({ ...evidence, id: ['us',competition,plan.toLowerCase().replace(/[^a-z]+/g,'-'),billingPeriod].join('-'),
+      provider:service, country:'US', currency:'USD', plan, billingPeriod, amountMinor:toMinor(price),
+      competitionIds:[competition], destinationIds:[...destinations], sourceUrl, entitlementSourceUrl,
+      terms:'US App Store subscription price. Applies to fixtures listed on this service.' })
+  }
+}
