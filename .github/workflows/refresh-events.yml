@@ -22,11 +22,14 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
+        with:
+          ref: main
 
       - name: Set up Node.js
         uses: actions/setup-node@v7
@@ -63,4 +66,21 @@ jobs:
           git config user.email "whoseiptv-events-bot@users.noreply.github.com"
           git add feed/events/v1/events.json feed/events/v1/coverage.json
           git commit -m "chore: refresh sports events"
-          git push
+          for attempt in 1 2 3; do
+            if git push origin HEAD:refs/heads/main; then exit 0; fi
+            if [ "$attempt" -eq 3 ]; then break; fi
+            base=$(git rev-parse HEAD^)
+            git fetch --no-tags origin refs/heads/main
+            latest=$(git rev-parse FETCH_HEAD)
+            if [ "$base" = "$latest" ]; then continue; fi
+            if ! git diff --quiet "$base" "$latest" -- feed/events/v1/events.json feed/events/v1/coverage.json; then
+              echo "A newer feed revision is already on main. Leaving it in place."
+              exit 0
+            fi
+            if ! git diff --quiet "$base" "$latest" -- config scripts package.json; then
+              echo "Feed inputs changed while this run was building. The refresh triggered by that change will use the latest inputs."
+              exit 0
+            fi
+            git rebase --onto "$latest" "$base"
+          done
+          exit 1
