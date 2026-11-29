@@ -165,15 +165,18 @@ export function addCanadianHockeyPlans(batch, html, evidence) {
 export const bundesligaFreeSource =
   'https://www.bundesliga.com/en/bundesliga/news/bundesliga-broadens-broadcast-accessibility-for-fans-in-us-with-new-deals-versants-usa-sports-nbcuniversals-telemundo-38268'
 
-export function addFreeBundesliga(batch, html, evidence) {
+export const fandangoBundesligaSource =
+  'https://pressroom.versantmedia.com/usa-sports/press-releases/1-2-free-how-watch-bundesliga-fandango'
+
+export function addFreeBundesliga(batch, html, evidence, sourceUrl = bundesligaFreeSource) {
   const article = words(html)
-  if (
-    !/upcoming 2026\/27 season/i.test(article) ||
-    !/matches on USA Network each season with all other matches available to stream for free on Fandango/i.test(
-      article
-    )
-  )
-    return
+  const confirmed = sourceUrl === fandangoBundesligaSource ?
+    /August 27, 2026/i.test(article) &&
+      /270 live Bundesliga matches this season on Fandango/i.test(article) &&
+      /Watch for free\. No cost\. No subscription\./i.test(article) :
+    /upcoming 2026\/27 season/i.test(article) &&
+      /matches on USA Network each season with all other matches available to stream for free on Fandango/i.test(article)
+  if (!confirmed || batch.seasons[0].id !== 'bundesliga-2026-27') return
   const fixtureIds = [],
     destinationIds = new Set()
   for (const fixture of batch.fixtures) {
@@ -198,8 +201,8 @@ export function addFreeBundesliga(batch, html, evidence) {
     competitionIds: ['bundesliga'],
     destinationIds: [...destinationIds],
     fixtureIds,
-    sourceUrl: bundesligaFreeSource,
-    entitlementSourceUrl: bundesligaFreeSource,
+    sourceUrl,
+    entitlementSourceUrl: sourceUrl,
     terms: 'US fixtures explicitly listed on Fandango.'
   })
 }

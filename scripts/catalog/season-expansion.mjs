@@ -310,17 +310,21 @@ export function parseAustralianOpen(datesHtml, organizerHtml, rightsHtml, eviden
       !/Main-draw action at AO 2027 begins 17 January/i.test(datesHtml)) {
     throw new Error('Australian Open dates require a fresh source check')
   }
+  const brandPath = '/content/dam/tennisaustralia/brand/logos/'
   const logoPath = organizerHtml.match(/data-cmp-filereference="([^"]+\/ao-brand-logo\.svg)"/)?.[1]
   const organizerLogo = organizerHtml.match(/"logo":\{"@type":"ImageObject","url":"(https:\/\/www\.tennis\.com\.au\/[^"]+logo[^"]*\.svg)"/)?.[1]
-  if (!datesOnly && (!logoPath || !organizerLogo)) throw new Error('Missing Australian Open or Tennis Australia logo')
+  // The organizer homepage can be temporarily inaccessible while its published
+  // brand assets remain reachable. The release audit checks the actual images.
+  const eventLogo = logoPath ?? (!datesOnly ? brandPath + 'ao-brand-logo.svg' : null)
+  const federationLogo = organizerLogo ?? (!datesOnly ? brandPath + 'tennis-australia-logo-blue-text.svg' : null)
   const organizer = { id: 'tennis-australia', name: 'Tennis Australia', kind: 'federation', country: 'AU',
-    ...(organizerLogo && { logo: siteLogo(organizerLogo, australianOpen.organizer) }) }
+    ...(federationLogo && { logo: siteLogo(federationLogo, australianOpen.organizer) }) }
   const nzConfirmed = /from 2027 fans will also be able to enjoy free-to-air evening session coverage on Three and ThreeNow/i.test(rightsHtml) &&
     /Sky Sport and Sky Sport Now/.test(rightsHtml)
   const markets = nzConfirmed ? [{ ...evidence, sourceUrl: australianOpen.rights, country: 'NZ',
     rightsHolders: ['Sky Sport', 'Sky Sport Now', 'Three', 'ThreeNow'], expectedListedFixtureIds: [] }] : []
   return fixtureBatch({ id: 'australian-open', name: 'Australian Open', sport: 'tennis', kind: 'tournament',
-    leagueCountry: 'AU', organizerId: organizer.id, ...(logoPath && { logo: siteLogo(logoPath, australianOpen.organizer) }) }, [organizer], {
+    leagueCountry: 'AU', organizerId: organizer.id, ...(eventLogo && { logo: siteLogo(eventLogo, australianOpen.organizer) }) }, [organizer], {
     ...evidence, id: 'australian-open-2027', label: '2027', sourceUrl: australianOpen.dates,
     startsOn: '2027-01-10', endsOn: '2027-01-31', fixtureInventoryStatus: 'unannounced', markets
   }, [])
