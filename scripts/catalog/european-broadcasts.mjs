@@ -190,6 +190,14 @@ function stanAirings(batch, html) {
   return airings
 }
 
+export function parseStanSportPricing(html) {
+  const text = words(html)
+  const price = text.match(
+    /Stan Plans starting at \$(\d+(?:\.\d{2})?) a month Stan Sport In 4K and HD \$(\d+(?:\.\d{2})?) a month/i
+  )
+  return price && /Add Stan Sport to any Stan plan/i.test(text) ? minor(price[1]) + minor(price[2]) : null
+}
+
 export function addStanViewing(batch, html, pricingHtml, evidence) {
   const competition = batch.competitions[0]
   const id = competition.id
@@ -218,10 +226,8 @@ export function addStanViewing(batch, html, pricingHtml, evidence) {
   }
   if (!listed) return
   updateMarket(batch, 'AU', sourceUrl, evidence)
-  const price = words(pricingHtml).match(
-    /Stan Plans starting at \$(\d+(?:\.\d{2})?) a month Stan Sport In 4K and HD \$(\d+(?:\.\d{2})?) a month/i
-  )
-  if (!price || !/Add Stan Sport to any Stan plan/i.test(words(pricingHtml))) return
+  const price = parseStanSportPricing(pricingHtml)
+  if (price === null) return
   const offers = (batch.offers ??= [])
   offers.push({
     ...evidence,
@@ -230,7 +236,7 @@ export function addStanViewing(batch, html, pricingHtml, evidence) {
     currency: 'AUD',
     provider: 'Stan',
     plan: 'Starting plan with Stan Sport',
-    amountMinor: minor(price[1]) + minor(price[2]),
+    amountMinor: price,
     billingPeriod: 'month',
     competitionIds: [id],
     destinationIds: ['stan-sport-au'],

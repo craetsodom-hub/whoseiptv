@@ -1,4 +1,4 @@
-import { words } from './european-broadcasts.mjs'
+import { footballViewing, parseStanSportPricing, words } from './european-broadcasts.mjs'
 import { isDate } from './model.mjs'
 
 const eventId = '14bc12d5-59bd-4c9e-b1cf-653ce66b72b7'
@@ -13,7 +13,7 @@ export const rugbyWorldCup = {
   fixtures: host + '/2027/en/matches',
   schedule: 'https://api.wr-rims-prod.pulselive.com/rugby/v3/event/' + eventId + '/schedule',
   stan: 'https://www.stan.com.au/watch/sport/rugby',
-  stanPrices: 'https://help.stan.com.au/hc/en-us/articles/115005777028-Stan-subscription-plans',
+  stanPrices: footballViewing.stanPrice,
   itv: host + '/en/news/1045829/world-rugby-unite-with-itv-to-bring-mens-rugby-world-cup-2027-to-fans-across-the-uk',
   tf1: 'https://www.world.rugby/news/1017909/world-rugby-and-tf1-group-extend-long-standing-partnership-for-mens-rugby-world-cup-2027-in-australia',
   paramount: 'https://www.world.rugby/media-zone/advisory/1000200?lang=en'
@@ -107,12 +107,10 @@ export function parseRugbyWorldCup(schedule, evidence, viewing = {}) {
     }
   }
 
-  const pricing = words(viewing.stanPrices ?? '')
-  const base = pricing.match(/\bBasic with Ads\b[^$]{0,160}\$(\d+(?:\.\d{2})?)\s*a month/i)
-  const addOn = pricing.match(/Sport package\s*,? which is available for \$(\d+(?:\.\d{2})?) a month on top of your base subscription plan/i)
-  const offers = hasStan && base && addOn ? [{
-    ...evidence, id: 'au-stan-sport-rugby-world-cup', provider: 'Stan', plan: 'Basic with Ads + Stan Sport',
-    country: 'AU', currency: 'AUD', amountMinor: Math.round((Number(base[1]) + Number(addOn[1])) * 100), billingPeriod: 'month',
+  const amountMinor = parseStanSportPricing(viewing.stanPrices ?? '')
+  const offers = hasStan && amountMinor ? [{
+    ...evidence, id: 'au-stan-sport-rugby-world-cup', provider: 'Stan', plan: 'Starting plan with Stan Sport',
+    country: 'AU', currency: 'AUD', amountMinor, billingPeriod: 'month',
     sourceUrl: rugbyWorldCup.stanPrices, entitlementSourceUrl: rugbyWorldCup.stan, competitionIds: [competitionId],
     destinationIds: [stanDestination], terms: 'Standard monthly price including the required Stan base plan.'
   }] : []

@@ -161,6 +161,20 @@ async function optionalPage(url) {
   }
 }
 
+async function loadLeaguePassArticle(sourceUrl) {
+  const id = new URL(sourceUrl).pathname.match(/\/articles\/(\d+)-/)?.[1]
+  const contentUrl = 'https://nbasupportcenter.zendesk.com/api/v2/help_center/en-us/articles/' + id + '.json'
+  try {
+    const { article } = await json(contentUrl)
+    if (article?.html_url === sourceUrl && article.id === Number(id) && typeof article.body === 'string') {
+      return article.body
+    }
+  } catch {
+    // The public help page and its official article API carry the same content.
+  }
+  return optionalPage(sourceUrl)
+}
+
 async function loadAdditionalSeasons() {
   const sources = [
     ['MLB', async () => {
@@ -283,7 +297,7 @@ if (!timesOnly) {
   const nbaBatch = expanded.find(batch => batch.competitions[0].id === 'nba')
   if (nbaBatch) {
     const [availability, blackouts] = await Promise.all([
-      optionalPage(leaguePassSources.availability), optionalPage(leaguePassSources.blackouts)
+      loadLeaguePassArticle(leaguePassSources.availability), loadLeaguePassArticle(leaguePassSources.blackouts)
     ])
     if (confirmsInternationalLeaguePass(availability, blackouts)) {
       const markets = Object.keys(leaguePassMarkets)
