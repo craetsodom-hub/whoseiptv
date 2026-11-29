@@ -14,10 +14,12 @@ import {
   premierLeague, premierLeagueConflicts, resolvePremierLeagueConflict, sportsEntitlementsUrl, sportsPricingUrl
 } from './catalog/sources.mjs'
 
-import { usSubscriptionPages, addUsStorePlans, localPlanSources, addFrenchPlans, addUnlimitedPlans, addCanadianHockeyPlans, addFreeBundesliga, bundesligaFreeSource } from './catalog/local-plans.mjs'
+import { usSubscriptionPages, addUsStorePlans, localPlanSources, addFrenchPlans, addUnlimitedPlans, addCanadianHockeyPlans, addFreeBundesliga, bundesligaFreeSource, fandangoBundesligaSource } from './catalog/local-plans.mjs'
 import { addClassicAirings, classicAnnouncement, loadMlbSeason, loadNflSeason } from './catalog/us-leagues.mjs'
 import { addLaLigaViewing, addStanViewing, footballViewing, addMlsViewing, appleMlsPage, mlsMarkets } from './catalog/european-broadcasts.mjs'
 import { domesticLeagues, europeanCups, loadDomesticLeague, loadEuropeanCup } from './catalog/european-leagues.mjs'
+import { addLeaguePassMarket, confirmsInternationalLeaguePass, leaguePassMarkets, leaguePassSources } from './catalog/nba-league-pass.mjs'
+import { parseRugbyWorldCup, rugbyWorldCup } from './catalog/rugby-world-cup.mjs'
 import { loadNhlSeason, nhlPrimeOffers, nhlPrimePricing, nhlPrimeRights } from './catalog/nhl.mjs'
 
 const exec = promisify(execFile)
@@ -200,9 +202,14 @@ async function loadAdditionalSeasons() {
       ])
       return parseAshes(fixtures, broadcasts, organizer, verificationTimes())
     }],
+    ['Men’s Rugby World Cup', async () => {
+      const viewing = timesOnly ? {} : Object.fromEntries(await Promise.all(
+        ['stan', 'stanPrices', 'itv', 'tf1', 'paramount'].map(async key => [key, await optionalPage(rugbyWorldCup[key])])))
+      return [parseRugbyWorldCup(await json(rugbyWorldCup.schedule), verificationTimes(), viewing)]
+    }],
     ['Australian Open', async () => {
       const [dates, organizer, rights] = await Promise.all([
-        fetchText(australianOpen.dates), timesOnly ? '' : fetchText(australianOpen.organizer),
+        fetchText(australianOpen.dates), timesOnly ? '' : optionalPage(australianOpen.organizer),
         timesOnly ? '' : optionalPage(australianOpen.rights)
       ])
       return [parseAustralianOpen(dates, organizer, rights, verificationTimes(), { datesOnly: timesOnly })]
@@ -273,6 +280,24 @@ if (racing?.seasons[0].markets.some(market => market.country === 'US' && market.
 }
 const batches = [football, racing, ...expanded, ...additional].filter(Boolean)
 if (!timesOnly) {
+  const nbaBatch = expanded.find(batch => batch.competitions[0].id === 'nba')
+  if (nbaBatch) {
+    const [availability, blackouts] = await Promise.all([
+      optionalPage(leaguePassSources.availability), optionalPage(leaguePassSources.blackouts)
+    ])
+    if (confirmsInternationalLeaguePass(availability, blackouts)) {
+      const markets = Object.keys(leaguePassMarkets)
+      let listings = 0
+      for (let offset = 0; offset < markets.length; offset += 6) {
+        const pages = await Promise.all(markets.slice(offset, offset + 6)
+          .map(async country => [country, await optionalPage(leaguePassSources.store(country))]))
+        for (const [country, html] of pages) listings += addLeaguePassMarket(nbaBatch, country, html, verificationTimes())
+      }
+      console.log(`Verified ${listings} priced international NBA League Pass game listings.`)
+    } else {
+      console.error('International NBA League Pass coverage and blackout terms could not be verified.')
+    }
+  }
   const mls = batches.find(batch => batch.competitions.some(c => c.id === 'mls'))
   if (mls) {
     const pages = await Promise.all(Object.keys(mlsMarkets).map(async country => [country, await optionalPage(appleMlsPage(country))]))
@@ -299,7 +324,12 @@ if (!timesOnly) {
     if (id === 'nba') addUsStorePlans(batch, peacockStore, '', verificationTimes())
   }
   const bundesliga = expanded.find(batch => batch.competitions[0].id === 'bundesliga')
-  if (bundesliga) addFreeBundesliga(bundesliga, await optionalPage(bundesligaFreeSource), verificationTimes())
+  if (bundesliga) {
+    addFreeBundesliga(bundesliga, await optionalPage(fandangoBundesligaSource), verificationTimes(), fandangoBundesligaSource)
+    if (!bundesliga.offers?.some(offer => offer.id === 'us-bundesliga-fandango-free')) {
+      addFreeBundesliga(bundesliga, await optionalPage(bundesligaFreeSource), verificationTimes())
+    }
+  }
   const stanPricing = await optionalPage(footballViewing.stanPrice)
   await Promise.all(batches.filter(b => ['premier-league', ...europeanCups.map(c => c.id)].includes(b.competitions[0]?.id)).map(async b => {
     const html = await optionalPage(footballViewing.stan(b.competitions[0].id))
