@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAtEpochSeconds": 1796006507,
-  "validUntilEpochSeconds": 1796049707,
+  "generatedAtEpochSeconds": 1796045428,
+  "validUntilEpochSeconds": 1796088628,
   "events": [
     {
       "id": "sky-Newcastle United-Manchester United-1796242500000",
@@ -55,17 +55,23 @@
           "destinationPrecision": "service"
         },
         {
-          "channelName": "Sky Sports",
-          "originalChannelName": "Sky Sports",
-          "channelId": "territory:gb|sky sports|",
-          "aliases": [],
+          "channelName": "Sky Sports Premier League",
+          "originalChannelName": "Sky Sports Premier League",
+          "channelId": "territory:gb|sky sports premier league|",
+          "aliases": [
+            "Sky Sports Premier League UK",
+            "UK Sky Sports Premier League",
+            "Sky Sports Premier League HD",
+            "Sky Sports Premier League FHD",
+            "SkySports Premier League"
+          ],
           "territory": "GB",
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -87,6 +93,24 @@
           "destinationType": "service",
           "ruleType": "all-events",
           "destinationPrecision": "service"
+        },
+        {
+          "channelName": "Sky Sports+ Red Button",
+          "originalChannelName": "Sky Sports+ Red Button",
+          "channelId": "territory:gb|sky sports+ red button|",
+          "aliases": [],
+          "territory": "GB",
+          "confirmed": true,
+          "sourceType": "official-broadcaster-schedule",
+          "matchingMethod": "sky-fixture-row-teams-london-kickoff",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "verifiedAt": "2026-11-30",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
+          "exclusive": false,
+          "destinationType": "linear",
+          "destinationPrecision": "channel",
+          "destinationVerified": true,
+          "rightsHolder": "Sky Sports"
         },
         {
           "channelName": "StarHub TV+ Premier+",
@@ -1454,49 +1478,6 @@
       ]
     },
     {
-      "id": "tsdb-2601959",
-      "sourceIds": {
-        "thesportsdb": "2601959"
-      },
-      "title": "Golden State Warriors vs Los Angeles Clippers",
-      "sport": "basketball",
-      "startUtcEpochSeconds": 1796002200,
-      "status": "confirmed",
-      "broadcasts": [
-        {
-          "channelName": "BeIn Sports HD 1 France",
-          "originalChannelName": "BeIn Sports HD 1 France",
-          "channelId": "territory:fr|bein sports hd 1 france|",
-          "aliases": [
-            "BeIn Sports 1 France"
-          ],
-          "territory": "FR",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-11-30",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        }
-      ],
-      "homeTeam": {
-        "name": "Golden State Warriors",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
-        "sourceIds": {
-          "thesportsdb": "134865"
-        }
-      },
-      "awayTeam": {
-        "name": "Los Angeles Clippers",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
-        "sourceIds": {
-          "thesportsdb": "134866"
-        }
-      },
-      "competition": "NBA"
-    },
-    {
       "id": "tsdb-2628061",
       "sourceIds": {
         "thesportsdb": "2628061"
@@ -1538,6 +1519,47 @@
       "competition": "International League T20"
     },
     {
+      "id": "tsdb-2601963",
+      "sourceIds": {
+        "thesportsdb": "2601963"
+      },
+      "title": "Brooklyn Nets vs Oklahoma City Thunder",
+      "sport": "basketball",
+      "startUtcEpochSeconds": 1796085000,
+      "status": "confirmed",
+      "broadcasts": [
+        {
+          "channelName": "YES",
+          "originalChannelName": "YES",
+          "channelId": "territory:us|yes|",
+          "aliases": [],
+          "territory": "US",
+          "confirmed": true,
+          "sourceType": "source-event",
+          "matchingMethod": "source-event-id",
+          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
+          "verifiedAt": "2026-11-30",
+          "exclusive": false,
+          "destinationPrecision": "channel"
+        }
+      ],
+      "homeTeam": {
+        "name": "Brooklyn Nets",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
+        "sourceIds": {
+          "thesportsdb": "134861"
+        }
+      },
+      "awayTeam": {
+        "name": "Oklahoma City Thunder",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
+        "sourceIds": {
+          "thesportsdb": "134887"
+        }
+      },
+      "competition": "NBA"
+    },
+    {
       "id": "f1-https-www-formula1-com-en-racing-2026-united-arab-emirates-race-1796562000",
       "title": "Abu Dhabi Grand Prix",
       "sport": "formula1",
@@ -1556,7 +1578,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1571,7 +1593,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1586,7 +1608,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1601,7 +1623,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1616,7 +1638,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1631,7 +1653,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1646,7 +1668,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1661,7 +1683,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1676,7 +1698,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1691,7 +1713,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1706,7 +1728,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1721,7 +1743,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1736,7 +1758,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1751,7 +1773,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1766,7 +1788,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1781,7 +1803,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1796,7 +1818,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1811,7 +1833,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1826,7 +1848,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1841,7 +1863,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1856,7 +1878,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1871,7 +1893,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1886,7 +1908,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1901,7 +1923,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1916,7 +1938,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1931,7 +1953,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1946,7 +1968,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1961,7 +1983,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1976,7 +1998,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -1991,7 +2013,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2006,7 +2028,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2021,7 +2043,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2036,7 +2058,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2051,7 +2073,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2066,7 +2088,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2081,7 +2103,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2096,7 +2118,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2111,7 +2133,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2126,7 +2148,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2141,7 +2163,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2159,7 +2181,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "service"
         },
@@ -2174,7 +2196,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2189,7 +2211,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2204,7 +2226,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2219,7 +2241,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2234,7 +2256,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2249,7 +2271,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2264,7 +2286,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2279,7 +2301,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2294,7 +2316,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         },
@@ -2309,7 +2331,7 @@
           "matchingMethod": "official-country-broadcaster-table",
           "sourceUrl": "https://www.formula1.com/en/information/f1-broadcasters.1eqG3L8AlJATj7icjBtrfN",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "network"
         }
@@ -2931,17 +2953,22 @@
           "destinationPrecision": "service"
         },
         {
-          "channelName": "Sky Sports",
-          "originalChannelName": "Sky Sports",
-          "channelId": "territory:gb|sky sports|",
-          "aliases": [],
+          "channelName": "Sky Sports+",
+          "originalChannelName": "Sky Sports+",
+          "channelId": "territory:gb|sky sports+|",
+          "aliases": [
+            "Sky Sports+ UK",
+            "UK Sky Sports+",
+            "Sky Sports+ HD",
+            "Sky Sports+ FHD"
+          ],
           "territory": "GB",
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -4330,47 +4357,6 @@
       ]
     },
     {
-      "id": "tsdb-2601960",
-      "sourceIds": {
-        "thesportsdb": "2601960"
-      },
-      "title": "Sacramento Kings vs Minnesota Timberwolves",
-      "sport": "basketball",
-      "startUtcEpochSeconds": 1796004000,
-      "status": "confirmed",
-      "broadcasts": [
-        {
-          "channelName": "NBC Sports California",
-          "originalChannelName": "NBC Sports California",
-          "channelId": "territory:us|nbc sports california|",
-          "aliases": [],
-          "territory": "US",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-11-30",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        }
-      ],
-      "homeTeam": {
-        "name": "Sacramento Kings",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/k2buwo1778227426.png",
-        "sourceIds": {
-          "thesportsdb": "134869"
-        }
-      },
-      "awayTeam": {
-        "name": "Minnesota Timberwolves",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png",
-        "sourceIds": {
-          "thesportsdb": "134886"
-        }
-      },
-      "competition": "NBA"
-    },
-    {
       "id": "tsdb-2630299",
       "sourceIds": {
         "thesportsdb": "2630299"
@@ -4410,6 +4396,49 @@
         }
       },
       "competition": "One Day International Series"
+    },
+    {
+      "id": "tsdb-2601964",
+      "sourceIds": {
+        "thesportsdb": "2601964"
+      },
+      "title": "Houston Rockets vs Los Angeles Lakers",
+      "sport": "basketball",
+      "startUtcEpochSeconds": 1796085000,
+      "status": "confirmed",
+      "broadcasts": [
+        {
+          "channelName": "BeIn Sports HD 1 France",
+          "originalChannelName": "BeIn Sports HD 1 France",
+          "channelId": "territory:fr|bein sports hd 1 france|",
+          "aliases": [
+            "BeIn Sports 1 France"
+          ],
+          "territory": "FR",
+          "confirmed": true,
+          "sourceType": "source-event",
+          "matchingMethod": "source-event-id",
+          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
+          "verifiedAt": "2026-11-30",
+          "exclusive": false,
+          "destinationPrecision": "channel"
+        }
+      ],
+      "homeTeam": {
+        "name": "Houston Rockets",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
+        "sourceIds": {
+          "thesportsdb": "134876"
+        }
+      },
+      "awayTeam": {
+        "name": "Los Angeles Lakers",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
+        "sourceIds": {
+          "thesportsdb": "134867"
+        }
+      },
+      "competition": "NBA"
     },
     {
       "id": "tsdb-2494122",
@@ -4454,17 +4483,23 @@
           "destinationPrecision": "service"
         },
         {
-          "channelName": "Sky Sports",
-          "originalChannelName": "Sky Sports",
-          "channelId": "territory:gb|sky sports|",
-          "aliases": [],
+          "channelName": "Sky Sports Main Event",
+          "originalChannelName": "Sky Sports Main Event",
+          "channelId": "territory:gb|sky sports main event|",
+          "aliases": [
+            "Sky Sports Main Event UK",
+            "UK Sky Sports Main Event",
+            "Sky Sports Main Event HD",
+            "Sky Sports Main Event FHD",
+            "SkySports Main Event"
+          ],
           "territory": "GB",
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -4502,6 +4537,26 @@
           "verifiedAt": "2026-11-30",
           "exclusive": false,
           "destinationPrecision": "channel"
+        },
+        {
+          "channelName": "Sky Sports+ Red Button",
+          "originalChannelName": "Sky Sports+ Red Button",
+          "channelId": "territory:gb|sky sports+ red button|",
+          "aliases": [],
+          "territory": "GB",
+          "confirmed": true,
+          "sourceType": "official-broadcaster-schedule",
+          "matchingMethod": "sky-fixture-row-teams-london-kickoff",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "verifiedAt": "2026-11-30",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
+          "exclusive": false,
+          "destinationType": "linear",
+          "destinationPrecision": "channel",
+          "destinationVerified": true,
+          "rightsHolder": "Sky Sports",
+          "eventMatchingMethod": "ordered:exact-normalized-participant+exact-normalized-participant",
+          "eventMatchConfidence": 160
         },
         {
           "channelName": "StarHub TV+ Premier+",
@@ -5884,47 +5939,6 @@
       ]
     },
     {
-      "id": "tsdb-2601963",
-      "sourceIds": {
-        "thesportsdb": "2601963"
-      },
-      "title": "Brooklyn Nets vs Oklahoma City Thunder",
-      "sport": "basketball",
-      "startUtcEpochSeconds": 1796085000,
-      "status": "confirmed",
-      "broadcasts": [
-        {
-          "channelName": "YES",
-          "originalChannelName": "YES",
-          "channelId": "territory:us|yes|",
-          "aliases": [],
-          "territory": "US",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-11-30",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        }
-      ],
-      "homeTeam": {
-        "name": "Brooklyn Nets",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
-        "sourceIds": {
-          "thesportsdb": "134861"
-        }
-      },
-      "awayTeam": {
-        "name": "Oklahoma City Thunder",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
-        "sourceIds": {
-          "thesportsdb": "134887"
-        }
-      },
-      "competition": "NBA"
-    },
-    {
       "id": "tsdb-2627153",
       "sourceIds": {
         "thesportsdb": "2627153"
@@ -5964,6 +5978,47 @@
         }
       },
       "competition": "Twenty20 International Series"
+    },
+    {
+      "id": "tsdb-2601971",
+      "sourceIds": {
+        "thesportsdb": "2601971"
+      },
+      "title": "Chicago Bulls vs New York Knicks",
+      "sport": "basketball",
+      "startUtcEpochSeconds": 1796173200,
+      "status": "confirmed",
+      "broadcasts": [
+        {
+          "channelName": "NBC (WCAU Philadelphia only)",
+          "originalChannelName": "NBC (WCAU Philadelphia only)",
+          "channelId": "territory:us|nbc (wcau philadelphia only)|",
+          "aliases": [],
+          "territory": "US",
+          "confirmed": true,
+          "sourceType": "source-event",
+          "matchingMethod": "source-event-id",
+          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
+          "verifiedAt": "2026-11-30",
+          "exclusive": false,
+          "destinationPrecision": "channel"
+        }
+      ],
+      "homeTeam": {
+        "name": "Chicago Bulls",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
+        "sourceIds": {
+          "thesportsdb": "134870"
+        }
+      },
+      "awayTeam": {
+        "name": "New York Knicks",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png",
+        "sourceIds": {
+          "thesportsdb": "134862"
+        }
+      },
+      "competition": "NBA"
     },
     {
       "id": "sky-Chelsea-Crystal Palace-1796239800000",
@@ -6017,9 +6072,9 @@
           "destinationPrecision": "service"
         },
         {
-          "channelName": "Sky Sports",
-          "originalChannelName": "Sky Sports",
-          "channelId": "territory:gb|sky sports|",
+          "channelName": "Sky Sports Cricket",
+          "originalChannelName": "Sky Sports Cricket",
+          "channelId": "territory:gb|sky sports cricket|",
           "aliases": [],
           "territory": "GB",
           "confirmed": true,
@@ -6027,7 +6082,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -6049,6 +6104,24 @@
           "destinationType": "service",
           "ruleType": "all-events",
           "destinationPrecision": "service"
+        },
+        {
+          "channelName": "Sky Sports+ Red Button",
+          "originalChannelName": "Sky Sports+ Red Button",
+          "channelId": "territory:gb|sky sports+ red button|",
+          "aliases": [],
+          "territory": "GB",
+          "confirmed": true,
+          "sourceType": "official-broadcaster-schedule",
+          "matchingMethod": "sky-fixture-row-teams-london-kickoff",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "verifiedAt": "2026-11-30",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
+          "exclusive": false,
+          "destinationType": "linear",
+          "destinationPrecision": "channel",
+          "destinationVerified": true,
+          "rightsHolder": "Sky Sports"
         },
         {
           "channelName": "StarHub TV+ Premier+",
@@ -7416,49 +7489,6 @@
       ]
     },
     {
-      "id": "tsdb-2601964",
-      "sourceIds": {
-        "thesportsdb": "2601964"
-      },
-      "title": "Houston Rockets vs Los Angeles Lakers",
-      "sport": "basketball",
-      "startUtcEpochSeconds": 1796085000,
-      "status": "confirmed",
-      "broadcasts": [
-        {
-          "channelName": "BeIn Sports HD 1 France",
-          "originalChannelName": "BeIn Sports HD 1 France",
-          "channelId": "territory:fr|bein sports hd 1 france|",
-          "aliases": [
-            "BeIn Sports 1 France"
-          ],
-          "territory": "FR",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-11-30",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        }
-      ],
-      "homeTeam": {
-        "name": "Houston Rockets",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
-        "sourceIds": {
-          "thesportsdb": "134876"
-        }
-      },
-      "awayTeam": {
-        "name": "Los Angeles Lakers",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
-        "sourceIds": {
-          "thesportsdb": "134867"
-        }
-      },
-      "competition": "NBA"
-    },
-    {
       "id": "tsdb-2494126",
       "sourceIds": {
         "thesportsdb": "2494126"
@@ -7515,9 +7545,9 @@
           "destinationPrecision": "channel"
         },
         {
-          "channelName": "Sky Sports",
-          "originalChannelName": "Sky Sports",
-          "channelId": "territory:gb|sky sports|",
+          "channelName": "Sky Sports Football",
+          "originalChannelName": "Sky Sports Football",
+          "channelId": "territory:gb|sky sports football|",
           "aliases": [],
           "territory": "GB",
           "confirmed": true,
@@ -7525,7 +7555,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -7549,6 +7579,26 @@
           "destinationType": "service",
           "ruleType": "all-events",
           "destinationPrecision": "service"
+        },
+        {
+          "channelName": "Sky Sports+ Red Button",
+          "originalChannelName": "Sky Sports+ Red Button",
+          "channelId": "territory:gb|sky sports+ red button|",
+          "aliases": [],
+          "territory": "GB",
+          "confirmed": true,
+          "sourceType": "official-broadcaster-schedule",
+          "matchingMethod": "sky-fixture-row-teams-london-kickoff",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "verifiedAt": "2026-11-30",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
+          "exclusive": false,
+          "destinationType": "linear",
+          "destinationPrecision": "channel",
+          "destinationVerified": true,
+          "rightsHolder": "Sky Sports",
+          "eventMatchingMethod": "ordered:exact-normalized-participant+exact-normalized-participant",
+          "eventMatchConfidence": 160
         },
         {
           "channelName": "StarHub TV+ Premier+",
@@ -8931,47 +8981,6 @@
       ]
     },
     {
-      "id": "tsdb-2601971",
-      "sourceIds": {
-        "thesportsdb": "2601971"
-      },
-      "title": "Chicago Bulls vs New York Knicks",
-      "sport": "basketball",
-      "startUtcEpochSeconds": 1796173200,
-      "status": "confirmed",
-      "broadcasts": [
-        {
-          "channelName": "NBC (WCAU Philadelphia only)",
-          "originalChannelName": "NBC (WCAU Philadelphia only)",
-          "channelId": "territory:us|nbc (wcau philadelphia only)|",
-          "aliases": [],
-          "territory": "US",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-11-30",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        }
-      ],
-      "homeTeam": {
-        "name": "Chicago Bulls",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
-        "sourceIds": {
-          "thesportsdb": "134870"
-        }
-      },
-      "awayTeam": {
-        "name": "New York Knicks",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png",
-        "sourceIds": {
-          "thesportsdb": "134862"
-        }
-      },
-      "competition": "NBA"
-    },
-    {
       "id": "sky-Tottenham Hotspur-Fulham-1796328000000",
       "title": "Tottenham Hotspur vs Fulham",
       "sport": "football",
@@ -9023,17 +9032,23 @@
           "destinationPrecision": "service"
         },
         {
-          "channelName": "Sky Sports Football",
-          "originalChannelName": "Sky Sports Football",
-          "channelId": "territory:gb|sky sports football|",
-          "aliases": [],
+          "channelName": "Sky Sports Main Event",
+          "originalChannelName": "Sky Sports Main Event",
+          "channelId": "territory:gb|sky sports main event|",
+          "aliases": [
+            "Sky Sports Main Event UK",
+            "UK Sky Sports Main Event",
+            "Sky Sports Main Event HD",
+            "Sky Sports Main Event FHD",
+            "SkySports Main Event"
+          ],
           "territory": "GB",
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -9057,15 +9072,15 @@
           "destinationPrecision": "service"
         },
         {
-          "channelName": "Sky Sports Main Event",
-          "originalChannelName": "Sky Sports Main Event",
-          "channelId": "territory:gb|sky sports main event|",
+          "channelName": "Sky Sports Premier League",
+          "originalChannelName": "Sky Sports Premier League",
+          "channelId": "territory:gb|sky sports premier league|",
           "aliases": [
-            "Sky Sports Main Event UK",
-            "UK Sky Sports Main Event",
-            "Sky Sports Main Event HD",
-            "Sky Sports Main Event FHD",
-            "SkySports Main Event"
+            "Sky Sports Premier League UK",
+            "UK Sky Sports Premier League",
+            "Sky Sports Premier League HD",
+            "Sky Sports Premier League FHD",
+            "SkySports Premier League"
           ],
           "territory": "GB",
           "confirmed": true,
@@ -9073,7 +9088,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -9095,6 +9110,24 @@
           "destinationType": "service",
           "ruleType": "all-events",
           "destinationPrecision": "service"
+        },
+        {
+          "channelName": "Sky Sports+ Red Button",
+          "originalChannelName": "Sky Sports+ Red Button",
+          "channelId": "territory:gb|sky sports+ red button|",
+          "aliases": [],
+          "territory": "GB",
+          "confirmed": true,
+          "sourceType": "official-broadcaster-schedule",
+          "matchingMethod": "sky-fixture-row-teams-london-kickoff",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "verifiedAt": "2026-11-30",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
+          "exclusive": false,
+          "destinationType": "linear",
+          "destinationPrecision": "channel",
+          "destinationVerified": true,
+          "rightsHolder": "Sky Sports"
         }
       ],
       "broadcasterEvidence": {
@@ -10497,9 +10530,9 @@
           "destinationPrecision": "service"
         },
         {
-          "channelName": "Sky Sports",
-          "originalChannelName": "Sky Sports",
-          "channelId": "territory:gb|sky sports|",
+          "channelName": "Sky Sports F1",
+          "originalChannelName": "Sky Sports F1",
+          "channelId": "territory:gb|sky sports f1|",
           "aliases": [],
           "territory": "GB",
           "confirmed": true,
@@ -10507,7 +10540,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -10529,6 +10562,24 @@
           "destinationType": "service",
           "ruleType": "all-events",
           "destinationPrecision": "service"
+        },
+        {
+          "channelName": "Sky Sports+ Red Button",
+          "originalChannelName": "Sky Sports+ Red Button",
+          "channelId": "territory:gb|sky sports+ red button|",
+          "aliases": [],
+          "territory": "GB",
+          "confirmed": true,
+          "sourceType": "official-broadcaster-schedule",
+          "matchingMethod": "sky-fixture-row-teams-london-kickoff",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "verifiedAt": "2026-11-30",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
+          "exclusive": false,
+          "destinationType": "linear",
+          "destinationPrecision": "channel",
+          "destinationVerified": true,
+          "rightsHolder": "Sky Sports"
         },
         {
           "channelName": "StarHub TV+ Premier+",
@@ -11939,9 +11990,9 @@
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "bein-epg-title-competition-programme-window",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=700",
-          "verifiedAt": "2026-11-30T02:41:47.000Z",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300",
+          "verifiedAt": "2026-11-30T13:30:28.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -12072,7 +12123,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "DAZN",
@@ -12272,9 +12323,9 @@
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "bein-epg-title-competition-programme-window",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=700",
-          "verifiedAt": "2026-11-30T02:41:47.000Z",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300",
+          "verifiedAt": "2026-11-30T13:30:28.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -12728,17 +12779,23 @@
           "destinationPrecision": "channel"
         },
         {
-          "channelName": "Sky Sports Football",
-          "originalChannelName": "Sky Sports Football",
-          "channelId": "territory:gb|sky sports football|",
-          "aliases": [],
+          "channelName": "Sky Sports Main Event",
+          "originalChannelName": "Sky Sports Main Event",
+          "channelId": "territory:gb|sky sports main event|",
+          "aliases": [
+            "Sky Sports Main Event UK",
+            "UK Sky Sports Main Event",
+            "Sky Sports Main Event HD",
+            "Sky Sports Main Event FHD",
+            "SkySports Main Event"
+          ],
           "territory": "GB",
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -12778,15 +12835,15 @@
           "destinationPrecision": "channel"
         },
         {
-          "channelName": "Sky Sports Main Event",
-          "originalChannelName": "Sky Sports Main Event",
-          "channelId": "territory:gb|sky sports main event|",
+          "channelName": "Sky Sports Premier League",
+          "originalChannelName": "Sky Sports Premier League",
+          "channelId": "territory:gb|sky sports premier league|",
           "aliases": [
-            "Sky Sports Main Event UK",
-            "UK Sky Sports Main Event",
-            "Sky Sports Main Event HD",
-            "Sky Sports Main Event FHD",
-            "SkySports Main Event"
+            "Sky Sports Premier League UK",
+            "UK Sky Sports Premier League",
+            "Sky Sports Premier League HD",
+            "Sky Sports Premier League FHD",
+            "SkySports Premier League"
           ],
           "territory": "GB",
           "confirmed": true,
@@ -12794,7 +12851,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -12818,26 +12875,6 @@
           "destinationType": "service",
           "ruleType": "all-events",
           "destinationPrecision": "service"
-        },
-        {
-          "channelName": "Sky Sports Premier League",
-          "originalChannelName": "Sky Sports Premier League",
-          "channelId": "territory:gb|sky sports premier league|",
-          "aliases": [
-            "Sky Sports Premier League UK",
-            "UK Sky Sports Premier League",
-            "Sky Sports Premier League HD",
-            "Sky Sports Premier League FHD",
-            "SkySports Premier League"
-          ],
-          "territory": "GB",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-11-30",
-          "exclusive": false,
-          "destinationPrecision": "channel"
         }
       ],
       "homeTeam": {
@@ -14255,9 +14292,9 @@
           "destinationPrecision": "service"
         },
         {
-          "channelName": "Sky Sports",
-          "originalChannelName": "Sky Sports",
-          "channelId": "territory:gb|sky sports|",
+          "channelName": "Sky Sports+ Red Button",
+          "originalChannelName": "Sky Sports+ Red Button",
+          "channelId": "territory:gb|sky sports+ red button|",
           "aliases": [],
           "territory": "GB",
           "confirmed": true,
@@ -14265,7 +14302,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -15705,9 +15742,9 @@
           "destinationPrecision": "service"
         },
         {
-          "channelName": "Sky Sports",
-          "originalChannelName": "Sky Sports",
-          "channelId": "territory:gb|sky sports|",
+          "channelName": "Sky Sports Tennis",
+          "originalChannelName": "Sky Sports Tennis",
+          "channelId": "territory:gb|sky sports tennis|",
           "aliases": [],
           "territory": "GB",
           "confirmed": true,
@@ -15715,7 +15752,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -15737,6 +15774,24 @@
           "destinationType": "service",
           "ruleType": "all-events",
           "destinationPrecision": "service"
+        },
+        {
+          "channelName": "Sky Sports+ Red Button",
+          "originalChannelName": "Sky Sports+ Red Button",
+          "channelId": "territory:gb|sky sports+ red button|",
+          "aliases": [],
+          "territory": "GB",
+          "confirmed": true,
+          "sourceType": "official-broadcaster-schedule",
+          "matchingMethod": "sky-fixture-row-teams-london-kickoff",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "verifiedAt": "2026-11-30",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
+          "exclusive": false,
+          "destinationType": "linear",
+          "destinationPrecision": "channel",
+          "destinationVerified": true,
+          "rightsHolder": "Sky Sports"
         },
         {
           "channelName": "StarHub TV+ Premier+",
@@ -17134,7 +17189,7 @@
           "matchingMethod": "official-match-id",
           "sourceUrl": "https://ma-api.ligue1.fr/championship-match/l1_championship_match_73930",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Ligue 1+"
@@ -17214,7 +17269,7 @@
           "matchingMethod": "official-match-id",
           "sourceUrl": "https://ma-api.ligue1.fr/championship-match/l1_championship_match_73929",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Ligue 1+"
@@ -17647,7 +17702,7 @@
           "matchingMethod": "mls-match-api-broadcaster",
           "sourceUrl": "https://sportapi.mlssoccer.com/api/matches/bySportecIds/MLS-MAT-000ADG",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "service",
           "rightsHolder": "Apple"
@@ -17693,7 +17748,7 @@
           "matchingMethod": "mls-match-api-broadcaster",
           "sourceUrl": "https://sportapi.mlssoccer.com/api/matches/bySportecIds/MLS-MAT-000AD0",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "service",
           "rightsHolder": "Apple"
@@ -17739,7 +17794,7 @@
           "matchingMethod": "mls-match-api-broadcaster",
           "sourceUrl": "https://sportapi.mlssoccer.com/api/matches/bySportecIds/MLS-MAT-000AD7",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "service",
           "rightsHolder": "Apple"
@@ -17785,7 +17840,7 @@
           "matchingMethod": "mls-match-api-broadcaster",
           "sourceUrl": "https://sportapi.mlssoccer.com/api/matches/bySportecIds/MLS-MAT-000ADM",
           "verifiedAt": "2026-11-30",
-          "checkedAt": "2026-11-30T02:41:47.000Z",
+          "checkedAt": "2026-11-30T13:30:28.000Z",
           "exclusive": false,
           "destinationPrecision": "service",
           "rightsHolder": "Apple"
