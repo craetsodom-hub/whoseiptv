@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:44:37.109Z",
+  "generatedAt": "2026-12-06T18:07:04.235Z",
   "adapters": [
     {
       "id": "bein-mena",
@@ -10,7 +10,7 @@
         "embedded-json"
       ],
       "success": true,
-      "candidates": 27
+      "candidates": 25
     },
     {
       "id": "sky-sports-uk",
@@ -21,7 +21,7 @@
         "semantic-html"
       ],
       "success": true,
-      "candidates": 10
+      "candidates": 12
     },
     {
       "id": "premier-league-selections",
@@ -80,7 +80,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -526,7 +526,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 10
+          "candidates": 12
         },
         {
           "id": "premier-league-selections",
@@ -539,15 +539,14 @@
           "candidates": 0
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "Sky Sports Premier League",
-          "normalizedName": "skysportspremierleague",
-          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Sky Sports",
+          "TNT Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "tsdb-2494133",
@@ -788,7 +787,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -1010,7 +1009,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -1050,7 +1049,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -1268,7 +1267,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -1476,16 +1475,6 @@
       "rejectionReason": "No permitted official source returned a verified event-level destination."
     },
     {
-      "eventId": "tsdb-2571809",
-      "sport": "basketball",
-      "competition": "Spanish Liga ACB",
-      "territory": "ES",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
       "eventId": "tsdb-2553411",
       "sport": "rugby",
       "competition": "English Prem Rugby",
@@ -1520,7 +1509,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 10
+          "candidates": 12
         },
         {
           "id": "premier-league-selections",
@@ -1616,7 +1605,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -2188,7 +2177,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -2410,7 +2399,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -2450,7 +2439,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -2753,7 +2742,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -3335,7 +3324,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -3557,7 +3546,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -3597,7 +3586,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -3886,1346 +3875,6 @@
       "rejectionReason": "No permitted official source returned a verified event-level destination."
     },
     {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "AE",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 27
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "AO",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "AR",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "AT",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "Sky Deutschland"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "AU",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "Stan Sport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "BF",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "BH",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "BI",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "BJ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "BO",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "BR",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "BW",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "CA",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "Fubo"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "CD",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "CF",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "CG",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "CI",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "CL",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "CM",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "CO",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "CV",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "DE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "Sky Deutschland"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "DJ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "DZ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "EC",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "EG",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "ER",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "ES",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "DAZN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "ET",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "FR",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "CANAL+"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "GA",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "GB",
-      "sourcesAttempted": [
-        {
-          "id": "sky-sports-uk",
-          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
-          "parserTypes": [
-            "embedded-page-state",
-            "json-ld",
-            "semantic-html"
-          ],
-          "success": true,
-          "candidates": 10
-        },
-        {
-          "id": "premier-league-selections",
-          "sourceUrl": "https://www.premierleague.com/en/fixtures",
-          "parserTypes": [
-            "embedded-page-state",
-            "json-ld"
-          ],
-          "success": true,
-          "candidates": 0
-        }
-      ],
-      "exactDestinations": [
-        {
-          "channelName": "Sky Sports Main Event",
-          "normalizedName": "skysportsmainevent",
-          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league"
-        }
-      ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "GH",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "GM",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "GN",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "GQ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "GW",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "GY",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "IQ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "IT",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "Sky Italia"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "JO",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "KE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "KM",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "KW",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "LB",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "LR",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "LS",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "LY",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "MA",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 27
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "MG",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "ML",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "MR",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "MU",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "MW",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "MZ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "NA",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "NE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "NG",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "OM",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "PE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "PS",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "PT",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "DAZN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "PY",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "QA",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 27
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "RW",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "SA",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 27
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "SC",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "SD",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "SG",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "SL",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "SN",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "SO",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "SR",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "SS",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "ST",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "SY",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "SZ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "TD",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "TG",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "TN",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "TR",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 27
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "TZ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "UG",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "US",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "NBC Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "UY",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "VE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "YE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "ZA",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "ZM",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "sky-Newcastle United-Sunderland-1796565600000",
-      "sport": "football",
-      "competition": "Premier League",
-      "territory": "ZW",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
       "eventId": "sky-Tottenham Hotspur-Arsenal-1796574600000",
       "sport": "football",
       "competition": "Premier League",
@@ -5240,7 +3889,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -5686,7 +4335,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 10
+          "candidates": 12
         },
         {
           "id": "premier-league-selections",
@@ -5953,7 +4602,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -6175,7 +4824,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -6215,7 +4864,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -6433,7 +5082,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -6585,7 +5234,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -7031,7 +5680,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 10
+          "candidates": 12
         },
         {
           "id": "premier-league-selections",
@@ -7298,7 +5947,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -7520,7 +6169,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -7560,7 +6209,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -7778,7 +6427,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -7930,7 +6579,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -8376,7 +7025,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 10
+          "candidates": 12
         },
         {
           "id": "premier-league-selections",
@@ -8638,7 +7287,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -8860,7 +7509,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -8900,7 +7549,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -9118,7 +7767,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -9270,7 +7919,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -9716,7 +8365,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 10
+          "candidates": 12
         },
         {
           "id": "premier-league-selections",
@@ -9978,7 +8627,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -10200,7 +8849,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -10240,7 +8889,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -10458,7 +9107,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -10610,7 +9259,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -11056,7 +9705,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 10
+          "candidates": 12
         },
         {
           "id": "premier-league-selections",
@@ -11318,7 +9967,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -11540,7 +10189,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -11580,7 +10229,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -11798,7 +10447,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -11950,7 +10599,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -12396,7 +11045,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 10
+          "candidates": 12
         },
         {
           "id": "premier-league-selections",
@@ -12663,7 +11312,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -12885,7 +11534,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -12925,7 +11574,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -13143,7 +11792,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -13295,18 +11944,16 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13344,15 +11991,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "BH",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13390,15 +12035,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "DZ",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13406,15 +12049,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "EG",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13475,15 +12116,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "IQ",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13511,15 +12150,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "JO",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13527,15 +12164,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "KW",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13543,15 +12178,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "LB",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13559,15 +12192,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "LY",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13584,18 +12215,16 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13613,15 +12242,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "OM",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13629,15 +12256,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "PS",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13664,18 +12289,16 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13692,18 +12315,16 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13721,15 +12342,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "SY",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13737,15 +12356,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "TN",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102394",
@@ -13768,15 +12385,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "YE",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 4",
-          "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -13793,18 +12408,16 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -13842,15 +12455,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "BH",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -13888,15 +12499,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "DZ",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -13904,15 +12513,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "EG",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -13973,15 +12580,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "IQ",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -14009,15 +12614,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "JO",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -14025,15 +12628,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "KW",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -14041,15 +12642,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "LB",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -14057,15 +12656,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "LY",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -14082,18 +12679,16 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -14111,15 +12706,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "OM",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -14127,15 +12720,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "PS",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -14162,18 +12753,16 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -14190,18 +12779,16 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -14219,15 +12806,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "SY",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -14235,15 +12820,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "TN",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102390",
@@ -14266,15 +12849,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "YE",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 3",
-          "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102393",
@@ -14291,14 +12872,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14344,7 +12925,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14390,7 +12971,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14406,7 +12987,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14475,7 +13056,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14511,7 +13092,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14527,7 +13108,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14543,7 +13124,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14559,7 +13140,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14580,14 +13161,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14613,7 +13194,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14629,7 +13210,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14660,14 +13241,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14688,14 +13269,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14721,7 +13302,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14737,7 +13318,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14768,7 +13349,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14789,14 +13370,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14842,7 +13423,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14888,7 +13469,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14904,7 +13485,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14973,7 +13554,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15009,7 +13590,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15025,7 +13606,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15041,7 +13622,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15057,7 +13638,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15078,14 +13659,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15111,7 +13692,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15127,7 +13708,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15158,14 +13739,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15186,14 +13767,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15219,7 +13800,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15235,7 +13816,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15266,7 +13847,7 @@
         {
           "channelName": "beIN SPORTS 1",
           "normalizedName": "beinsports1",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15287,14 +13868,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15340,7 +13921,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15386,7 +13967,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15402,7 +13983,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15476,7 +14057,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15512,7 +14093,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15528,7 +14109,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15544,7 +14125,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15560,7 +14141,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15581,14 +14162,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15614,7 +14195,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15630,7 +14211,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15661,14 +14242,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15689,14 +14270,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15722,7 +14303,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15738,7 +14319,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15769,7 +14350,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15851,16 +14432,6 @@
     },
     {
       "eventId": "mls-MLS-MAT-000ADL",
-      "sport": "football",
-      "competition": "Major League Soccer - Cup Playoffs",
-      "territory": "US",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "mls-MLS-MAT-000ADM",
       "sport": "football",
       "competition": "Major League Soccer - Cup Playoffs",
       "territory": "US",
@@ -16598,7 +15169,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -17170,7 +15741,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -17392,7 +15963,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -17432,7 +16003,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -17725,7 +16296,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -18323,7 +16894,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -18545,7 +17116,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -18585,7 +17156,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -18878,7 +17449,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -19450,7 +18021,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -19672,7 +18243,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -19712,7 +18283,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -20005,7 +18576,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -20577,7 +19148,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -20799,7 +19370,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -20839,7 +19410,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -21132,7 +19703,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -21730,7 +20301,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -21952,7 +20523,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -21992,7 +20563,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -22285,7 +20856,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -22883,7 +21454,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -23105,7 +21676,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -23145,7 +21716,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -23438,7 +22009,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -24010,7 +22581,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -24232,7 +22803,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -24272,7 +22843,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -24565,7 +23136,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -25163,7 +23734,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -25385,7 +23956,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -25425,7 +23996,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -25718,7 +24289,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -26316,7 +24887,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -26538,7 +25109,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -26578,7 +25149,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -26871,7 +25442,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -27469,7 +26040,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -27691,7 +26262,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -27731,7 +26302,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -28024,7 +26595,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -28596,7 +27167,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -28818,7 +27389,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -28858,7 +27429,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -29151,7 +27722,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -29723,7 +28294,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -29945,7 +28516,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -29985,7 +28556,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -30278,7 +28849,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -30850,7 +29421,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -31072,7 +29643,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -31112,7 +29683,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -31405,7 +29976,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -31977,7 +30548,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -32199,7 +30770,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -32239,7 +30810,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -32532,7 +31103,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -33104,7 +31675,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -33326,7 +31897,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -33366,7 +31937,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -33659,7 +32230,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -34231,7 +32802,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -34453,7 +33024,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -34493,7 +33064,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 27
+          "candidates": 25
         }
       ],
       "exactDestinations": [],
@@ -35694,7 +34265,7 @@
     "sport": [
       {
         "sport": "basketball",
-        "total": 2,
+        "total": 1,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -35708,10 +34279,10 @@
       },
       {
         "sport": "football",
-        "total": 2365,
-        "attempted": 152,
-        "exactCovered": 109,
-        "coveragePercentage": 4.6
+        "total": 2274,
+        "attempted": 146,
+        "exactCovered": 73,
+        "coveragePercentage": 3.2
       },
       {
         "sport": "formula1",
@@ -35747,8 +34318,8 @@
         "competition": "English Premier League",
         "total": 90,
         "attempted": 6,
-        "exactCovered": 1,
-        "coveragePercentage": 1.1
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "competition": "Formula 1",
@@ -35775,8 +34346,8 @@
         "competition": "LALIGA EA SPORTS",
         "total": 160,
         "attempted": 25,
-        "exactCovered": 90,
-        "coveragePercentage": 56.3
+        "exactCovered": 56,
+        "coveragePercentage": 35
       },
       {
         "competition": "Ligue 1",
@@ -35787,7 +34358,7 @@
       },
       {
         "competition": "Major League Soccer - Cup Playoffs",
-        "total": 3,
+        "total": 2,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -35808,9 +34379,9 @@
       },
       {
         "competition": "Premier League",
-        "total": 630,
-        "attempted": 42,
-        "exactCovered": 7,
+        "total": 540,
+        "attempted": 36,
+        "exactCovered": 6,
         "coveragePercentage": 1.1
       },
       {
@@ -35822,7 +34393,7 @@
       },
       {
         "competition": "Spanish Liga ACB",
-        "total": 2,
+        "total": 1,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -35866,10 +34437,10 @@
     "territory": [
       {
         "territory": "AE",
-        "total": 31,
-        "attempted": 31,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "total": 30,
+        "attempted": 30,
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "AL",
@@ -35887,28 +34458,28 @@
       },
       {
         "territory": "AO",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "AR",
-        "total": 8,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "AT",
-        "total": 14,
+        "total": 13,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "AU",
-        "total": 70,
+        "total": 69,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -35936,7 +34507,7 @@
       },
       {
         "territory": "BF",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -35950,35 +34521,35 @@
       },
       {
         "territory": "BH",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "BI",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "BJ",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "BO",
-        "total": 8,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "BR",
-        "total": 9,
+        "total": 8,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -35992,35 +34563,35 @@
       },
       {
         "territory": "BW",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CA",
-        "total": 27,
+        "total": 26,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CD",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CF",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CG",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36034,21 +34605,21 @@
       },
       {
         "territory": "CI",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CL",
-        "total": 8,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CM",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36062,14 +34633,14 @@
       },
       {
         "territory": "CO",
-        "total": 8,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CV",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36083,14 +34654,14 @@
       },
       {
         "territory": "DE",
-        "total": 16,
+        "total": 15,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "DJ",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36104,14 +34675,14 @@
       },
       {
         "territory": "DZ",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "EC",
-        "total": 8,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36125,28 +34696,28 @@
       },
       {
         "territory": "EG",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "ER",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ES",
-        "total": 24,
+        "total": 22,
         "attempted": 11,
         "exactCovered": 11,
-        "coveragePercentage": 45.8
+        "coveragePercentage": 50
       },
       {
         "territory": "ET",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36160,49 +34731,49 @@
       },
       {
         "territory": "FR",
-        "total": 19,
+        "total": 18,
         "attempted": 0,
         "exactCovered": 5,
-        "coveragePercentage": 26.3
+        "coveragePercentage": 27.8
       },
       {
         "territory": "GA",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "GB",
-        "total": 30,
-        "attempted": 9,
-        "exactCovered": 8,
-        "coveragePercentage": 26.7
+        "total": 29,
+        "attempted": 8,
+        "exactCovered": 6,
+        "coveragePercentage": 20.7
       },
       {
         "territory": "GH",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "GM",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "GN",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "GQ",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36216,14 +34787,14 @@
       },
       {
         "territory": "GW",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "GY",
-        "total": 8,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36265,10 +34836,10 @@
       },
       {
         "territory": "IQ",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "IS",
@@ -36279,17 +34850,17 @@
       },
       {
         "territory": "IT",
-        "total": 14,
+        "total": 13,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "JO",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "JP",
@@ -36300,7 +34871,7 @@
       },
       {
         "territory": "KE",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36314,7 +34885,7 @@
       },
       {
         "territory": "KM",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36328,10 +34899,10 @@
       },
       {
         "territory": "KW",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "LA",
@@ -36342,10 +34913,10 @@
       },
       {
         "territory": "LB",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "LK",
@@ -36356,14 +34927,14 @@
       },
       {
         "territory": "LR",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "LS",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36391,17 +34962,17 @@
       },
       {
         "territory": "LY",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "MA",
-        "total": 31,
-        "attempted": 31,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "total": 30,
+        "attempted": 30,
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "ME",
@@ -36412,21 +34983,21 @@
       },
       {
         "territory": "MG",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ML",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "MR",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36440,7 +35011,7 @@
       },
       {
         "territory": "MU",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36454,7 +35025,7 @@
       },
       {
         "territory": "MW",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36468,28 +35039,28 @@
       },
       {
         "territory": "MZ",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "NA",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "NE",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "NG",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36524,14 +35095,14 @@
       },
       {
         "territory": "OM",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "PE",
-        "total": 8,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36559,31 +35130,31 @@
       },
       {
         "territory": "PS",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "PT",
-        "total": 14,
+        "total": 13,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "PY",
-        "total": 8,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "QA",
-        "total": 31,
-        "attempted": 31,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "total": 30,
+        "attempted": 30,
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "RO",
@@ -36601,28 +35172,28 @@
       },
       {
         "territory": "RW",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SA",
-        "total": 31,
-        "attempted": 31,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "total": 30,
+        "attempted": 30,
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "SC",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SD",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36636,7 +35207,7 @@
       },
       {
         "territory": "SG",
-        "total": 9,
+        "total": 8,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36650,70 +35221,70 @@
       },
       {
         "territory": "SL",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SN",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SO",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SR",
-        "total": 8,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SS",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ST",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SY",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "SZ",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "TD",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "TG",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36727,15 +35298,15 @@
       },
       {
         "territory": "TN",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "TR",
-        "total": 8,
-        "attempted": 8,
+        "total": 7,
+        "attempted": 7,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
@@ -36748,7 +35319,7 @@
       },
       {
         "territory": "TZ",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36762,28 +35333,28 @@
       },
       {
         "territory": "UG",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "US",
-        "total": 72,
+        "total": 70,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "UY",
-        "total": 8,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "VE",
-        "total": 8,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -36804,28 +35375,28 @@
       },
       {
         "territory": "YE",
-        "total": 31,
+        "total": 30,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 16.1
+        "exactCovered": 3,
+        "coveragePercentage": 10
       },
       {
         "territory": "ZA",
-        "total": 27,
+        "total": 26,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ZM",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ZW",
-        "total": 26,
+        "total": 25,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -37972,14 +36543,14 @@
     }
   ],
   "pipeline": {
-    "generatedAt": "2026-12-06T07:26:11.000Z",
+    "generatedAt": "2026-12-06T17:50:33.000Z",
     "scheduleMode": "priority-plus-rotating-secondary-markets",
     "requests": 72,
     "succeeded": 72,
     "failed": 0,
     "successRatio": 1,
     "minimumSuccessRatio": 0.8,
-    "detailRequests": 5,
+    "detailRequests": 0,
     "maximumDetailRequests": 12,
     "maximumArtworkRequests": 8,
     "sourceAttempts": [
@@ -38021,7 +36592,7 @@
       },
       {
         "sport": "football",
-        "territory": "JP",
+        "territory": "GB",
         "date": "2026-12-06",
         "status": "success"
       },
@@ -38051,7 +36622,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "IL",
+        "territory": "CN",
         "date": "2026-12-06",
         "status": "success"
       },
@@ -38075,7 +36646,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "DE",
+        "territory": "CA",
         "date": "2026-12-06",
         "status": "success"
       },
@@ -38099,7 +36670,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "TT",
+        "territory": "CA",
         "date": "2026-12-06",
         "status": "success"
       },
@@ -38123,7 +36694,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "RO",
+        "territory": "IT",
         "date": "2026-12-06",
         "status": "success"
       },
@@ -38165,7 +36736,7 @@
       },
       {
         "sport": "football",
-        "territory": "JP",
+        "territory": "GB",
         "date": "2026-12-07",
         "status": "success"
       },
@@ -38195,7 +36766,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "IL",
+        "territory": "CN",
         "date": "2026-12-07",
         "status": "success"
       },
@@ -38219,7 +36790,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "DE",
+        "territory": "CA",
         "date": "2026-12-07",
         "status": "success"
       },
@@ -38243,7 +36814,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "TT",
+        "territory": "CA",
         "date": "2026-12-07",
         "status": "success"
       },
@@ -38267,7 +36838,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "RO",
+        "territory": "IT",
         "date": "2026-12-07",
         "status": "success"
       },
@@ -38309,7 +36880,7 @@
       },
       {
         "sport": "football",
-        "territory": "JP",
+        "territory": "GB",
         "date": "2026-12-08",
         "status": "success"
       },
@@ -38339,7 +36910,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "IL",
+        "territory": "CN",
         "date": "2026-12-08",
         "status": "success"
       },
@@ -38363,7 +36934,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "DE",
+        "territory": "CA",
         "date": "2026-12-08",
         "status": "success"
       },
@@ -38387,7 +36958,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "TT",
+        "territory": "CA",
         "date": "2026-12-08",
         "status": "success"
       },
@@ -38411,7 +36982,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "RO",
+        "territory": "IT",
         "date": "2026-12-08",
         "status": "success"
       }
