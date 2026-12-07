@@ -49,6 +49,8 @@ For an existing Docker host, see the [catalog deployment guide](../docs/season-c
 
 ## Marketplace submission
 
+If your TheSportsDB agreement supplies a production API key, set it as the GitHub Actions repository secret `THESPORTSDB_API_KEY` for the feed refresh on main. Without it, the existing generator uses the public development key. Customer-facing credentials are issued separately by each marketplace.
+
 | Channel | Prepared integration | What the seller must configure |
 | --- | --- | --- |
 | RapidAPI | Import the [bulk feeds specification](published-feeds.openapi.yaml) and [season catalog specification](rapidapi.openapi.yaml) as two products, or select the operations appropriate to the plan. | Set the real origin, configure its private proxy secret, choose quotas and prices, and check a customer subscription. [RapidAPI provider setup](https://docs.rapidapi.com/docs/add-an-api-basics) |
