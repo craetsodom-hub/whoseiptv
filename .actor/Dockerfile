@@ -8,4 +8,5 @@ COPY --chown=node:node config /app/config
 COPY --chown=node:node marketplaces/apify/*.mjs ./
 ENV STANDALONE_EXPORT=1
 USER node
-CMD ["node", "actor.mjs"]
+WORKDIR /app
+CMD ["node", "marketplaces/apify/entrypoint.mjs"]

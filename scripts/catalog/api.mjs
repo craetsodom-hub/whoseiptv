@@ -209,7 +209,7 @@ export function catalogHandler({ snapshot, clock = Date.now, proxySecret, token,
     try {
       if (request.method !== 'GET') throw new RequestError(405, 'method_not_allowed', 'Use GET')
       const url = new URL(request.url, 'http://localhost')
-      if (url.pathname === '/livez') {
+      if (url.pathname === '/livez' || (url.pathname === '/' && request.headers['x-apify-container-server-readiness-probe'])) {
         response.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' })
         response.end(JSON.stringify({ status: 'alive' }))
         return
