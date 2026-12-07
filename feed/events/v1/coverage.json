@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:18:28.726Z",
+  "generatedAt": "2026-12-07T20:11:03.427Z",
   "adapters": [
     {
       "id": "bein-mena",
@@ -30,8 +30,9 @@
         "embedded-page-state",
         "json-ld"
       ],
-      "success": true,
-      "candidates": 0
+      "success": false,
+      "candidates": 0,
+      "failure": "HTTP 403"
     },
     {
       "id": "laliga-spain",
@@ -89,13 +90,14 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
       "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
+      "rejectionReason": "A permitted official source failed; no event-level destination was emitted."
     },
     {
       "eventId": "tsdb-2482274",
@@ -136,16 +138,6 @@
       "sport": "football",
       "competition": "Spanish Primera Federación Group 1",
       "territory": "ES",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "tsdb-2630290",
-      "sport": "cricket",
-      "competition": "One Day International Series",
-      "territory": "GB",
       "sourcesAttempted": [],
       "exactDestinations": [],
       "rightsWithoutEventDestination": [],
@@ -2446,6 +2438,16 @@
       "rejectionReason": "No permitted official source returned a verified event-level destination."
     },
     {
+      "eventId": "tsdb-2628071",
+      "sport": "cricket",
+      "competition": "International League T20",
+      "territory": "GB",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
       "eventId": "tsdb-2501485",
       "sport": "football",
       "competition": "English League Championship",
@@ -4740,10 +4742,10 @@
       "rejectionReason": "No permitted official source returned a verified event-level destination."
     },
     {
-      "eventId": "tsdb-2623114",
+      "eventId": "tsdb-2628072",
       "sport": "cricket",
-      "competition": "ICC World Test Championship",
-      "territory": "NZ",
+      "competition": "International League T20",
+      "territory": "GB",
       "sourcesAttempted": [],
       "exactDestinations": [],
       "rightsWithoutEventDestination": [],
@@ -5219,8 +5221,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -6564,8 +6567,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -7904,8 +7908,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -9244,8 +9249,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -10584,8 +10590,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -11929,8 +11936,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -12826,7 +12834,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -12872,7 +12880,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -12918,7 +12926,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -12934,7 +12942,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13008,7 +13016,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13044,7 +13052,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13060,7 +13068,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13076,7 +13084,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13092,7 +13100,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13120,7 +13128,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13146,7 +13154,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13162,7 +13170,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13200,7 +13208,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13228,7 +13236,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13254,7 +13262,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13270,7 +13278,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13301,7 +13309,7 @@
         {
           "channelName": "beIN SPORTS 4",
           "normalizedName": "beinsports4",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -30245,8 +30253,8 @@
         "coveragePercentage": 0
       },
       {
-        "competition": "ICC World Test Championship",
-        "total": 1,
+        "competition": "International League T20",
+        "total": 2,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -30275,13 +30283,6 @@
       {
         "competition": "Major League Soccer - Cup Playoffs",
         "total": 2,
-        "attempted": 0,
-        "exactCovered": 0,
-        "coveragePercentage": 0
-      },
-      {
-        "competition": "One Day International Series",
-        "total": 1,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -30605,10 +30606,10 @@
       },
       {
         "territory": "GB",
-        "total": 28,
+        "total": 29,
         "attempted": 7,
         "exactCovered": 6,
-        "coveragePercentage": 21.4
+        "coveragePercentage": 20.7
       },
       {
         "territory": "GH",
@@ -30829,7 +30830,7 @@
       },
       {
         "territory": "NZ",
-        "total": 3,
+        "total": 2,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -32214,14 +32215,14 @@
     }
   ],
   "pipeline": {
-    "generatedAt": "2026-12-07T08:00:02.000Z",
+    "generatedAt": "2026-12-07T19:54:27.000Z",
     "scheduleMode": "priority-plus-rotating-secondary-markets",
     "requests": 72,
     "succeeded": 72,
     "failed": 0,
     "successRatio": 1,
     "minimumSuccessRatio": 0.8,
-    "detailRequests": 2,
+    "detailRequests": 3,
     "maximumDetailRequests": 12,
     "maximumArtworkRequests": 8,
     "sourceAttempts": [
@@ -32263,7 +32264,7 @@
       },
       {
         "sport": "football",
-        "territory": "SE",
+        "territory": "SK",
         "date": "2026-12-07",
         "status": "success"
       },
@@ -32293,7 +32294,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "GR",
+        "territory": "SI",
         "date": "2026-12-07",
         "status": "success"
       },
@@ -32317,7 +32318,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "RO",
+        "territory": "AR",
         "date": "2026-12-07",
         "status": "success"
       },
@@ -32341,7 +32342,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "NZ",
+        "territory": "JM",
         "date": "2026-12-07",
         "status": "success"
       },
@@ -32365,7 +32366,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "US",
+        "territory": "TO",
         "date": "2026-12-07",
         "status": "success"
       },
@@ -32407,7 +32408,7 @@
       },
       {
         "sport": "football",
-        "territory": "SE",
+        "territory": "SK",
         "date": "2026-12-08",
         "status": "success"
       },
@@ -32437,7 +32438,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "GR",
+        "territory": "SI",
         "date": "2026-12-08",
         "status": "success"
       },
@@ -32461,7 +32462,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "RO",
+        "territory": "AR",
         "date": "2026-12-08",
         "status": "success"
       },
@@ -32485,7 +32486,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "NZ",
+        "territory": "JM",
         "date": "2026-12-08",
         "status": "success"
       },
@@ -32509,7 +32510,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "US",
+        "territory": "TO",
         "date": "2026-12-08",
         "status": "success"
       },
@@ -32551,7 +32552,7 @@
       },
       {
         "sport": "football",
-        "territory": "SE",
+        "territory": "SK",
         "date": "2026-12-09",
         "status": "success"
       },
@@ -32581,7 +32582,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "GR",
+        "territory": "SI",
         "date": "2026-12-09",
         "status": "success"
       },
@@ -32605,7 +32606,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "RO",
+        "territory": "AR",
         "date": "2026-12-09",
         "status": "success"
       },
@@ -32629,7 +32630,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "NZ",
+        "territory": "JM",
         "date": "2026-12-09",
         "status": "success"
       },
@@ -32653,7 +32654,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "US",
+        "territory": "TO",
         "date": "2026-12-09",
         "status": "success"
       }
