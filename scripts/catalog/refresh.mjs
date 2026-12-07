@@ -38,7 +38,7 @@ async function inputPaths(directory) {
     .map(entry => join(directory, entry.name)).sort()
 }
 
-export function startCatalogRefresh({ path, intervalMs, worldwide, inputDirectory }) {
+export function startCatalogRefresh({ path, intervalMs, worldwide, inputDirectory, verify }) {
   const controller = new AbortController()
   const { signal } = controller
   let timer
@@ -53,7 +53,7 @@ export function startCatalogRefresh({ path, intervalMs, worldwide, inputDirector
     const startedAt = new Date().toISOString()
     try {
       const inputs = await inputPaths(inputDirectory)
-      const { outcome, report } = await refreshCatalog({ path, worldwide, signal, build: async candidate => {
+      const { outcome, report } = await refreshCatalog({ path, worldwide, verify, signal, build: async candidate => {
         const { stderr } = await exec(process.execPath, [builder, candidate, ...inputs], {
           env: { ...process.env, CATALOG_PREVIOUS_PATH: path },
           signal, timeout: BUILD_TIMEOUT_MS, maxBuffer: 128 * 1024

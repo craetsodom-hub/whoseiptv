@@ -3,7 +3,7 @@
   "type": "object",
   "schemaVersion": 1,
   "properties": {
-    "dataset": { "title": "Dataset", "type": "string", "description": "Export fixtures with broadcasts and prices, competitions with organizer logos, or clubs and other organizations with logos.", "editor": "select", "enum": ["fixtures", "competitions", "organizations"], "default": "fixtures" },
+    "dataset": { "title": "Dataset", "type": "string", "description": "Select a catalog table or a published feed. Published feeds are full snapshots. Their document metadata is saved in EXPORT_SUMMARY.", "editor": "select", "enum": ["fixtures", "competitions", "organizations", "coverage", "seasons", "offers", "competition-inventory", "events", "broadcast-coverage", "season-times"], "default": "fixtures" },
     "sport": { "title": "Sport", "type": "string", "description": "Sport ID such as football or formula1.", "editor": "textfield" },
     "competition": { "title": "Competition", "type": "string", "description": "Competition ID from the catalog.", "editor": "textfield" },
     "season": { "title": "Season", "type": "string", "description": "Season ID from the catalog.", "editor": "textfield" },

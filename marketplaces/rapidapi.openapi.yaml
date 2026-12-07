@@ -117,6 +117,56 @@ paths:
         - $ref: '#/components/parameters/Generation'
       responses:
         '200': { $ref: '#/components/responses/Page' }
+  /v1/seasons:
+    get:
+      operationId: listSeasons
+      summary: Season inventories including fixture IDs and market evidence
+      parameters:
+        - $ref: '#/components/parameters/Sport'
+        - $ref: '#/components/parameters/Competition'
+        - $ref: '#/components/parameters/Season'
+        - $ref: '#/components/parameters/Kind'
+        - $ref: '#/components/parameters/LeagueCountry'
+        - $ref: '#/components/parameters/Offset'
+        - $ref: '#/components/parameters/Limit'
+        - $ref: '#/components/parameters/Generation'
+      responses:
+        '200': { $ref: '#/components/responses/Page' }
+        '400': { description: Invalid filter. }
+        '401': { description: Authentication required. }
+        '409': { description: Catalog refreshed. Restart pagination. }
+        '503': { description: No validated snapshot is available. }
+  /v1/offers:
+    get:
+      operationId: listOffers
+      summary: Current subscription prices and their fixture and destination scope
+      parameters:
+        - $ref: '#/components/parameters/Country'
+        - $ref: '#/components/parameters/Competition'
+        - $ref: '#/components/parameters/Offset'
+        - $ref: '#/components/parameters/Limit'
+        - $ref: '#/components/parameters/Generation'
+      responses:
+        '200': { $ref: '#/components/responses/Page' }
+        '400': { description: Invalid filter. }
+        '401': { description: Authentication required. }
+        '409': { description: Catalog refreshed. Restart pagination. }
+        '503': { description: No validated snapshot is available. }
+  /v1/competition-inventory:
+    get:
+      operationId: listCompetitionInventory
+      summary: Published competition inventories by country including international editions
+      parameters:
+        - $ref: '#/components/parameters/Country'
+        - $ref: '#/components/parameters/Offset'
+        - $ref: '#/components/parameters/Limit'
+        - $ref: '#/components/parameters/Generation'
+      responses:
+        '200': { $ref: '#/components/responses/Page' }
+        '400': { description: Invalid filter. }
+        '401': { description: Authentication required. }
+        '409': { description: Catalog refreshed. Restart pagination. }
+        '503': { description: No validated snapshot is available. }
 components:
   parameters:
     Sport:
