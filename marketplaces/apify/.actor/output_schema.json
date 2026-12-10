@@ -1,0 +1,16 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Sports data export",
+  "properties": {
+    "records": {
+      "type": "string",
+      "title": "Exported records",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Record count and feed metadata",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/EXPORT_SUMMARY"
+    }
+  }
+}

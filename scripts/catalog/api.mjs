@@ -147,6 +147,9 @@ function fixtures(index, url, now, exactOnly) {
 }
 
 const routeFilters = {
+  '/v1/seasons': new Set(['sport', 'competition', 'season', 'leagueCountry', 'kind', 'offset', 'limit', 'generation']),
+  '/v1/offers': new Set(['country', 'competition', 'offset', 'limit', 'generation']),
+  '/v1/competition-inventory': new Set(['country', 'offset', 'limit', 'generation']),
   '/v1/competitions': new Set(['sport', 'competition', 'season', 'leagueCountry', 'kind', 'offset', 'limit', 'generation']),
   '/v1/organizations': new Set(['kind', 'country', 'organization', 'offset', 'limit', 'generation']),
   '/v1/coverage': new Set(['sport', 'competition', 'season', 'leagueCountry', 'country', 'kind', 'offset', 'limit', 'generation'])
@@ -164,7 +167,18 @@ function route(index, url, now, exactOnly) {
   const allowed = routeFilters[url.pathname]
   if (!allowed) throw new RequestError(404, 'not_found', 'Route not found')
   const query = queryFor(url, allowed)
+  if (url.pathname === '/v1/offers') {
+    const offers = [...index.offers.values()].filter(row => isFresh(row, now) &&
+      (!query.country || row.country === query.country) && (!query.competition || row.competitionIds.includes(query.competition)))
+    return page(index, query, offers)
+  }
+  if (url.pathname === '/v1/competition-inventory') {
+    const inventory = [...index.competitionInventory.values()].filter(row =>
+      isFresh(row, now) && (!query.country || row.country === query.country))
+    return page(index, query, inventory)
+  }
   const seasons = scopeFor(index, query)
+  if (url.pathname === '/v1/seasons') return page(index, query, seasons.filter(row => isFresh(row, now)))
   if (url.pathname === '/v1/coverage') {
     return page(index, query, seasons.map(season => coverageRow(index, season, query.country, now)))
   }
@@ -188,14 +202,14 @@ function equalSecret(supplied, expected) {
   return left.length === right.length && timingSafeEqual(left, right)
 }
 
-export function catalogHandler({ snapshot, clock = Date.now, proxySecret, token, exactOnly = false }) {
+export function catalogHandler({ snapshot, clock = Date.now, proxySecret, token, exactOnly = false, publishedFeed }) {
   return async (request, response) => {
     let status = 200
     let body
     try {
       if (request.method !== 'GET') throw new RequestError(405, 'method_not_allowed', 'Use GET')
       const url = new URL(request.url, 'http://localhost')
-      if (url.pathname === '/livez') {
+      if (url.pathname === '/livez' || (url.pathname === '/' && request.headers['x-apify-container-server-readiness-probe'])) {
         response.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' })
         response.end(JSON.stringify({ status: 'alive' }))
         return
@@ -203,6 +217,14 @@ export function catalogHandler({ snapshot, clock = Date.now, proxySecret, token,
       if ((proxySecret || token) && !equalSecret(request.headers['x-rapidapi-proxy-secret'], proxySecret) &&
           !equalSecret(request.headers.authorization, token ? `Bearer ${token}` : null)) {
         throw new RequestError(401, 'unauthorized', 'Authentication required')
+      }
+      if (url.pathname.startsWith('/v1/feeds/')) {
+        queryFor(url, new Set())
+        const json = await publishedFeed?.(url.pathname.slice('/v1/feeds/'.length))
+        if (json == null) throw new RequestError(404, 'not_found', 'Feed not enabled')
+        response.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'private, no-store' })
+        response.end(json)
+        return
       }
       if (url.pathname === '/healthz') {
         const index = await snapshot()
