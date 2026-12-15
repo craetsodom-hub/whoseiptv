@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: whoseiptv-api-preview
+    runtime: docker
+    plan: free
+    healthCheckPath: /livez
+    autoDeployTrigger: commit
+    envVars:
+      - key: CATALOG_TOKEN
+        generateValue: true
+      - key: CATALOG_WORLDWIDE
+        value: "0"
+      - key: CATALOG_RELEASE_MODE
+        value: observed
+      - key: CATALOG_REFRESH_MINUTES
+        value: "180"
+      - key: PUBLISHED_FEEDS
+        value: events,broadcast-coverage,season-times

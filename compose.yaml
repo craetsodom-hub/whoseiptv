@@ -7,6 +7,9 @@ services:
       CATALOG_TOKEN: ${CATALOG_TOKEN:-}
       RAPIDAPI_PROXY_SECRET: ${RAPIDAPI_PROXY_SECRET:-}
       CATALOG_REFRESH_MINUTES: ${CATALOG_REFRESH_MINUTES:-180}
+      PUBLISHED_FEEDS: ${PUBLISHED_FEEDS:-}
+      CATALOG_RELEASE_MODE: ${CATALOG_RELEASE_MODE:-complete}
+      CATALOG_WORLDWIDE: ${CATALOG_WORLDWIDE:-1}
     volumes:
       - catalog_data:/var/lib/whoseiptv
     healthcheck:

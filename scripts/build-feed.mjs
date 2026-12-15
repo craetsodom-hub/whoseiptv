@@ -75,7 +75,10 @@ async function fetchWithCurlFallback(url, accept) {
     // retrying a 429 through a second transport doubles pressure on the source.
     if (fetchError?.status) throw fetchError;
     const curl = process.platform === "win32" ? "curl.exe" : "curl";
-    const result = await execFileAsync(curl, ["-L", "--fail", "--compressed", "--max-time", String(Math.ceil(REQUEST_TIMEOUT_MS / 1000)), "-A", "WhoseIPTV-Events/1.0", "-H", `Accept: ${accept}`, url], { maxBuffer: MAX_RESPONSE_CHARACTERS * 2 });
+    const result = await execFileAsync(curl, ["-L", "--fail", "--compressed", "--max-time", String(Math.ceil(REQUEST_TIMEOUT_MS / 1000)), "-A", "WhoseIPTV-Events/1.0", "-H", `Accept: ${accept}`, url], { maxBuffer: MAX_RESPONSE_CHARACTERS * 2 }).catch(() => {
+      // Child-process errors include the command line. The source URL may contain a private API key.
+      throw new Error("Source transport unavailable");
+    });
     if (!result.stdout || result.stdout.length > MAX_RESPONSE_CHARACTERS) throw fetchError;
     return result.stdout;
   } finally {

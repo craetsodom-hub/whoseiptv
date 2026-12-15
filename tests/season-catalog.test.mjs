@@ -7,7 +7,7 @@ import { test } from 'node:test'
 import { catalogHandler } from '../scripts/catalog/api.mjs'
 import { isImageAsset } from '../scripts/catalog/logo-assets.mjs'
 import { refreshCatalog } from '../scripts/catalog/refresh.mjs'
-import { auditRelease } from '../scripts/catalog/release.mjs'
+import { auditObserved, auditRelease } from '../scripts/catalog/release.mjs'
 import { indexCatalog } from '../scripts/catalog/model.mjs'
 import { parseAustralianOpen, parseNbaSeason } from '../scripts/catalog/season-expansion.mjs'
 import { verifyMarketplaceLaunch } from '../scripts/verify-marketplace-launch.mjs'
@@ -100,13 +100,20 @@ test('filters by distinct league and broadcast countries and suppresses expired 
   assert.deepEqual(data.broadcasts[0].offers, [])
   const only = await (await request('/v1/fixtures?country=GB&broadcastsOnly=true')).json()
   assert.equal(only.total, 1)
+  assert.equal((await (await request('/v1/offers?country=GB')).json()).data[0].id, 'uk-price')
+  assert.equal((await (await request('/v1/seasons?competition=league')).json()).data[0].expectedFixtureIds.length, 2)
+  assert.equal((await (await request('/v1/competition-inventory')).json()).total, 0)
+  assert.equal(auditObserved(index, { now }).ready, true)
+  assert.equal(auditObserved(index, { now: Date.parse(index.generatedAt) - 1 }).ready, false)
   const absent = await (await request('/v1/coverage?country=FR')).json()
   assert.equal(absent.data[0].marketStatus, 'not_covered')
   now = Date.parse('2026-11-27T11:00:00.000Z')
   const expired = await (await request('/v1/fixtures/first?country=GB')).json()
   assert.equal(expired.data.broadcasts[0].priceStatus, 'stale')
+  assert.equal((await (await request('/v1/offers')).json()).total, 0)
   assert.deepEqual(expired.data.broadcasts[0].offers, [])
   now = Date.parse(evidence.validUntil)
+  assert.equal(auditObserved(index, { now }).ready, false)
   const staleSchedule = await (await request('/v1/fixtures/first?country=GB')).json()
   assert.equal(staleSchedule.data.scheduleStatus, 'stale')
   assert.equal(staleSchedule.data.broadcastStatus, 'stale')

@@ -162,6 +162,23 @@ export function summarizeIssues(issues) {
   return Object.entries(issues).map(([type, { count }]) => `${type}=${count}`).join(', ')
 }
 
+// The observed product publishes reconciled inventories with explicit coverage gaps.
+// indexCatalog has already validated identifiers, dates, source evidence and all joins.
+export function auditObserved(index, { now = Date.now() } = {}) {
+  const issues = {}
+  const seasons = [...index.seasons.values()]
+  const stale = seasons.filter(row => !isFresh(row, now))
+  if (stale.length) issues.stale_season = { count: stale.length }
+  const generated = Date.parse(index.generatedAt)
+  const expires = Math.min(generated + 12 * 60 * 60_000, ...seasons.map(row => Date.parse(row.validUntil)))
+  if (generated > now || expires <= now) issues.invalid_snapshot_window = { count: 1 }
+  return {
+    profile: 'observed', ready: !Object.keys(issues).length, checkedAt: new Date(now).toISOString(),
+    validUntil: new Date(expires).toISOString(), issues,
+    counts: { seasons: seasons.length, fixtures: index.fixtures.size, offers: index.offers.size }
+  }
+}
+
 export async function verifyRelease(index, { worldwide = false, includeDetails = false } = {}) {
   const logoResults = await verifyLogoAssets(index)
   return auditRelease(index, { worldwide, logoResults, includeDetails })

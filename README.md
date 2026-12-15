@@ -71,3 +71,5 @@ npm run build
 ## Sports season catalog
 
 The [season catalog](docs/season-catalog.md) adds full fixture calendars, competition and country filters, club and organizer records, and verified broadcast prices. It includes a RapidAPI import specification and an Apify export Actor.
+
+The [marketplace guide](marketplaces/README.md) lists the available datasets, customer requests, free private deployment options and seller setup for each channel.

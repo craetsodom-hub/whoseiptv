@@ -139,6 +139,10 @@ export async function loadDomesticLeague(league, fetchJson, evidence) {
         }
         const participants = ['home', 'away'].map((role) => {
           const team = game.competitors.find((c) => c.homeAway === role)?.team
+          // ESPN can publish the final's date and TV listings before either finalist qualifies.
+          if (mls && /^(mls-cup(?:-final)?|.*-playoffs---.*)$/.test(stage) &&
+              game.status?.type?.name === 'STATUS_SCHEDULED' &&
+              team?.displayName?.toLowerCase() === 'tbd ' + role) return null
           if (
             !/^\d+$/.test(team?.id ?? '') ||
             !team.displayName ||
@@ -160,9 +164,9 @@ export async function loadDomesticLeague(league, fetchJson, evidence) {
               logo: asset(team.logo, team.links?.find((l) => l.rel?.includes('clubhouse'))?.href ?? url)
             })
           return { role, organizationId: id }
-        })
+        }).filter(Boolean)
         const pair = participants.map((p) => p.organizationId).join('/')
-        if ((!mls && matchups.has(pair)) || participants[0].organizationId === participants[1].organizationId)
+        if ((!mls && matchups.has(pair)) || (participants.length === 2 && participants[0].organizationId === participants[1].organizationId))
           throw new Error('Duplicate domestic league matchup ' + pair)
         matchups.add(pair)
         if (mls && stage === 'regular-season')
@@ -240,7 +244,7 @@ export async function loadDomesticLeague(league, fetchJson, evidence) {
           participants,
           broadcasts: [...broadcasts.values()]
         })
-        if (mls && stage !== 'regular-season' && game.series?.totalCompetitions === 3) {
+        if (mls && stage !== 'regular-season' && participants.length === 2 && game.series?.totalCompetitions === 3) {
           const key = [stage, ...participants.map((p) => p.organizationId).sort()].join('/')
           const entries = seriesGames.get(key) ?? []
           const winner = game.competitors.find((t) => t.winner)?.team?.id

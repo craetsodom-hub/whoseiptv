@@ -3,8 +3,9 @@ import { readFile, stat } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { catalogHandler } from './catalog/api.mjs'
 import { indexCatalog } from './catalog/model.mjs'
-import { summarizeIssues, verifyRelease } from './catalog/release.mjs'
+import { auditObserved, summarizeIssues, verifyRelease } from './catalog/release.mjs'
 import { startCatalogRefresh } from './catalog/refresh.mjs'
+import { publishedFeeds } from './catalog/published-feeds.mjs'
 
 const path = resolve(process.env.CATALOG_PATH ?? '.season-catalog/catalog.json')
 const host = process.env.CATALOG_HOST ?? '127.0.0.1'
@@ -13,8 +14,14 @@ const token = process.env.CATALOG_TOKEN
 const proxySecret = process.env.RAPIDAPI_PROXY_SECRET
 const local = ['127.0.0.1', '::1', 'localhost'].includes(host)
 const worldwide = process.env.CATALOG_WORLDWIDE === '1'
+const mode = process.env.CATALOG_RELEASE_MODE ?? 'complete'
+if (!['complete', 'observed'].includes(mode)) throw new Error('Invalid CATALOG_RELEASE_MODE')
+if (mode === 'observed' && (worldwide || process.env.CATALOG_REQUIRE_COMPLETE === '1')) {
+  throw new Error('Observed mode is incompatible with a required complete or worldwide catalog')
+}
+const verify = mode === 'observed' ? auditObserved : verifyRelease
 const refreshMinutes = Number(process.env.CATALOG_REFRESH_MINUTES ?? 0)
-const requireComplete = !local || Boolean(token || proxySecret) || worldwide || process.env.CATALOG_REQUIRE_COMPLETE === '1'
+const requireAudit = mode === 'observed' || !local || Boolean(token || proxySecret) || worldwide || process.env.CATALOG_REQUIRE_COMPLETE === '1'
 
 if (!local && !token && !proxySecret) {
   throw new Error('Set CATALOG_TOKEN or RAPIDAPI_PROXY_SECRET when binding to a non-local address')
@@ -37,8 +44,8 @@ async function loadSnapshot() {
     try {
       const index = indexCatalog(JSON.parse(await readFile(path, 'utf8')))
       let validUntil = Infinity
-      if (requireComplete) {
-        const report = await verifyRelease(index, { worldwide })
+      if (requireAudit) {
+        const report = await verify(index, { worldwide })
         if (!report.ready) throw new Error(`Catalog release blocked. ${summarizeIssues(report.issues)}`)
         validUntil = Date.parse(report.validUntil)
       }
@@ -61,15 +68,16 @@ function snapshot() {
   return pending
 }
 
-if (!requireComplete && refreshMinutes === 0) await snapshot()
+const publishedFeed = publishedFeeds(process.env.PUBLISHED_FEEDS)
+if (!requireAudit && refreshMinutes === 0 && !process.env.PUBLISHED_FEEDS) await snapshot()
 
-const server = createServer(catalogHandler({ snapshot, token, proxySecret, exactOnly: requireComplete }))
+const server = createServer(catalogHandler({ snapshot, token, proxySecret, exactOnly: requireAudit && mode === 'complete', publishedFeed }))
 let stopRefresh
 server.listen(port, host, () => {
   console.log(`Season catalog listening on ${host}:${port}`)
   if (refreshMinutes > 0) {
     stopRefresh = startCatalogRefresh({
-      path, intervalMs: refreshMinutes * 60_000, worldwide,
+      path, intervalMs: refreshMinutes * 60_000, worldwide, verify,
       inputDirectory: process.env.CATALOG_INPUT_DIR
     })
   }

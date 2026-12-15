@@ -41,6 +41,8 @@ jobs:
 
       - name: Build validated feed
         run: npm run build
+        env:
+          THESPORTSDB_API_KEY: ${{ secrets.THESPORTSDB_API_KEY }}
 
       - name: Record last-known-good state on failure
         if: failure()

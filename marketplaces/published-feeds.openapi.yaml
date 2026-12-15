@@ -1,0 +1,130 @@
+openapi: 3.0.3
+info:
+  title: WhoseIPTV Sports Feeds
+  version: 1.0.0
+  description: Bulk sports schedules, broadcaster evidence and season start times. Availability varies by sport, market and publication date. Configure the HTTPS origin and select the datasets included in your product.
+security:
+  - OriginBearer: []
+paths:
+  /v1/feeds/events:
+    get:
+      operationId: downloadEvents
+      summary: Download the current short-window sports schedule
+      description: Times are Unix seconds in UTC. Use destinationPrecision and sourceType to distinguish event-level listings from competition rights. Artwork fields contain links.
+      responses:
+        '200':
+          description: A validated schedule valid until validUntilEpochSeconds.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [schemaVersion, generatedAtEpochSeconds, validUntilEpochSeconds, events]
+                properties:
+                  schemaVersion: { type: integer, enum: [1] }
+                  generatedAtEpochSeconds: { type: integer, format: int64 }
+                  validUntilEpochSeconds: { type: integer, format: int64 }
+                  events:
+                    type: array
+                    items:
+                      type: object
+                      required: [id, title, sport, startUtcEpochSeconds, broadcasts]
+                      properties:
+                        id: { type: string }
+                        title: { type: string }
+                        sport: { type: string }
+                        startUtcEpochSeconds: { type: integer, format: int64 }
+                        broadcasts:
+                          type: array
+                          items:
+                            type: object
+                            properties:
+                              channelName: { type: string }
+                              sourceType: { type: string }
+                              sourceUrl: { type: string, format: uri }
+                              destinationPrecision: { type: string, enum: [channel, service, network] }
+                        broadcastRights: { type: array, items: { type: object } }
+        '400': { $ref: '#/components/responses/BadQuery' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '404': { $ref: '#/components/responses/Disabled' }
+        '503': { $ref: '#/components/responses/Unavailable' }
+  /v1/feeds/broadcast-coverage:
+    get:
+      operationId: downloadBroadcastCoverage
+      summary: Download the broadcast discovery report
+      description: Each row represents an event and territory examined during collection. The discovery inventory precedes final event selection. Compare pipeline.generatedAt with the event feed generation before joining the two.
+      responses:
+        '200':
+          description: Coverage by event, source, sport, competition and territory. The freshness window ends twelve hours after pipeline.generatedAt.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [generatedAt, adapters, events, summaries, allEventDestinations, pipeline]
+                properties:
+                  generatedAt: { type: string, format: date-time }
+                  adapters: { type: array, items: { type: object } }
+                  events:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        eventId: { type: string }
+                        territory: { type: string }
+                        rejectionReason: { type: string, nullable: true }
+                  summaries: { type: object }
+                  allEventDestinations: { type: array, items: { type: object } }
+                  pipeline: { type: object }
+        '400': { $ref: '#/components/responses/BadQuery' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '404': { $ref: '#/components/responses/Disabled' }
+        '503': { $ref: '#/components/responses/Unavailable' }
+  /v1/feeds/season-times:
+    get:
+      operationId: downloadSeasonTimes
+      summary: Download published season calendars and start-time changes
+      description: Join on stable event IDs. A null startsAt clears the last known start. Each season has its own check time, expiry and inventory status.
+      responses:
+        '200':
+          description: All currently valid seasons and their published event records.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [schemaVersion, generatedAt, seasons]
+                properties:
+                  schemaVersion: { type: integer, enum: [1] }
+                  generatedAt: { type: string, format: date-time }
+                  seasons:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id: { type: string }
+                        fixtureInventoryStatus: { type: string, enum: [complete, partial, unannounced] }
+                        checkedAt: { type: string, format: date-time }
+                        validUntil: { type: string, format: date-time }
+                        events:
+                          type: array
+                          items:
+                            type: object
+                            properties:
+                              id: { type: string }
+                              date: { type: string, format: date }
+                              status: { type: string }
+                              startsAt: { type: string, format: date-time, nullable: true }
+                              changedAt: { type: string, format: date-time }
+        '400': { $ref: '#/components/responses/BadQuery' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '404': { $ref: '#/components/responses/Disabled' }
+        '503': { $ref: '#/components/responses/Unavailable' }
+components:
+  securitySchemes:
+    OriginBearer:
+      type: http
+      scheme: bearer
+      description: Server-to-server credential for the origin. Marketplaces issue their own subscriber keys. RapidAPI can authenticate at the origin with its provider proxy secret.
+  responses:
+    BadQuery: { description: This operation accepts no query parameters. }
+    Unauthorized: { description: Origin authentication failed. }
+    Disabled: { description: The provider has not enabled this dataset. }
+    Unavailable: { description: The provider currently has no valid snapshot for this dataset. }
