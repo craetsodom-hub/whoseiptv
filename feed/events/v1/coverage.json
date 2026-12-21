@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:23:04.581Z",
+  "generatedAt": "2026-12-21T22:54:20.263Z",
   "adapters": [
     {
       "id": "bein-mena",
@@ -9,9 +9,8 @@
         "semantic-html",
         "embedded-json"
       ],
-      "success": false,
-      "candidates": 0,
-      "failure": "HTTP 403"
+      "success": true,
+      "candidates": 0
     },
     {
       "id": "sky-sports-uk",
@@ -22,7 +21,7 @@
         "semantic-html"
       ],
       "success": true,
-      "candidates": 16
+      "candidates": 15
     },
     {
       "id": "premier-league-selections",
@@ -80,9 +79,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -528,7 +526,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 16
+          "candidates": 15
         },
         {
           "id": "premier-league-selections",
@@ -541,20 +539,14 @@
           "candidates": 0
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "Sky Sports Football",
-          "normalizedName": "skysportsfootball",
-          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league"
-        },
-        {
-          "channelName": "Sky Sports Main Event",
-          "normalizedName": "skysportsmainevent",
-          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Sky Sports",
+          "TNT Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "tsdb-2494153",
@@ -794,9 +786,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -1017,9 +1008,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -1058,9 +1048,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -1277,9 +1266,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -1415,36 +1403,6 @@
         ]
       ],
       "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "tsdb-2573379",
-      "sport": "football",
-      "competition": "Saudi-Arabian Pro League",
-      "territory": "DE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "tsdb-2573379",
-      "sport": "football",
-      "competition": "Saudi-Arabian Pro League",
-      "territory": "ES",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "tsdb-2573379",
-      "sport": "football",
-      "competition": "Saudi-Arabian Pro League",
-      "territory": "US",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
     },
     {
       "eventId": "tsdb-2612849",
@@ -1477,6 +1435,16 @@
       "rejectionReason": "No permitted official source returned a verified event-level destination."
     },
     {
+      "eventId": "tsdb-2620641",
+      "sport": "cricket",
+      "competition": "Australian Big Bash League",
+      "territory": "NZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
       "eventId": "tsdb-2596115",
       "sport": "basketball",
       "competition": "NCAA Division I Basketball Mens",
@@ -1497,6 +1465,16 @@
       "rejectionReason": "No permitted official source returned a verified event-level destination."
     },
     {
+      "eventId": "tsdb-2620642",
+      "sport": "cricket",
+      "competition": "Australian Big Bash League",
+      "territory": "NZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
       "eventId": "sky-Hull City-Liverpool-1798306200000",
       "sport": "football",
       "competition": "Premier League",
@@ -1510,9 +1488,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -1958,7 +1935,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 16
+          "candidates": 15
         },
         {
           "id": "premier-league-selections",
@@ -2224,9 +2201,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -2447,9 +2423,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -2488,9 +2463,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -2707,9 +2681,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -2860,9 +2833,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -3308,7 +3280,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 16
+          "candidates": 15
         },
         {
           "id": "premier-league-selections",
@@ -3574,9 +3546,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -3797,9 +3768,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -3838,9 +3808,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -4057,9 +4026,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -4210,9 +4178,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -4658,7 +4625,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 16
+          "candidates": 15
         },
         {
           "id": "premier-league-selections",
@@ -4924,9 +4891,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -5147,9 +5113,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -5188,9 +5153,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -5407,9 +5371,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -5560,9 +5523,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -6008,7 +5970,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 16
+          "candidates": 15
         },
         {
           "id": "premier-league-selections",
@@ -6274,9 +6236,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -6497,9 +6458,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -6538,9 +6498,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -6757,9 +6716,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -6910,9 +6868,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -7358,7 +7315,7 @@
             "semantic-html"
           ],
           "success": true,
-          "candidates": 16
+          "candidates": 15
         },
         {
           "id": "premier-league-selections",
@@ -7624,9 +7581,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -7847,9 +7803,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -7888,9 +7843,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -8107,9 +8061,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -8234,6 +8187,4026 @@
     },
     {
       "eventId": "sky-Crystal Palace-Arsenal-1798398000000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ZW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AE",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AT",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Sky Deutschland"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AU",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Stan Sport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BF",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BH",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BI",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BJ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CA",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Fubo"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CD",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CF",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CI",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CL",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CV",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "DE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Sky Deutschland"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "DJ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "DZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "EC",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "EG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ER",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ES",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "DAZN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ET",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "FR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "CANAL+"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GA",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GB",
+      "sourcesAttempted": [
+        {
+          "id": "sky-sports-uk",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "parserTypes": [
+            "embedded-page-state",
+            "json-ld",
+            "semantic-html"
+          ],
+          "success": true,
+          "candidates": 15
+        },
+        {
+          "id": "premier-league-selections",
+          "sourceUrl": "https://www.premierleague.com/en/fixtures",
+          "parserTypes": [
+            "embedded-page-state",
+            "json-ld"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [
+        {
+          "channelName": "Sky Sports+",
+          "normalizedName": "skysportsplus",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league"
+        }
+      ],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GH",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GN",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GQ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "IQ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "IT",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Sky Italia"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "JO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "KE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "KM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "KW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "LB",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "LR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "LS",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "LY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MA",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ML",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MU",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "NA",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "NE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "NG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "OM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "PE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "PS",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "PT",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "DAZN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "PY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "QA",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "RW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SA",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SC",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SD",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SL",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SN",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SS",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ST",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TD",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TN",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TR",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "UG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "US",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "NBC Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "UY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "VE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "YE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ZA",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ZM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Hull City-Leeds United-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ZW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AE",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AT",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Sky Deutschland"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AU",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Stan Sport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BF",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BH",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BI",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BJ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CA",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Fubo"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CD",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CF",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CI",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CL",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CV",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "DE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Sky Deutschland"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "DJ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "DZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "EC",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "EG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ER",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ES",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "DAZN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ET",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "FR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "CANAL+"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GA",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GB",
+      "sourcesAttempted": [
+        {
+          "id": "sky-sports-uk",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "parserTypes": [
+            "embedded-page-state",
+            "json-ld",
+            "semantic-html"
+          ],
+          "success": true,
+          "candidates": 15
+        },
+        {
+          "id": "premier-league-selections",
+          "sourceUrl": "https://www.premierleague.com/en/fixtures",
+          "parserTypes": [
+            "embedded-page-state",
+            "json-ld"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [
+        {
+          "channelName": "Sky Sports Main Event",
+          "normalizedName": "skysportsmainevent",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league"
+        }
+      ],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GH",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GN",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GQ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "IQ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "IT",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Sky Italia"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "JO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "KE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "KM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "KW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "LB",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "LR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "LS",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "LY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MA",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ML",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MU",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "NA",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "NE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "NG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "OM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "PE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "PS",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "PT",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "DAZN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "PY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "QA",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "RW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SA",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SC",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SD",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SL",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SN",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SS",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ST",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TD",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TN",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TR",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "UG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "US",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "NBC Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "UY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "VE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "YE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ZA",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ZM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ZW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AE",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AT",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Sky Deutschland"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "AU",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Stan Sport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BF",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BH",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BI",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BJ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "BW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CA",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Fubo"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CD",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CF",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CI",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CL",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "CV",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "DE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Sky Deutschland"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "DJ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "DZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "EC",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "EG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ER",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ES",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "DAZN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ET",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "FR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "CANAL+"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GA",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GB",
+      "sourcesAttempted": [
+        {
+          "id": "sky-sports-uk",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "parserTypes": [
+            "embedded-page-state",
+            "json-ld",
+            "semantic-html"
+          ],
+          "success": true,
+          "candidates": 15
+        },
+        {
+          "id": "premier-league-selections",
+          "sourceUrl": "https://www.premierleague.com/en/fixtures",
+          "parserTypes": [
+            "embedded-page-state",
+            "json-ld"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [
+        {
+          "channelName": "Sky Sports Premier League",
+          "normalizedName": "skysportspremierleague",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league"
+        }
+      ],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GH",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GN",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GQ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "GY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "IQ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "IT",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "Sky Italia"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "JO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "KE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "KM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "KW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "LB",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "LR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "LS",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "LY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MA",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ML",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MU",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "MZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "NA",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "NE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "NG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "OM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "PE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "PS",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "PT",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "DAZN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "PY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "QA",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "RW",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SA",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SC",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SD",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SL",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SN",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SO",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SR",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SS",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ST",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "SZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TD",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TN",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TR",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "TZ",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "UG",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "US",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "NBC Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "UY",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "VE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "ESPN"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "YE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ZA",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
+      "sport": "football",
+      "competition": "Premier League",
+      "territory": "ZM",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "SuperSport"
+        ]
+      ],
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+    },
+    {
+      "eventId": "sky-Everton-Manchester City-1798575300000",
       "sport": "football",
       "competition": "Premier League",
       "territory": "ZW",
@@ -8260,9 +12233,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -8531,9 +12503,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -8606,9 +12577,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -8633,9 +12603,8 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": false,
-          "candidates": 0,
-          "failure": "HTTP 403"
+          "success": true,
+          "candidates": 0
         }
       ],
       "exactDestinations": [],
@@ -8725,23 +12694,23 @@
       },
       {
         "sport": "cricket",
-        "total": 2,
+        "total": 4,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "sport": "football",
-        "total": 576,
-        "attempted": 41,
-        "exactCovered": 6,
-        "coveragePercentage": 1
+        "total": 843,
+        "attempted": 59,
+        "exactCovered": 8,
+        "coveragePercentage": 0.9
       }
     ],
     "competition": [
       {
         "competition": "Australian Big Bash League",
-        "total": 2,
+        "total": 4,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -8750,8 +12719,8 @@
         "competition": "English Premier League",
         "total": 90,
         "attempted": 6,
-        "exactCovered": 1,
-        "coveragePercentage": 1.1
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "competition": "LALIGA EA SPORTS",
@@ -8769,17 +12738,10 @@
       },
       {
         "competition": "Premier League",
-        "total": 450,
-        "attempted": 30,
-        "exactCovered": 5,
+        "total": 720,
+        "attempted": 48,
+        "exactCovered": 8,
         "coveragePercentage": 1.1
-      },
-      {
-        "competition": "Saudi-Arabian Pro League",
-        "total": 3,
-        "attempted": 0,
-        "exactCovered": 0,
-        "coveragePercentage": 0
       },
       {
         "competition": "Supercoppa Italiana",
@@ -8792,35 +12754,35 @@
     "territory": [
       {
         "territory": "AE",
-        "total": 7,
-        "attempted": 7,
+        "total": 10,
+        "attempted": 10,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "AO",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "AR",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "AT",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "AU",
-        "total": 9,
+        "total": 12,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -8834,77 +12796,77 @@
       },
       {
         "territory": "BF",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "BH",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "BI",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "BJ",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "BO",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "BR",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "BW",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CA",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CD",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CF",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CG",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -8918,49 +12880,49 @@
       },
       {
         "territory": "CI",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CL",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CM",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CO",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "CV",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "DE",
-        "total": 8,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "DJ",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -8974,42 +12936,42 @@
       },
       {
         "territory": "DZ",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "EC",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "EG",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ER",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ES",
-        "total": 8,
+        "total": 10,
         "attempted": 1,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ET",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -9023,70 +12985,70 @@
       },
       {
         "territory": "FR",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "GA",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "GB",
-        "total": 6,
-        "attempted": 6,
-        "exactCovered": 6,
-        "coveragePercentage": 100
+        "total": 9,
+        "attempted": 9,
+        "exactCovered": 8,
+        "coveragePercentage": 88.9
       },
       {
         "territory": "GH",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "GM",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "GN",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "GQ",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "GW",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "GY",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "IQ",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -9100,210 +13062,210 @@
       },
       {
         "territory": "IT",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "JO",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "KE",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "KM",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "KW",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "LB",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "LR",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "LS",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "LY",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "MA",
-        "total": 7,
-        "attempted": 7,
+        "total": 10,
+        "attempted": 10,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "MG",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ML",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "MR",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "MU",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "MW",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "MZ",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "NA",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "NE",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "NG",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "NZ",
-        "total": 1,
+        "total": 3,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "OM",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "PE",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "PS",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "PT",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "PY",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "QA",
-        "total": 7,
-        "attempted": 7,
+        "total": 10,
+        "attempted": 10,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "RW",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SA",
-        "total": 7,
-        "attempted": 7,
+        "total": 10,
+        "attempted": 10,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SC",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SD",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -9317,154 +13279,154 @@
       },
       {
         "territory": "SG",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SL",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SN",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SO",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SR",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SS",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ST",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SY",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "SZ",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "TD",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "TG",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "TN",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "TR",
-        "total": 6,
-        "attempted": 6,
+        "total": 9,
+        "attempted": 9,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "TZ",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "UG",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "US",
-        "total": 11,
+        "total": 13,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "UY",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "VE",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "YE",
-        "total": 7,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ZA",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ZM",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "ZW",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -10611,14 +14573,14 @@
     }
   ],
   "pipeline": {
-    "generatedAt": "2026-12-21T15:05:33.000Z",
+    "generatedAt": "2026-12-21T22:36:20.000Z",
     "scheduleMode": "priority-plus-rotating-secondary-markets",
     "requests": 72,
     "succeeded": 72,
     "failed": 0,
     "successRatio": 1,
     "minimumSuccessRatio": 0.8,
-    "detailRequests": 0,
+    "detailRequests": 2,
     "maximumDetailRequests": 12,
     "maximumArtworkRequests": 8,
     "sourceAttempts": [
@@ -10660,7 +14622,7 @@
       },
       {
         "sport": "football",
-        "territory": "BR",
+        "territory": "NL",
         "date": "2026-12-21",
         "status": "success"
       },
@@ -10690,7 +14652,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "HR",
+        "territory": "LT",
         "date": "2026-12-21",
         "status": "success"
       },
@@ -10714,7 +14676,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "CH",
+        "territory": "CZ",
         "date": "2026-12-21",
         "status": "success"
       },
@@ -10738,7 +14700,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "BD",
+        "territory": "NZ",
         "date": "2026-12-21",
         "status": "success"
       },
@@ -10762,7 +14724,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "AR",
+        "territory": "US",
         "date": "2026-12-21",
         "status": "success"
       },
@@ -10804,7 +14766,7 @@
       },
       {
         "sport": "football",
-        "territory": "BR",
+        "territory": "NL",
         "date": "2026-12-22",
         "status": "success"
       },
@@ -10834,7 +14796,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "HR",
+        "territory": "LT",
         "date": "2026-12-22",
         "status": "success"
       },
@@ -10858,7 +14820,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "CH",
+        "territory": "CZ",
         "date": "2026-12-22",
         "status": "success"
       },
@@ -10882,7 +14844,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "BD",
+        "territory": "NZ",
         "date": "2026-12-22",
         "status": "success"
       },
@@ -10906,7 +14868,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "AR",
+        "territory": "US",
         "date": "2026-12-22",
         "status": "success"
       },
@@ -10948,7 +14910,7 @@
       },
       {
         "sport": "football",
-        "territory": "BR",
+        "territory": "NL",
         "date": "2026-12-23",
         "status": "success"
       },
@@ -10978,7 +14940,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "HR",
+        "territory": "LT",
         "date": "2026-12-23",
         "status": "success"
       },
@@ -11002,7 +14964,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "CH",
+        "territory": "CZ",
         "date": "2026-12-23",
         "status": "success"
       },
@@ -11026,7 +14988,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "BD",
+        "territory": "NZ",
         "date": "2026-12-23",
         "status": "success"
       },
@@ -11050,7 +15012,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "AR",
+        "territory": "US",
         "date": "2026-12-23",
         "status": "success"
       }
