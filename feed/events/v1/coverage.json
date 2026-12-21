@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:49:06.341Z",
+  "generatedAt": "2026-12-21T05:49:01.504Z",
   "adapters": [
     {
       "id": "bein-mena",
@@ -9,8 +9,9 @@
         "semantic-html",
         "embedded-json"
       ],
-      "success": true,
-      "candidates": 4
+      "success": false,
+      "candidates": 0,
+      "failure": "HTTP 403"
     },
     {
       "id": "sky-sports-uk",
@@ -30,8 +31,9 @@
         "embedded-page-state",
         "json-ld"
       ],
-      "success": true,
-      "candidates": 0
+      "success": false,
+      "candidates": 0,
+      "failure": "HTTP 403"
     },
     {
       "id": "laliga-spain",
@@ -66,40 +68,6 @@
   ],
   "events": [
     {
-      "eventId": "tsdb-2482290",
-      "sport": "football",
-      "competition": "Italian Serie A",
-      "territory": "AU",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "tsdb-2482290",
-      "sport": "football",
-      "competition": "Italian Serie A",
-      "territory": "NZ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "tsdb-2482290",
-      "sport": "football",
-      "competition": "Italian Serie A",
-      "territory": "US",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "Paramount+"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
       "eventId": "tsdb-2494153",
       "sport": "football",
       "competition": "English Premier League",
@@ -113,8 +81,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -569,8 +538,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -826,8 +796,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -1048,8 +1019,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -1088,8 +1060,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -1306,8 +1279,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -1468,17 +1442,30 @@
       "eventId": "tsdb-2573379",
       "sport": "football",
       "competition": "Saudi-Arabian Pro League",
-      "territory": "US",
-      "sourcesAttempted": [],
+      "territory": "TR",
+      "sourcesAttempted": [
+        {
+          "id": "bein-mena",
+          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
+          "parserTypes": [
+            "first-party-json-api",
+            "semantic-html",
+            "embedded-json"
+          ],
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
+        }
+      ],
       "exactDestinations": [],
       "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
+      "rejectionReason": "A permitted official source failed; no event-level destination was emitted."
     },
     {
-      "eventId": "tsdb-2540151",
+      "eventId": "tsdb-2573379",
       "sport": "football",
-      "competition": "Australian A-League",
-      "territory": "NZ",
+      "competition": "Saudi-Arabian Pro League",
+      "territory": "US",
       "sourcesAttempted": [],
       "exactDestinations": [],
       "rightsWithoutEventDestination": [],
@@ -1535,6 +1522,46 @@
       "rejectionReason": "No permitted official source returned a verified event-level destination."
     },
     {
+      "eventId": "tsdb-2620641",
+      "sport": "cricket",
+      "competition": "Australian Big Bash League",
+      "territory": "US",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2596115",
+      "sport": "basketball",
+      "competition": "NCAA Division I Basketball Mens",
+      "territory": "US",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2620642",
+      "sport": "cricket",
+      "competition": "Australian Big Bash League",
+      "territory": "AU",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2620642",
+      "sport": "cricket",
+      "competition": "Australian Big Bash League",
+      "territory": "US",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
       "eventId": "sky-Hull City-Liverpool-1798306200000",
       "sport": "football",
       "competition": "Premier League",
@@ -1548,8 +1575,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -2004,8 +2032,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -2261,8 +2290,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -2483,8 +2513,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -2523,8 +2554,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -2741,8 +2773,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -2893,8 +2926,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -3349,8 +3383,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -3606,8 +3641,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -3828,8 +3864,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -3868,8 +3905,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -4086,8 +4124,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -4238,8 +4277,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -4694,8 +4734,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -4951,8 +4992,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -5173,8 +5215,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -5213,8 +5256,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -5431,8 +5475,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -5583,8 +5628,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -6039,8 +6085,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -6296,8 +6343,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -6518,8 +6566,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -6558,8 +6607,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -6776,8 +6826,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -6928,8 +6979,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -7384,8 +7436,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -7641,8 +7694,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -7863,8 +7917,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -7903,8 +7958,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -8121,8 +8177,9 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
@@ -8255,1396 +8312,6 @@
       "rightsWithoutEventDestination": [
         [
           "SuperSport"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "AE",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 4
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "AT",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "AU",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "BE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "BH",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "CH",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "DE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "DK",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "DZ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "EG",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "ES",
-      "sourcesAttempted": [
-        {
-          "id": "laliga-spain",
-          "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
-          "parserTypes": [
-            "embedded-page-state",
-            "json-ld",
-            "semantic-table"
-          ],
-          "success": true,
-          "candidates": 0
-        }
-      ],
-      "exactDestinations": [
-        {
-          "channelName": "Movistar LALIGA",
-          "normalizedName": "movistarlaliga",
-          "sourceUrl": "https://www.laliga.com/laliga-easports/resultados"
-        }
-      ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "FI",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "FR",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "DAZN",
-          "Disney+"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "IQ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "IS",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "IT",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "JO",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "KW",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "LB",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "LY",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "MA",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 4
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "NZ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "OM",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "PS",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "PT",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "QA",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 4
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "SA",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 4
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "SE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "SY",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "TN",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "US",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN",
-          "ESPN+"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102409",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "YE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "AE",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 4
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "AT",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "AU",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "BE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "BH",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "CH",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "DE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "DK",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "DZ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "EG",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "ES",
-      "sourcesAttempted": [
-        {
-          "id": "laliga-spain",
-          "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
-          "parserTypes": [
-            "embedded-page-state",
-            "json-ld",
-            "semantic-table"
-          ],
-          "success": true,
-          "candidates": 0
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "DAZN",
-          "Movistar Plus+"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "FI",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "FR",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "DAZN",
-          "Disney+"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "IQ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "IS",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "IT",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "JO",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "KW",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "LB",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "LY",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "MA",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 4
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "NZ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "OM",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "PS",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "PT",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "QA",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 4
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "SA",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 4
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "SE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "SY",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "TN",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "US",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN",
-          "ESPN+"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102414",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "YE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "AE",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 4
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "AT",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "AU",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "BE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "BH",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "CH",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "DE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "DK",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "DZ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "EG",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "ES",
-      "sourcesAttempted": [
-        {
-          "id": "laliga-spain",
-          "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
-          "parserTypes": [
-            "embedded-page-state",
-            "json-ld",
-            "semantic-table"
-          ],
-          "success": true,
-          "candidates": 0
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "DAZN",
-          "Movistar Plus+"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "FI",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "FR",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "DAZN",
-          "Disney+"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "IQ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "IS",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "IT",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "JO",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "KW",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "LB",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "LY",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "MA",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 4
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "NZ",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "OM",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "PS",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "PT",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "QA",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 4
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "SA",
-      "sourcesAttempted": [
-        {
-          "id": "bein-mena",
-          "sourceUrl": "https://www.beinsports.com/en-mena/tv-guide",
-          "parserTypes": [
-            "first-party-json-api",
-            "semantic-html",
-            "embedded-json"
-          ],
-          "success": true,
-          "candidates": 4
-        }
-      ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "SE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "SY",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "TN",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "US",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "ESPN",
-          "ESPN+"
-        ]
-      ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
-    },
-    {
-      "eventId": "laliga-102412",
-      "sport": "football",
-      "competition": "LALIGA EA SPORTS",
-      "territory": "YE",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
         ]
       ],
       "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
@@ -9663,24 +8330,18 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -9718,20 +8379,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "BH",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -9769,20 +8423,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "DZ",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -9790,20 +8437,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "EG",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -9863,20 +8503,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "IQ",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -9904,20 +8537,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "JO",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -9925,20 +8551,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "KW",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -9946,20 +8565,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "LB",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -9967,20 +8579,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "LY",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -9996,24 +8601,18 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -10031,20 +8630,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "OM",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -10052,20 +8644,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "PS",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -10091,24 +8676,18 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -10124,24 +8703,18 @@
             "semantic-html",
             "embedded-json"
           ],
-          "success": true,
-          "candidates": 4
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -10159,20 +8732,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "SY",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -10180,20 +8746,13 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "TN",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     },
     {
       "eventId": "laliga-102410",
@@ -10216,57 +8775,43 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "YE",
       "sourcesAttempted": [],
-      "exactDestinations": [
-        {
-          "channelName": "beIN SPORTS 2",
-          "normalizedName": "beinsports2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        },
-        {
-          "channelName": "beIN SPORTS EN 2",
-          "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900"
-        }
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [
+        [
+          "beIN Sports"
+        ]
       ],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": null
+      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
     }
   ],
   "summaries": {
     "sport": [
       {
         "sport": "basketball",
-        "total": 2,
+        "total": 3,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "sport": "cricket",
-        "total": 2,
+        "total": 5,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "sport": "football",
-        "total": 676,
-        "attempted": 56,
-        "exactCovered": 24,
-        "coveragePercentage": 3.6
+        "total": 577,
+        "attempted": 42,
+        "exactCovered": 6,
+        "coveragePercentage": 1
       }
     ],
     "competition": [
       {
-        "competition": "Australian A-League",
-        "total": 1,
-        "attempted": 0,
-        "exactCovered": 0,
-        "coveragePercentage": 0
-      },
-      {
         "competition": "Australian Big Bash League",
-        "total": 2,
+        "total": 5,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -10279,22 +8824,15 @@
         "coveragePercentage": 1.1
       },
       {
-        "competition": "Italian Serie A",
-        "total": 3,
-        "attempted": 0,
+        "competition": "LALIGA EA SPORTS",
+        "total": 32,
+        "attempted": 5,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
-        "competition": "LALIGA EA SPORTS",
-        "total": 128,
-        "attempted": 20,
-        "exactCovered": 18,
-        "coveragePercentage": 14.1
-      },
-      {
         "competition": "NCAA Division I Basketball Mens",
-        "total": 2,
+        "total": 3,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -10308,8 +8846,8 @@
       },
       {
         "competition": "Saudi-Arabian Pro League",
-        "total": 3,
-        "attempted": 0,
+        "total": 4,
+        "attempted": 1,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
@@ -10324,10 +8862,10 @@
     "territory": [
       {
         "territory": "AE",
-        "total": 10,
-        "attempted": 10,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "total": 7,
+        "attempted": 7,
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "AO",
@@ -10345,21 +8883,21 @@
       },
       {
         "territory": "AT",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "AU",
-        "total": 13,
+        "total": 10,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "BE",
-        "total": 4,
+        "total": 1,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -10373,10 +8911,10 @@
       },
       {
         "territory": "BH",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "BI",
@@ -10443,7 +8981,7 @@
       },
       {
         "territory": "CH",
-        "total": 4,
+        "total": 1,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -10485,7 +9023,7 @@
       },
       {
         "territory": "DE",
-        "total": 11,
+        "total": 8,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -10499,17 +9037,17 @@
       },
       {
         "territory": "DK",
-        "total": 4,
+        "total": 1,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "DZ",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "EC",
@@ -10520,10 +9058,10 @@
       },
       {
         "territory": "EG",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "ER",
@@ -10534,10 +9072,10 @@
       },
       {
         "territory": "ES",
-        "total": 11,
-        "attempted": 4,
-        "exactCovered": 1,
-        "coveragePercentage": 9.1
+        "total": 8,
+        "attempted": 1,
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "ET",
@@ -10548,14 +9086,14 @@
       },
       {
         "territory": "FI",
-        "total": 4,
+        "total": 1,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "FR",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -10618,31 +9156,31 @@
       },
       {
         "territory": "IQ",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "IS",
-        "total": 4,
+        "total": 1,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "IT",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "JO",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "KE",
@@ -10660,17 +9198,17 @@
       },
       {
         "territory": "KW",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "LB",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "LR",
@@ -10688,17 +9226,17 @@
       },
       {
         "territory": "LY",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "MA",
-        "total": 10,
-        "attempted": 10,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "total": 7,
+        "attempted": 7,
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "MG",
@@ -10765,17 +9303,17 @@
       },
       {
         "territory": "NZ",
-        "total": 6,
+        "total": 1,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "territory": "OM",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "PE",
@@ -10786,14 +9324,14 @@
       },
       {
         "territory": "PS",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "PT",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -10807,10 +9345,10 @@
       },
       {
         "territory": "QA",
-        "total": 10,
-        "attempted": 10,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "total": 7,
+        "attempted": 7,
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "RW",
@@ -10821,10 +9359,10 @@
       },
       {
         "territory": "SA",
-        "total": 10,
-        "attempted": 10,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "total": 7,
+        "attempted": 7,
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "SC",
@@ -10842,7 +9380,7 @@
       },
       {
         "territory": "SE",
-        "total": 4,
+        "total": 1,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -10898,10 +9436,10 @@
       },
       {
         "territory": "SY",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "SZ",
@@ -10926,15 +9464,15 @@
       },
       {
         "territory": "TN",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "TR",
-        "total": 6,
-        "attempted": 6,
+        "total": 7,
+        "attempted": 7,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
@@ -10954,7 +9492,7 @@
       },
       {
         "territory": "US",
-        "total": 15,
+        "total": 14,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -10975,10 +9513,10 @@
       },
       {
         "territory": "YE",
-        "total": 10,
+        "total": 7,
         "attempted": 0,
-        "exactCovered": 1,
-        "coveragePercentage": 10
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "territory": "ZA",
@@ -11007,8 +9545,8 @@
         "sourceAdapter": "bein-mena",
         "total": 1,
         "attempted": 1,
-        "exactCovered": 1,
-        "coveragePercentage": 100
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "sourceAdapter": "bundesliga-active",
@@ -12143,164 +10681,20 @@
     }
   ],
   "pipeline": {
-    "generatedAt": "2026-12-20T21:32:16.000Z",
+    "generatedAt": "2026-12-21T05:31:18.000Z",
     "scheduleMode": "priority-plus-rotating-secondary-markets",
     "requests": 72,
     "succeeded": 72,
     "failed": 0,
     "successRatio": 1,
     "minimumSuccessRatio": 0.8,
-    "detailRequests": 6,
+    "detailRequests": 2,
     "maximumDetailRequests": 12,
     "maximumArtworkRequests": 8,
     "sourceAttempts": [
       {
         "sport": "football",
         "territory": "GB",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "US",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "ES",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "FR",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "DE",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "IT",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "NZ",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "US",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "ES",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "FR",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "DE",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "AR",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "tennis",
-        "territory": "GB",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "tennis",
-        "territory": "US",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "tennis",
-        "territory": "ES",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "tennis",
-        "territory": "IN",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "cricket",
-        "territory": "GB",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "cricket",
-        "territory": "IN",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "cricket",
-        "territory": "AU",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "cricket",
-        "territory": "TT",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "rugby",
-        "territory": "GB",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "rugby",
-        "territory": "FR",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "rugby",
-        "territory": "ZA",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "rugby",
-        "territory": "RO",
-        "date": "2026-12-20",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "GB",
         "date": "2026-12-21",
         "status": "success"
       },
@@ -12336,7 +10730,7 @@
       },
       {
         "sport": "football",
-        "territory": "NZ",
+        "territory": "TR",
         "date": "2026-12-21",
         "status": "success"
       },
@@ -12366,7 +10760,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "AR",
+        "territory": "IT",
         "date": "2026-12-21",
         "status": "success"
       },
@@ -12390,7 +10784,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "IN",
+        "territory": "DE",
         "date": "2026-12-21",
         "status": "success"
       },
@@ -12414,7 +10808,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "TT",
+        "territory": "US",
         "date": "2026-12-21",
         "status": "success"
       },
@@ -12438,7 +10832,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "RO",
+        "territory": "IE",
         "date": "2026-12-21",
         "status": "success"
       },
@@ -12480,7 +10874,7 @@
       },
       {
         "sport": "football",
-        "territory": "NZ",
+        "territory": "TR",
         "date": "2026-12-22",
         "status": "success"
       },
@@ -12510,7 +10904,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "AR",
+        "territory": "IT",
         "date": "2026-12-22",
         "status": "success"
       },
@@ -12534,7 +10928,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "IN",
+        "territory": "DE",
         "date": "2026-12-22",
         "status": "success"
       },
@@ -12558,7 +10952,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "TT",
+        "territory": "US",
         "date": "2026-12-22",
         "status": "success"
       },
@@ -12582,8 +10976,152 @@
       },
       {
         "sport": "rugby",
-        "territory": "RO",
+        "territory": "IE",
         "date": "2026-12-22",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "GB",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "US",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "ES",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "FR",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "DE",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "IT",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "TR",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "US",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "ES",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "FR",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "DE",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "IT",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "tennis",
+        "territory": "GB",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "tennis",
+        "territory": "US",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "tennis",
+        "territory": "ES",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "tennis",
+        "territory": "DE",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "cricket",
+        "territory": "GB",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "cricket",
+        "territory": "IN",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "cricket",
+        "territory": "AU",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "cricket",
+        "territory": "US",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "rugby",
+        "territory": "GB",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "rugby",
+        "territory": "FR",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "rugby",
+        "territory": "ZA",
+        "date": "2026-12-23",
+        "status": "success"
+      },
+      {
+        "sport": "rugby",
+        "territory": "IE",
+        "date": "2026-12-23",
         "status": "success"
       }
     ]
