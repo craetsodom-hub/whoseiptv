@@ -1,0 +1,78 @@
+name: Publish catalog to Cloudflare (free tier)
+
+# Builds the verified catalog snapshot, uploads it to Cloudflare KV as
+# meta + fixture chunks, and deploys the free-tier Worker that serves it.
+# A snapshot that is not sellable is never uploaded, so KV keeps the last
+# good snapshot until its validUntil, after which the Worker answers 503.
+#
+# Required GitHub secrets: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID,
+# CATALOG_TOKEN, RAPIDAPI_PROXY_SECRET.
+# Required GitHub variable: CLOUDFLARE_KV_NAMESPACE_ID.
+# Optional GitHub variable: CATALOG_PUBLIC_URL (Worker origin, for smoke test).
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/deploy-catalog-cloudflare.yml'
+      - 'deploy/cloudflare/**'
+      - 'scripts/catalog/api.mjs'
+      - 'scripts/catalog/model.mjs'
+      - 'scripts/publish-cloudflare-bundle.mjs'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalog-cloudflare
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Build full catalog
+        run: npm run catalog:build -- "$RUNNER_TEMP/catalog.json"
+      - name: Verify sellable and split into KV bundle
+        run: node scripts/publish-cloudflare-bundle.mjs "$RUNNER_TEMP/catalog.json" "$RUNNER_TEMP/bundle.json"
+      - name: Upload snapshot chunks to KV
+        run: >
+          npx --yes wrangler@4 kv bulk put "$RUNNER_TEMP/bundle.json"
+          --namespace-id "${{ vars.CLOUDFLARE_KV_NAMESPACE_ID }}" --remote
+      - name: Deploy Worker
+        working-directory: deploy/cloudflare
+        run: |
+          sed -i "s/REPLACE_WITH_KV_NAMESPACE_ID/${{ vars.CLOUDFLARE_KV_NAMESPACE_ID }}/" wrangler.toml
+          npx --yes wrangler@4 deploy
+      - name: Set Worker secrets
+        working-directory: deploy/cloudflare
+        env:
+          CATALOG_TOKEN: ${{ secrets.CATALOG_TOKEN }}
+          RAPIDAPI_PROXY_SECRET: ${{ secrets.RAPIDAPI_PROXY_SECRET }}
+        run: |
+          printf '%s' "$CATALOG_TOKEN" | npx --yes wrangler@4 secret put CATALOG_TOKEN
+          printf '%s' "$RAPIDAPI_PROXY_SECRET" | npx --yes wrangler@4 secret put RAPIDAPI_PROXY_SECRET
+      - name: Smoke test live API
+        if: vars.CATALOG_PUBLIC_URL != ''
+        env:
+          CATALOG_TOKEN: ${{ secrets.CATALOG_TOKEN }}
+        run: |
+          curl --fail --silent "${{ vars.CATALOG_PUBLIC_URL }}/livez"
+          curl --fail --silent -H "Authorization: Bearer $CATALOG_TOKEN" \
+            "${{ vars.CATALOG_PUBLIC_URL }}/healthz"
+          curl --fail --silent -H "Authorization: Bearer $CATALOG_TOKEN" \
+            "${{ vars.CATALOG_PUBLIC_URL }}/v1/coverage?limit=1" > /dev/null
+          echo "Catalog API live and fresh."
