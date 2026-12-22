@@ -12,6 +12,10 @@ LaLiga listings include verified US and French viewing plans. Australian listing
 
 The builder also refreshes the published 2026/27 NBA regular-season schedule, the 2027 men’s and women’s Six Nations and Ashes fixture lists, and the 2027 Australian Open tournament dates. It imports the NBA’s named US broadcasters, rugby rights by market, and Ashes broadcaster announcements. The Australian Open edition appears in coverage while its individual match schedule is pending.
 
+Exact listings also come from ESPN's per-fixture national listings for the Premier League and UEFA cups (US), LaLiga's own operator table for Spain, DAZN Italy for every Serie A match, the DFL Friday/Saturday (Sky) and Sunday (DAZN) split for Germany, and beIN Sports' own EPG for MENA: Arabic numbered feeds, EN 1/2 English feeds and beIN 4K, exact channel only, for the roughly one-week EPG window. Every adapter is fail-closed: if the official page stops carrying the quoted claim, or a fixture cannot be matched uniquely, no listing is added. A network rights holder is never turned into a guessed subchannel.
+
+Run `npm run coverage:report -- --markdown` on a built snapshot to quantify fixtures, exact listings, network-only listings, airtimes and countries per competition, and to see the biggest remaining gaps.
+
 ## Build and serve
 
 ```sh

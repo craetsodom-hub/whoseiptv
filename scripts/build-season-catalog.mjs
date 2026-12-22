@@ -21,6 +21,10 @@ import { domesticLeagues, europeanCups, loadDomesticLeague, loadEuropeanCup } fr
 import { addLeaguePassMarket, confirmsInternationalLeaguePass, leaguePassMarkets, leaguePassSources } from './catalog/nba-league-pass.mjs'
 import { parseRugbyWorldCup, rugbyWorldCup } from './catalog/rugby-world-cup.mjs'
 import { loadNhlSeason, nhlPrimeOffers, nhlPrimePricing, nhlPrimeRights } from './catalog/nhl.mjs'
+import {
+  addBeinMena, addBundesligaGermany, addEspnGeoBroadcasts, addLaligaSpain, addSerieAItaly,
+  beinMenaApiUrl, bundesligaGermanySource, espnScoreboardUrl, laligaRoundUrl, serieAItalySource
+} from './catalog/more-broadcasts.mjs'
 
 const exec = promisify(execFile)
 const MAX_BYTES = 8 * 1024 * 1024
@@ -343,6 +347,53 @@ if (!timesOnly) {
     if (!bundesliga.offers?.some(offer => offer.id === 'us-bundesliga-fandango-free')) {
       addFreeBundesliga(bundesliga, await optionalPage(bundesligaFreeSource), verificationTimes())
     }
+  }
+  // Exact listings from additional official sources, all fail-closed:
+  // ESPN per-fixture national listings for the Premier League and UEFA cups,
+  // LaLiga's own operator table for Spain, DAZN Italy for Serie A, and the
+  // DFL Friday/Saturday/Sunday split for Germany.
+  const espnMonths = ['202607','202608','202609','202610','202611','202612','202701','202702','202703','202704','202705','202706']
+  const espnTargets = [
+    [football, 'eng.1'],
+    ...europeanCups.map(cup => [expanded.find(b => b.competitions[0].id === cup.id),
+      { 'uefa-champions-league': 'uefa.champions', 'uefa-europa-league': 'uefa.europa',
+        'uefa-conference-league': 'uefa.europa.conf' }[cup.id]])
+  ].filter(([batch]) => batch)
+  await Promise.all(espnTargets.map(async ([batch, slug]) => {
+    const pages = new Map()
+    for (let i = 0; i < espnMonths.length; i += 4) {
+      const group = espnMonths.slice(i, i + 4)
+      const results = await Promise.allSettled(group.map(month => json(espnScoreboardUrl(slug, month))))
+      results.forEach((result, j) => { if (result.status === 'fulfilled') pages.set(group[j], result.value) })
+    }
+    const added = addEspnGeoBroadcasts(batch, pages, verificationTimes(), month => espnScoreboardUrl(slug, month))
+    console.log(`Verified ${added} ESPN national listings for ${batch.competitions[0].id}.`)
+  }))
+  if (laliga) {
+    const roundPages = new Map()
+    for (let round = 1; round <= 38; round += 6) {
+      const group = Array.from({ length: Math.min(6, 39 - round) }, (_, i) => round + i)
+      const results = await Promise.allSettled(group.map(r => fetchText(laligaRoundUrl(r))))
+      results.forEach((result, j) => { if (result.status === 'fulfilled') roundPages.set(group[j], result.value) })
+    }
+    console.log(`Verified ${addLaligaSpain(laliga, roundPages, verificationTimes())} LaLiga Spain operator listings.`)
+  }
+  const serieA = expanded.find(batch => batch.competitions[0].id === 'serie-a')
+  if (serieA) console.log(`Verified ${addSerieAItaly(serieA, await optionalPage(serieAItalySource), verificationTimes())} Serie A Italy DAZN listings.`)
+  if (bundesliga) console.log(`Verified ${addBundesligaGermany(bundesliga, await optionalPage(bundesligaGermanySource), verificationTimes())} Bundesliga Germany listings.`)
+  // beIN Sports MENA exact channels (Arabic numbered + EN feeds) from beIN's
+  // own EPG. Window is about a week; distant fixtures stay unlisted.
+  try {
+    const payloads = []
+    for (let offset = 0; ; offset += 2000) {
+      const payload = JSON.parse(await fetchText(beinMenaApiUrl(offset), 32 * 1024 * 1024))
+      payloads.push(payload)
+      if (!Array.isArray(payload.rows) || payload.rows.length < 2000 || offset >= 8000) break
+    }
+    const counts = addBeinMena(batches, payloads, verificationTimes())
+    console.log('Verified beIN MENA exact-channel listings:', JSON.stringify(counts))
+  } catch (error) {
+    console.error(`beIN MENA listings unavailable. ${error.message}`)
   }
   const stanPricing = await optionalPage(footballViewing.stanPrice)
   await Promise.all(batches.filter(b => ['premier-league', ...europeanCups.map(c => c.id)].includes(b.competitions[0]?.id)).map(async b => {
