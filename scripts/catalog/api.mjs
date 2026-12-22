@@ -1,4 +1,3 @@
-import { timingSafeEqual } from 'node:crypto'
 import { isDate, isFresh, isId } from './model.mjs'
 import { isSupportedTerritory } from '../territories.mjs'
 
@@ -70,7 +69,7 @@ function coverageRow(index, season, country, now) {
     .map(market => {
       const fresh = isFresh(market, now)
       return { country: market.country, status: fresh ? 'observed' : 'stale',
-        listedFixtureCount: market.expectedListedFixtureIds.length, sourceUrl: market.sourceUrl,
+        listedFixtureCount: market.listedFixtureCount ?? market.expectedListedFixtureIds.length, sourceUrl: market.sourceUrl,
         verifiedAt: market.verifiedAt, validUntil: market.validUntil,
         ...(fresh && market.rightsHolders ? { rightsHolders: market.rightsHolders } : {}) }
     })
@@ -78,9 +77,9 @@ function coverageRow(index, season, country, now) {
     seasonId: season.id, competitionId: competition.id, sport: competition.sport,
     leagueCountry: competition.leagueCountry, ...(competition.leagueCountries && { leagueCountries: competition.leagueCountries }),
     label: season.label, startsOn: season.startsOn, endsOn: season.endsOn,
-    fixtureCount: season.expectedFixtureIds.length, scheduleStatus: isFresh(season, now) ? 'current' : 'stale',
+    fixtureCount: season.fixtureCount ?? season.expectedFixtureIds.length, scheduleStatus: isFresh(season, now) ? 'current' : 'stale',
     fixtureInventoryStatus: season.fixtureInventoryStatus ??
-      (season.expectedFixtureCount > season.expectedFixtureIds.length ? 'partial' : 'complete'),
+      (season.expectedFixtureCount > (season.fixtureCount ?? season.expectedFixtureIds.length) ? 'partial' : 'complete'),
     ...(season.expectedFixtureCount ? { expectedFixtureCount: season.expectedFixtureCount } : {}),
     sourceUrl: season.sourceUrl, verifiedAt: season.verifiedAt, validUntil: season.validUntil,
     markets: marketInfo,
@@ -183,42 +182,63 @@ function route(index, url, now, exactOnly) {
 
 function equalSecret(supplied, expected) {
   if (typeof supplied !== 'string' || !expected) return false
-  const left = Buffer.from(supplied)
-  const right = Buffer.from(expected)
-  return left.length === right.length && timingSafeEqual(left, right)
+  // Constant-time compare without node:crypto so this module also runs in
+  // Cloudflare Workers. Length mismatch still scans the expected secret.
+  let diff = supplied.length ^ expected.length
+  for (let i = 0; i < expected.length; i++) {
+    diff |= expected.charCodeAt(i) ^ (supplied.charCodeAt(i % Math.max(supplied.length, 1)) || 0)
+  }
+  return diff === 0
 }
 
-export function catalogHandler({ snapshot, clock = Date.now, proxySecret, token, exactOnly = false }) {
-  return async (request, response) => {
+function jsonResponse(status, body) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store',
+      ...(status === 405 ? { Allow: 'GET' } : {}) }
+  })
+}
+
+/**
+ * Web-standard handler shared by the Node server and the Cloudflare Worker.
+ * `snapshot(url)` may return a partial index (only the fixture chunks the
+ * request scope needs) as long as it covers every row the route can return.
+ */
+export function catalogFetchHandler({ snapshot, clock = Date.now, proxySecret, token, exactOnly = false }) {
+  return async request => {
     let status = 200
     let body
     try {
       if (request.method !== 'GET') throw new RequestError(405, 'method_not_allowed', 'Use GET')
-      const url = new URL(request.url, 'http://localhost')
-      if (url.pathname === '/livez') {
-        response.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' })
-        response.end(JSON.stringify({ status: 'alive' }))
-        return
-      }
-      if ((proxySecret || token) && !equalSecret(request.headers['x-rapidapi-proxy-secret'], proxySecret) &&
-          !equalSecret(request.headers.authorization, token ? `Bearer ${token}` : null)) {
+      const url = new URL(request.url)
+      if (url.pathname === '/livez') return jsonResponse(200, { status: 'alive' })
+      if ((proxySecret || token) && !equalSecret(request.headers.get('x-rapidapi-proxy-secret'), proxySecret) &&
+          !equalSecret(request.headers.get('authorization'), token ? `Bearer ${token}` : null)) {
         throw new RequestError(401, 'unauthorized', 'Authentication required')
       }
       if (url.pathname === '/healthz') {
-        const index = await snapshot()
+        const index = await snapshot(url)
         const current = [...index.seasons.values()].some(season => isFresh(season, clock()))
         status = current ? 200 : 503
         body = { status: current ? 'ready' : 'stale', generatedAt: index.generatedAt }
       } else {
-        body = route(await snapshot(), url, clock(), exactOnly)
+        body = route(await snapshot(url), url, clock(), exactOnly)
       }
     } catch (error) {
       status = error instanceof RequestError ? error.status : 503
       body = { error: error instanceof RequestError ? error.code : 'catalog_unavailable',
         message: error instanceof RequestError ? error.message : 'A validated catalog is temporarily unavailable' }
     }
-    response.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store',
-      ...(status === 405 ? { Allow: 'GET' } : {}) })
-    response.end(JSON.stringify(body))
+    return jsonResponse(status, body)
+  }
+}
+
+export function catalogHandler(options) {
+  const handle = catalogFetchHandler(options)
+  return async (request, response) => {
+    const url = new URL(request.url, 'http://localhost')
+    const result = await handle(new Request(url, { method: request.method, headers: request.headers }))
+    response.writeHead(result.status, Object.fromEntries(result.headers))
+    response.end(await result.text())
   }
 }

@@ -49,3 +49,11 @@ Example: Premier League fixtures in Great Britain with verified broadcasts —
 Data refreshes automatically every 3 hours from official sources. Stale
 schedules are refused, expired prices are removed, and missing channels stay
 missing. What you buy is what is proven at export time.
+
+## Seller setup (not buyer-facing)
+
+Set Actor environment secrets `CATALOG_API_URL` to the deployed Cloudflare
+Worker origin (for example `https://whoseiptv-sports-api.<account>.workers.dev`)
+and `CATALOG_TOKEN` to the same secret configured on the Worker. The Worker
+serves only exact, fresh listings and answers 503 when its snapshot is stale,
+so Actor runs fail honestly instead of exporting expired data.

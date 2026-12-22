@@ -61,31 +61,70 @@ The server runs the audit on startup and on snapshot updates when binding public
 
 ## Deploy the API
 
-The Render Blueprint configures the production service under the name `whoseiptv-sports-api`, an automatically generated access token, a 1 GB persistent disk, and the worldwide release check. The Starter instance and disk incur hosting charges when deployed. The Blueprint opens in the seller’s own Render account. [Deploy the catalog](https://dashboard.render.com/blueprint/new?repo=https://github.com/craetsodom-hub/whoseiptv)
+### Free hosting: Cloudflare Worker + KV (recommended)
 
-For Apify, the **Prepare private Apify Actor** GitHub workflow uses the authenticated seller’s username to find or create the private `whoseiptv-season-catalog` Actor. Set the repository variable `CATALOG_PUBLIC_URL` to the actual HTTPS origin Render assigned, and add repository secrets `CATALOG_TOKEN` and `APIFY_TOKEN`. The workflow configures the catalog credential as a runtime secret and verifies the built commit. Marketplace publishing and subscription tests use the steps below.
+No paid host is required. The **Publish catalog to Cloudflare (free tier)**
+GitHub workflow runs every 3 hours: it builds the catalog, refuses to
+publish anything that fails the sellable gate, splits the snapshot into a
+meta value plus per-competition fixture chunks in Cloudflare KV, deploys
+the Worker in `deploy/cloudflare/`, and smoke-tests `/livez`, `/healthz`
+and `/v1/coverage`. The Worker serves the same endpoints as the Node
+server (`/v1/fixtures`, `/v1/fixtures/{id}`, `/v1/competitions`,
+`/v1/organizations`, `/v1/coverage`, `/livez`, `/healthz`) with the same
+auth (RapidAPI proxy secret or `CATALOG_TOKEN` bearer) and exact-listings
+only. When the snapshot passes its `validUntil` or no season is fresh, it
+answers 503 — stale data is never sold as current.
 
-The **Check worldwide sales readiness** workflow builds the full catalog twice a day and saves the dated worldwide audit. Its summary reports whether sales can open. An execution error fails the workflow. An outstanding coverage issue keeps sales blocked.
+Why chunks: the snapshot is about 7 MB (about 5 MB compact). Parsing it
+per request would exceed the Workers free CPU limit (10 ms), and one KV
+value per fixture would exceed the free KV write limit (1,000 writes/day).
+The bundle is about 19 keys (meta plus chunks of at most ~600 KB), so a
+3-hour refresh uses about 152 KV writes/day. The Worker loads only the
+chunks a request scope needs and caches parsed values per isolate.
 
-Use the repository's Docker image on an always-running host with persistent storage. The included Compose file runs one API process, keeps the accepted snapshot on disk and serves HTTPS. Point the API hostname at the host and make ports 80 and 443 available. Set the hostname and at least one credential in the deployment environment.
+Free-tier capacity vs marketplace quotas: Workers free allows 100,000
+requests/day and KV 100,000 reads/day. RapidAPI ULTRA is 100,000
+requests/month, so one ULTRA customer using their full quota evenly is
+about 3,300 requests/day — far inside the free limits. The daily cap only
+binds if many customers burst on the same day; then Cloudflare returns
+error 1027 until midnight UTC and the fix is the Workers paid plan ($5/mo)
+or lower RapidAPI quotas. Note the 100,000/day cap is per Cloudflare
+account, shared with whoplaysnow.
 
-```sh
-export CATALOG_DOMAIN=api.example.com
-export CATALOG_TOKEN=replace-with-a-generated-secret
-docker compose up -d --build
-```
+One-time setup:
 
-The container builds on startup and then refreshes on a three-hour interval. Each refresh builds an isolated candidate, verifies its logos and release coverage, and promotes it atomically if it passes. A failed or blocked run retains the last accepted file and its original expiry. The container writes a `catalog_refresh` log with `published`, `blocked`, or `failed`. Keep only one running refresh process per catalog volume.
+1. In Cloudflare, create a KV namespace for the catalog and note its ID.
+   Create an API token with Workers Scripts edit + Workers KV Storage edit
+   permissions for the account.
+2. In GitHub repository secrets add `CLOUDFLARE_API_TOKEN`,
+   `CLOUDFLARE_ACCOUNT_ID`, `CATALOG_TOKEN` (generate a long random value)
+   and `RAPIDAPI_PROXY_SECRET` (from the RapidAPI listing; a placeholder
+   works until the listing exists, then update it and re-run the workflow).
+3. In GitHub repository variables add `CLOUDFLARE_KV_NAMESPACE_ID`, and
+   after the first deploy `CATALOG_PUBLIC_URL` set to the Worker origin
+   (for example `https://whoseiptv-sports-api.<account>.workers.dev`).
+4. Run the workflow once manually. It uploads the snapshot, deploys the
+   Worker, sets its secrets and smoke-tests the live API.
+5. Point RapidAPI's base URL and the Apify Actor's `CATALOG_API_URL` at the
+   Worker origin.
+
+### Paid alternative: Render / Docker host
+
+The Render Blueprint (`whoseiptv-sports-api`) and the Docker Compose file
+run the Node server with in-container 3-hour refresh. They cost money
+(Render Starter + disk) but remove the Workers CPU/request caps. For
+Apify with this host, set the repository variable `CATALOG_PUBLIC_URL` to
+the assigned HTTPS origin and add repository secrets `CATALOG_TOKEN` and
+`APIFY_TOKEN`; the **Prepare private Apify Actor** workflow configures the
+credential as a runtime secret.
 
 - `GET /livez` returns 200 while the process is running.
 - `GET /healthz` uses the API credentials and returns 200 only when a current approved snapshot is available.
 - API calls return 503 until there is a current approved snapshot. The same applies after its evidence expires.
 
-Use the log outcome and authenticated readiness check for deployment alerts. Docker enables worldwide coverage by default. To add trusted normalized season batches, mount their directory read-only in a Compose override and set `CATALOG_INPUT_DIR` to that path. The worker loads its JSON files on every refresh.
-
 ## Marketplace integration
 
-For RapidAPI, import [the OpenAPI file](../marketplaces/rapidapi.openapi.yaml). Host the catalog with `CATALOG_HOST=0.0.0.0` and set `RAPIDAPI_PROXY_SECRET` to the proxy secret. Configure the base URL to the hosted service. A direct bearer token can be enabled with `CATALOG_TOKEN`.
+For RapidAPI, import [the OpenAPI file](../marketplaces/rapidapi.openapi.yaml). Configure the base URL to the Cloudflare Worker origin (or the Node host) and set `RAPIDAPI_PROXY_SECRET` to the proxy secret on the Worker/host. A direct bearer token can be enabled with `CATALOG_TOKEN`.
 
 For Apify, build from [the Actor directory](../marketplaces/apify). Set `CATALOG_API_URL` and either `CATALOG_TOKEN` or both `RAPIDAPI_KEY` and `RAPIDAPI_HOST` as environment secrets. Choose fixtures for schedules, broadcast prices and associated logos, competitions for league and organizer records, or organizations for clubs and institutions. A run checks the snapshot generation while paging and fails if it changes, if a fixture schedule is stale, or if the result exceeds the requested size limit.
 
