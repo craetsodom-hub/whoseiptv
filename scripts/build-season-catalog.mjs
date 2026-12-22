@@ -22,7 +22,8 @@ import { addLeaguePassMarket, confirmsInternationalLeaguePass, leaguePassMarkets
 import { parseRugbyWorldCup, rugbyWorldCup } from './catalog/rugby-world-cup.mjs'
 import { loadNhlSeason, nhlPrimeOffers, nhlPrimePricing, nhlPrimeRights } from './catalog/nhl.mjs'
 import {
-  addBeinMena, addBundesligaGermany, addEspnGeoBroadcasts, addLaligaSpain, addSerieAItaly,
+  addBeinMena, addBundesligaGermany, addEspnGeoBroadcasts, addEveryMatchSpecs, addLaligaSpain, addSerieAItaly,
+  everyMatchSpecs,
   beinMenaApiUrl, bundesligaGermanySource, espnScoreboardUrl, laligaRoundUrl, serieAItalySource
 } from './catalog/more-broadcasts.mjs'
 
@@ -394,6 +395,14 @@ if (!timesOnly) {
     console.log('Verified beIN MENA exact-channel listings:', JSON.stringify(counts))
   } catch (error) {
     console.error(`beIN MENA listings unavailable. ${error.message}`)
+  }
+  // Verified every-match services (DAZN/NOW/WOW/CANAL+/Fubo/TNT/Ziggo/Stan).
+  const specUrls = [...new Set(Object.values(everyMatchSpecs).flat().map(spec => spec.sourceUrl))]
+  const specPages = new Map(await Promise.all(specUrls.map(async url => [url, await optionalPage(url)])))
+  for (const batch of batches) {
+    const counts = addEveryMatchSpecs(batch, specPages, verificationTimes())
+    if (Object.keys(counts).length)
+      console.log(`Verified every-match listings for ${batch.competitions[0].id}:`, JSON.stringify(counts))
   }
   const stanPricing = await optionalPage(footballViewing.stanPrice)
   await Promise.all(batches.filter(b => ['premier-league', ...europeanCups.map(c => c.id)].includes(b.competitions[0]?.id)).map(async b => {

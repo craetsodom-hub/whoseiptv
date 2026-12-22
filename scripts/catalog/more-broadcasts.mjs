@@ -474,3 +474,107 @@ export function addBeinMena(batches, payloads, evidence) {
   }
   return counts
 }
+
+// Verified "every match" services, checked 2026-12-22 against the official
+// pages below. The build re-fetches each page and the regex must still match
+// the quoted claim, otherwise no listing is added (fail-closed). UEFA specs
+// exclude qualifying rounds, whose rights are sold separately.
+const daznEsMulti =
+  'https://www.dazn.com/es-ES/news/futbol/dazn-emitira-ligue-1-mcdonalds-espana-partidos-lens-vs-psg-gratis-como-ver-cinco-grandes-ligas-sola-plataforma/1ic78mf13t6l610a20rcr7retp'
+const daznDeSunday =
+  'https://www.dazn.com/de-DE/news/fussball/fussball-heute-live-tv-live-stream-uebertragungen-sonntag-6-12/1ng1q4vzwv9tn1iwmw7m3dtm9f'
+export const everyMatchSpecs = {
+  'premier-league': [
+    { country: 'ES', name: 'DAZN', destinationId: 'dazn-es',
+      sourceUrl: 'https://www.dazn.com/es-ES/news/fútbol/arsenal-hoy-donde-ver-online-gratis-cuando-juega-hora-y-proximo-partido-en-la-premier-league/hy9mykbd5421db83mq2hlro9',
+      pattern: /Todos los partidos de la Premier League en España están disponibles en DAZN/i },
+    { country: 'IT', name: 'NOW', destinationId: 'now-it',
+      sourceUrl: 'https://www.nowtv.it/sport/calcio/premier-league',
+      pattern: /Tutta la Premier League 2026\/2027 in streaming solo su NOW/i },
+    { country: 'DE', name: 'WOW', destinationId: 'wow-de',
+      sourceUrl: 'https://www.wowtv.de/live-sport/premier-league',
+      pattern: /Alle 380 Spiele der Premier League live/i },
+    { country: 'FR', name: 'CANAL+', destinationId: 'canal-plus-fr',
+      sourceUrl: 'https://www.canalplusgroup.com/en/press/renewal-of-premier-league-rights-until-2028-1',
+      pattern: /380 matches per season\. In France, all these matches can be followed exclusively on the CANA\s?L\s?\+/i },
+    { country: 'PT', name: 'DAZN', destinationId: 'dazn-pt',
+      sourceUrl: 'https://www.dazn.com/pt-PT/news/futebol/calendario-da-premier-league-202627-todas-as-datas-jornadas-e-jogos-entre-big-6/j0h27sw78uxc1v6ivse87j6z5',
+      pattern: /todos os 380 jogos em directo e exclusivo na DAZN/i },
+    { country: 'CA', name: 'Fubo', destinationId: 'fubo-ca',
+      sourceUrl: 'https://www.fubo.tv/news/canada/how-to-watch-premier-league-canada',
+      pattern: /all 380 Premier League fixtures this season/i }
+  ],
+  laliga: [
+    { country: 'DE', name: 'DAZN', destinationId: 'dazn-de',
+      sourceUrl: 'https://www.dazn.com/de-DE/news/fussball/livestream-real-madrid-osasuna-live-sehen/ikuluy1mxy7u14qdu2joho1eo',
+      pattern: /Sämtliche 380 Partien einer LaLiga-Saison bekommt Ihr bei DAZN live/i },
+    { country: 'IT', name: 'DAZN', destinationId: 'dazn-it',
+      sourceUrl: 'https://www.dazn.com/it-IT/news/altro/cosa-vedere-su-dazn/16lh69273e0tr1cnfyysq24ajp',
+      pattern: /tutte le 380 partite del campionato spagnolo/i }
+  ],
+  'serie-a': [
+    { country: 'DE', name: 'DAZN', destinationId: 'dazn-de', sourceUrl: daznDeSunday,
+      pattern: /DAZN überträgt alle Saisonspiele live/i },
+    { country: 'ES', name: 'DAZN', destinationId: 'dazn-es', sourceUrl: daznEsMulti,
+      pattern: /todos los choques de la Premier League, Serie A, Bundesliga/i }
+  ],
+  bundesliga: [
+    { country: 'ES', name: 'DAZN', destinationId: 'dazn-es', sourceUrl: daznEsMulti,
+      pattern: /todos los choques de la Premier League, Serie A, Bundesliga/i }
+  ],
+  'ligue-1': [
+    { country: 'ES', name: 'DAZN', destinationId: 'dazn-es', sourceUrl: daznEsMulti,
+      pattern: /los aficionados de la Ligue 1 en España podrán disfrutar de todos los partidos/i },
+    { country: 'DE', name: 'DAZN', destinationId: 'dazn-de', sourceUrl: daznDeSunday,
+      pattern: /jedes einzelne Saisonspiel der Ligue 1 live/i }
+  ],
+  'uefa-europa-league': [
+    { country: 'GB', name: 'TNT Sports', destinationId: 'tnt-sports-gb',
+      sourceUrl: 'https://www.discoveryplus.com/gb/en/watch-tnt-sports-on-discoveryplus',
+      pattern: /every Europa League and Conference League fixture/i, excludePhases: ['QUALIFYING'] },
+    { country: 'IT', name: 'NOW', destinationId: 'now-it',
+      sourceUrl: 'https://www.nowtv.it/sport/calcio',
+      pattern: /Tutte le partite in esclusiva streaming/i, excludePhases: ['QUALIFYING'] },
+    { country: 'NL', name: 'Ziggo Sport', destinationId: 'ziggo-sport-nl',
+      sourceUrl: 'https://www.ziggosport.nl/uel/',
+      pattern: /Alle wedstrijden zie je met een Ziggo Sport Totaal/i, excludePhases: ['QUALIFYING'] },
+    { country: 'AU', name: 'Stan Sport', destinationId: 'stan-sport-au',
+      sourceUrl: 'https://www.stan.com.au/watch/sport/football',
+      pattern: /every game of the Premier League, UEFA Champions League, UEFA Europa League, UEFA Conference League/i,
+      excludePhases: ['QUALIFYING'] }
+  ],
+  'uefa-conference-league': [
+    { country: 'GB', name: 'TNT Sports', destinationId: 'tnt-sports-gb',
+      sourceUrl: 'https://www.discoveryplus.com/gb/en/watch-tnt-sports-on-discoveryplus',
+      pattern: /every Europa League and Conference League fixture/i, excludePhases: ['QUALIFYING'] },
+    { country: 'IT', name: 'NOW', destinationId: 'now-it',
+      sourceUrl: 'https://www.nowtv.it/sport/calcio',
+      pattern: /Tutte le partite in esclusiva streaming/i, excludePhases: ['QUALIFYING'] },
+    { country: 'NL', name: 'Ziggo Sport', destinationId: 'ziggo-sport-nl',
+      sourceUrl: 'https://www.ziggosport.nl/uel/',
+      pattern: /Alle wedstrijden zie je met een Ziggo Sport Totaal/i, excludePhases: ['QUALIFYING'] },
+    { country: 'AU', name: 'Stan Sport', destinationId: 'stan-sport-au',
+      sourceUrl: 'https://www.stan.com.au/watch/sport/football',
+      pattern: /every game of the Premier League, UEFA Champions League, UEFA Europa League, UEFA Conference League/i,
+      excludePhases: ['QUALIFYING'] }
+  ],
+  'uefa-champions-league': [
+    { country: 'NL', name: 'Ziggo Sport', destinationId: 'ziggo-sport-nl',
+      sourceUrl: 'https://www.ziggosport.nl/ucl/',
+      pattern: /Alle wedstrijden zie je met een Ziggo Sport Totaal/i, excludePhases: ['QUALIFYING'] },
+    { country: 'AU', name: 'Stan Sport', destinationId: 'stan-sport-au',
+      sourceUrl: 'https://www.stan.com.au/watch/sport/football',
+      pattern: /every game of the Premier League, UEFA Champions League, UEFA Europa League, UEFA Conference League/i,
+      excludePhases: ['QUALIFYING'] }
+  ]
+}
+
+export function addEveryMatchSpecs(batch, pagesByUrl, evidence) {
+  const specs = everyMatchSpecs[batch.competitions[0]?.id] ?? []
+  const counts = {}
+  for (const spec of specs) {
+    const added = addEveryMatchService(batch, pagesByUrl.get(spec.sourceUrl) ?? '', evidence, spec)
+    if (added) counts[spec.country + ' ' + spec.name] = added
+  }
+  return counts
+}
