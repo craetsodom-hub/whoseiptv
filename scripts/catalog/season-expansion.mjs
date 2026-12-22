@@ -6,7 +6,13 @@ export const nba = {
   schedule: 'https://stats.nba.com/stats/scheduleleaguev2?LeagueID=00&Season=2026-27',
   scheduleCdn: 'https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json',
   announcement: 'https://www.nba.com/news/2026-27-nba-regular-season-schedule',
-  primePricing: 'https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video'
+  primePricing: 'https://www.aboutamazon.com/news/entertainment/stream-nba-prime-video',
+  // Fallback only, when both NBA schedule endpoints refuse the request
+  // (CDN 403 / stats timeout observed 2026-12-22): ESPN's per-fixture
+  // scoreboard, the same source the domestic-league loader already trusts.
+  espnMonths: ['202610', '202611', '202612', '202701', '202702', '202703', '202704'],
+  espnScoreboard: month =>
+    'https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=' + month + '&limit=300'
 }
 export const sixNations = {
   men: {
@@ -67,6 +73,16 @@ export function nbaPrimeOffers(batch, html, evidence) {
   }))
 }
 
+function nbaAnnouncementLogos(announcement) {
+  const logos = new Map()
+  for (const [, url, id, name] of announcement.matchAll(/<img src="(https:\/\/cdn\.nba\.com\/logos\/nba\/(\d+)\/primary\/L\/logo\.svg)" title="([^"]+) Logo"/g)) {
+    logos.set(Number(id), { name: decodeText(name), logo: siteLogo(url, nba.announcement) })
+  }
+  const leagueLogo = announcement.match(/<img src="(https:\/\/cdn\.nba\.com\/logos\/leagues\/logo-nba\.svg)" alt="NBA Logo"/)?.[1]
+  if (logos.size !== 30 || !leagueLogo) throw new Error('Incomplete NBA logo inventory')
+  return { logos, leagueLogo }
+}
+
 export function parseNbaSeason(schedule, announcement, evidence, scheduleUrl = nba.schedule) {
   const league = schedule?.leagueSchedule
   if (league?.seasonYear !== '2026-27' || league.leagueId !== '00' || !Array.isArray(league.gameDates)) {
@@ -79,12 +95,7 @@ export function parseNbaSeason(schedule, announcement, evidence, scheduleUrl = n
   }
   const verifiedUntil = new Date(Math.min(Date.parse(evidence.validUntil), sourceTime + 24 * 60 * 60 * 1000)).toISOString()
   evidence = { ...evidence, validUntil: verifiedUntil }
-  const logos = new Map()
-  for (const [, url, id, name] of announcement.matchAll(/<img src="(https:\/\/cdn\.nba\.com\/logos\/nba\/(\d+)\/primary\/L\/logo\.svg)" title="([^"]+) Logo"/g)) {
-    logos.set(Number(id), { name: decodeText(name), logo: siteLogo(url, nba.announcement) })
-  }
-  const leagueLogo = announcement.match(/<img src="(https:\/\/cdn\.nba\.com\/logos\/leagues\/logo-nba\.svg)" alt="NBA Logo"/)?.[1]
-  if (logos.size !== 30 || !leagueLogo) throw new Error('Incomplete NBA logo inventory')
+  const { logos, leagueLogo } = nbaAnnouncementLogos(announcement)
   const seasonId = 'nba-2026-27'
   const organizer = { id: 'nba-organization', name: 'National Basketball Association', kind: 'organizer',
     country: 'US', logo: siteLogo(leagueLogo, nba.announcement) }
@@ -137,6 +148,114 @@ export function parseNbaSeason(schedule, announcement, evidence, scheduleUrl = n
     ...evidence, id: seasonId, label: '2026/27 regular season', sourceUrl: scheduleUrl,
     startsOn: '2026-10-20', endsOn: '2027-04-11', expectedFixtureCount: 1230,
     markets: [{ ...evidence, country: 'US', sourceUrl: scheduleUrl,
+      expectedListedFixtureIds: fixtures.filter(row => row.broadcasts.length).map(row => row.id) }]
+  }, fixtures)
+}
+
+// ESPN fallback for the NBA season, used only when both NBA schedule
+// endpoints fail. Fail-closed throughout: the team inventory must match the
+// NBA announcement exactly (names and official logos), the regular season
+// must reconcile to 1,230 fixtures with 82 games per team, and a broadcast
+// listing is emitted only for a named US national TV/streaming destination
+// from the allowlist. Home/away local-market rows are deliberately excluded:
+// a country-level US listing must not imply nationwide availability, the
+// same rule the NHL and domestic-league loaders apply. The NBA Cup
+// Championship (competition type CC) is not a regular-season game and is
+// excluded, matching the primary parser's 00226 game-id filter.
+const espnNbaChannels = new Set(['ABC', 'ESPN', 'ESPN2', 'NBC', 'NBCSN', 'NBA TV', 'Telemundo', 'Disney Channel'])
+const espnNbaServices = new Set(['Peacock', 'Prime Video', 'Disney+'])
+const nbaEasternDate = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/New_York' })
+
+export function parseNbaEspnSeason(pages, announcement, evidence) {
+  const { logos, leagueLogo } = nbaAnnouncementLogos(announcement)
+  const seasonId = 'nba-2026-27'
+  const organizer = { id: 'nba-organization', name: 'National Basketball Association', kind: 'organizer',
+    country: 'US', logo: siteLogo(leagueLogo, nba.announcement) }
+  const teams = [...logos].map(([id, team]) => ({
+    ...team, id: 'nba-team-' + id, kind: 'club', country: id === 1610612761 ? 'CA' : 'US'
+  }))
+  const byName = new Map(teams.map(row => [row.name, row]))
+  if (byName.size !== 30) throw new Error('Duplicate NBA team name in announcement')
+  const fixtures = []
+  const seen = new Set()
+  const gamesPerTeam = new Map(teams.map(row => [row.id, 0]))
+  for (const [month, page] of pages) {
+    const url = nba.espnScoreboard(month)
+    const meta = page?.leagues?.find(row => row.slug === 'nba')
+    if (!meta || meta.season?.displayName !== '2026-27' || !Array.isArray(page.events) ||
+        page.events.length >= 300) {
+      throw new Error('Invalid ESPN NBA scoreboard ' + url)
+    }
+    for (const event of page.events) {
+      if (event.season?.type !== 2 || event.season?.slug !== 'regular-season') continue
+      const game = event.competitions?.[0]
+      if (game?.type?.abbreviation === 'CC') continue
+      if (!/^\d+$/.test(event.id ?? '') || game?.id !== event.id || seen.has(event.id) ||
+          game.competitors?.length !== 2 || typeof game.timeValid !== 'boolean' ||
+          !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?Z$/.test(game.date ?? '')) {
+        throw new Error('Invalid ESPN NBA fixture ' + event.id)
+      }
+      seen.add(event.id)
+      const [home, away] = ['home', 'away'].map(role =>
+        byName.get(game.competitors.find(row => row.homeAway === role)?.team?.displayName))
+      if (!home || !away || home.id === away.id) {
+        throw new Error('Unknown ESPN NBA team on fixture ' + event.id)
+      }
+      gamesPerTeam.set(home.id, gamesPerTeam.get(home.id) + 1)
+      gamesPerTeam.set(away.id, gamesPerTeam.get(away.id) + 1)
+      const status = game.status?.type?.name
+      const postponed = status === 'STATUS_POSTPONED'
+      const cancelled = status === 'STATUS_CANCELED'
+      const known = [
+        'STATUS_SCHEDULED', 'STATUS_FINAL', 'STATUS_IN_PROGRESS', 'STATUS_HALFTIME',
+        'STATUS_END_PERIOD', 'STATUS_DELAYED'
+      ].includes(status)
+      if (!known && !postponed && !cancelled) {
+        throw new Error('Unexpected ESPN NBA fixture status ' + event.id + ' ' + status)
+      }
+      // A published date with an undecided tip time (NBA Cup knockouts before
+      // the bracket settles) is unannounced, never a guessed kickoff.
+      const confirmed = game.timeValid && known
+      const broadcasts = new Map()
+      if (!postponed && !cancelled) {
+        for (const row of game.geoBroadcasts ?? []) {
+          const name = row.media?.shortName
+          const type = espnNbaServices.has(name) ? 'service' : espnNbaChannels.has(name) ? 'channel' : null
+          const medium = row.type?.shortName?.toUpperCase()
+          if (row.market?.type !== 'National' || row.region?.toUpperCase() !== 'US' || !type ||
+              !['TV', 'STREAMING'].includes(medium) ||
+              (type === 'service') !== (medium === 'STREAMING')) continue
+          const destinationId = name === 'Peacock' ? 'peacock-us'
+            : 'tv-us-' + name.toLowerCase().replace(/\+/g, '-plus').replace(/[^a-z0-9]+/g, '-').replace(/-$/, '')
+          broadcasts.set(destinationId, { ...evidence, sourceUrl: url, country: 'US', destinationId,
+            name, type, kind: 'unspecified', airsAt: null })
+        }
+      }
+      const summary = event.links?.find(link => link.rel?.includes('summary'))?.href
+      fixtures.push({
+        id: 'nba-espn-' + event.id, seasonId,
+        title: away.name + ' at ' + home.name,
+        date: nbaEasternDate.format(new Date(game.date)),
+        startsAt: confirmed ? new Date(game.date).toISOString() : null,
+        startStatus: postponed ? 'postponed' : cancelled ? 'cancelled' : confirmed ? 'scheduled' : 'unannounced',
+        sourceUrl: summary?.startsWith('https://www.espn.com/nba/') ? summary : url,
+        ...(!game.neutralSite ? { venueCountry: home.country } : {}),
+        participants: [{ organizationId: home.id, role: 'home' }, { organizationId: away.id, role: 'away' }],
+        broadcasts: [...broadcasts.values()]
+      })
+    }
+  }
+  fixtures.sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id))
+  if (fixtures.length !== 1230 || [...gamesPerTeam.values()].some(count => count !== 82) ||
+      fixtures.some(row => row.date < '2026-10-20' || row.date > '2027-04-11')) {
+    throw new Error('Incomplete ESPN NBA regular-season inventory: ' + fixtures.length + ' fixtures')
+  }
+  return fixtureBatch({ id: 'nba', name: 'NBA', sport: 'basketball', kind: 'league',
+    leagueCountry: 'US', organizerId: organizer.id, logo: organizer.logo }, [organizer, ...teams], {
+    ...evidence, id: seasonId, label: '2026/27 regular season',
+    sourceUrl: 'https://www.espn.com/nba/schedule',
+    startsOn: '2026-10-20', endsOn: '2027-04-11', expectedFixtureCount: 1230,
+    markets: [{ ...evidence, country: 'US', sourceUrl: nba.espnScoreboard(nba.espnMonths[0]),
       expectedListedFixtureIds: fixtures.filter(row => row.broadcasts.length).map(row => row.id) }]
   }, fixtures)
 }

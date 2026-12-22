@@ -6,7 +6,7 @@ import { randomUUID } from 'node:crypto'
 import { parseSkyFixtureSchedule, SKY_PREMIER_LEAGUE_URL } from './broadcast/sky-fixtures.mjs'
 import { indexCatalog } from './catalog/model.mjs'
 import {
-  ashes, australianOpen, nba, nbaPrimeOffers, parseAshes, parseAustralianOpen, parseNbaSeason, parseSixNations, sixNations
+  ashes, australianOpen, nba, nbaPrimeOffers, parseAshes, parseAustralianOpen, parseNbaEspnSeason, parseNbaSeason, parseSixNations, sixNations
 } from './catalog/season-expansion.mjs'
 import {
   addFormulaOneUkListings, addFormulaOneUsListings, addPremierLeagueTelevision, applyLivePremierLeagueTimes,
@@ -208,6 +208,24 @@ async function loadAdditionalSeasons() {
         } catch (error) {
           errors.push(error.message)
         }
+      }
+      // Both NBA endpoints refused (CDN 403, stats timeout). Fall back to
+      // ESPN's per-fixture scoreboard rather than dropping the whole season;
+      // the parser reconciles the full 1,230-game inventory or throws.
+      try {
+        const pages = new Map()
+        for (let offset = 0; offset < nba.espnMonths.length; offset += 3) {
+          const group = nba.espnMonths.slice(offset, offset + 3)
+          const fetched = await Promise.all(group.map(month => json(nba.espnScoreboard(month))))
+          group.forEach((month, index) => pages.set(month, fetched[index]))
+        }
+        const batch = parseNbaEspnSeason(pages, announcement, verificationTimes())
+        batch.offers = nbaPrimeOffers(batch, pricing, verificationTimes())
+        console.error(`NBA schedule endpoints unavailable (${errors.join(' / ')}); ` +
+          `used ESPN scoreboard fallback with ${batch.fixtures.length} fixtures.`)
+        return [batch]
+      } catch (error) {
+        errors.push('ESPN fallback: ' + error.message)
       }
       throw new Error(errors.join(' / '))
     }],

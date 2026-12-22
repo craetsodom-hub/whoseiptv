@@ -2,7 +2,19 @@
 // fixtures carry an exact (channel/service) listing, a network-only listing,
 // a published airtime, or nothing at all. Used to target source work at the
 // biggest verifiable gaps instead of guessing.
-export function coverageReport(catalog) {
+//
+// Every competition the builder attempts. A season whose source fails
+// verification is dropped rather than served stale; it must still be
+// visible here as missing instead of silently absent from the report.
+export const expectedCompetitions = [
+  'premier-league', 'formula-1', 'mlb', 'nfl', 'mls', 'laliga', 'bundesliga',
+  'serie-a', 'ligue-1', 'uefa-champions-league', 'uefa-europa-league',
+  'uefa-conference-league', 'nhl', 'nba', 'mens-six-nations',
+  'womens-six-nations', 'mens-ashes', 'womens-ashes', 'mens-rugby-world-cup',
+  'australian-open'
+]
+
+export function coverageReport(catalog, expected = expectedCompetitions) {
   const seasonCompetition = new Map(catalog.seasons.map((s) => [s.id, s.competitionId]))
   const competitions = {}
   const countries = {}
@@ -56,8 +68,10 @@ export function coverageReport(catalog) {
   const gaps = Object.entries(competitions)
     .map(([competitionId, row]) => ({ competitionId, ...row }))
     .sort((a, b) => b.withoutBroadcast - a.withoutBroadcast || b.fixtures - a.fixtures)
+  const present = new Set(catalog.seasons.map((s) => s.competitionId))
   return {
     generatedAt: catalog.generatedAt,
+    missingCompetitions: expected.filter((id) => !present.has(id)),
     totals: {
       fixtures: catalog.fixtures.length,
       seasons: catalog.seasons.length,
@@ -92,6 +106,9 @@ export function coverageMarkdown(report) {
     `- Broadcast listings: ${t.broadcasts} (${t.exact} exact channel/service, ${t.networkOnly} network-only, ${t.withAirtime} with published airtime)`,
     `- Countries covered: ${t.countriesCovered} (${Object.keys(report.countries).join(', ')})`,
     `- Verified price offers: ${t.offers}`,
+    ...(report.missingCompetitions?.length
+      ? [`- MISSING seasons (dropped this build, source failed verification): ${report.missingCompetitions.join(', ')}`]
+      : []),
     '',
     '| Competition | Fixtures | With listing | Exact listings | Network-only | Airtimes | Countries |',
     '| --- | ---: | ---: | ---: | ---: | ---: | --- |'
