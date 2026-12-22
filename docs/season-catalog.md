@@ -93,20 +93,20 @@ For Apify, build from [the Actor directory](../marketplaces/apify). Set `CATALOG
 
 RapidAPI creates a key for each customer's app. Its gateway checks subscription plans and counts requests. Set the gateway's proxy secret on the server using `RAPIDAPI_PROXY_SECRET`. Keep server credentials in the deployment or Actor environment.
 
-A starting RapidAPI price test is a freemium listing with three monthly request limits.
+Paid listing only. No free tier and no free sample: a sample is a paid run.
 
 | Plan | Monthly price | Requests per month |
 | --- | --- | --- |
-| Basic | $0 | 100 |
-| Pro | $19 | 10,000 |
-| Ultra | $49 | 50,000 |
+| BASIC | $19 | 1,000 |
+| PRO | $49 | 10,000 |
+| ULTRA | $149 | 100,000 |
 
-Set a hard limit on the Requests object for each plan. Start with the same verified data fields on each plan. Test the unit costs and both free and paid subscriptions before enabling public sales.
+Set a hard limit on the Requests object for each plan. All plans return the same verified data fields; plans differ by request quota only. Overage, if enabled, is $0.005 per request. Test each paid subscription before enabling public sales.
 
-Apify customers use their own Apify account and token. In the Actor's Publishing tab, select pay per event and set `apify-default-dataset-item` as the primary event. Test $0.004 per exported record ($4 per 1,000). The Actor checks the customer's spending limit against the entire result before writing rows. A sample export can show the fields available before customers run the paid Actor.
+Apify customers use their own Apify account and token. In the Actor's Publishing tab, select pay per event and set `apify-default-dataset-item` as the primary event. Set $0.005 per exported record ($5 per 1,000) and a $5 minimum charge per run if the console offers it. The Actor checks the customer's spending limit against the entire result before writing rows. There is no free sample: the sample is a paid run capped at 1,000 records.
 
 ### Verify the live setup
 
 Set `CATALOG_PUBLIC_URL` to the deployed HTTPS origin and use the deployment's bearer secret as `CATALOG_TOKEN`. Set `CATALOG_TEST_FIXTURE_ID` and `CATALOG_TEST_COUNTRY` to a fixture and market with a confirmed start, exact airing and current price. Run `npm run catalog:verify-launch -- --origin` to check readiness, authentication and that listing.
 
-After configuring private test subscriptions and the Actor, set `RAPIDAPI_HOST`, `RAPIDAPI_FREE_KEY`, `RAPIDAPI_PRO_KEY`, `RAPIDAPI_ULTRA_KEY`, `APIFY_ACTOR_ID` and `APIFY_TOKEN`. Set the maximum spend for the test Actor run in `APIFY_TEST_MAX_USD`. Run `npm run catalog:verify-launch` to compare the fixture returned by each plan with the hosted API and to run a capped Apify export. If you changed the plan limits, set `RAPIDAPI_FREE_LIMIT`, `RAPIDAPI_PRO_LIMIT` and `RAPIDAPI_ULTRA_LIMIT` to the configured quotas. Keep keys and tokens in the environment where you run the check.
+After configuring private test subscriptions and the Actor, set `RAPIDAPI_HOST`, `RAPIDAPI_BASIC_KEY`, `RAPIDAPI_PRO_KEY`, `RAPIDAPI_ULTRA_KEY`, `APIFY_ACTOR_ID` and `APIFY_TOKEN`. Set the maximum spend for the test Actor run in `APIFY_TEST_MAX_USD`. Run `npm run catalog:verify-launch` to compare the fixture returned by each plan with the hosted API and to run a capped Apify export. If you changed the plan limits, set `RAPIDAPI_BASIC_LIMIT`, `RAPIDAPI_PRO_LIMIT` and `RAPIDAPI_ULTRA_LIMIT` to the configured quotas. Keep keys and tokens in the environment where you run the check.

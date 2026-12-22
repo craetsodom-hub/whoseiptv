@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: WhoseIPTV Sports Season Catalog
   version: 1.0.0
-  description: Season fixtures, participant and competition logos, broadcast airings and country-specific viewing prices. Check the coverage endpoint for available season and market combinations.
+  description: 'Season fixtures with UTC kickoffs, participant and competition logos, and per-country broadcast listings with airtimes and current viewing prices. Accuracy rules: only exact, currently verified channel/service listings are returned; network-level rights holders are never sold as an exact channel; stale listings and expired prices are removed; missing data stays missing and is reported through status fields and the coverage endpoint. Check /v1/coverage for available season and market combinations before buying a plan. Paid plans only: BASIC $19/mo 1,000 requests, PRO $49/mo 10,000 requests, ULTRA $149/mo 100,000 requests.'
 paths:
   /v1/fixtures:
     get:
@@ -46,7 +46,8 @@ paths:
                         items: { $ref: '#/components/schemas/Fixture' }
         '400': { description: Invalid filter. }
         '409': { description: Catalog refreshed. Restart pagination. }
-        '503': { description: No validated snapshot is available. }
+        '401': { description: Authentication required. }
+        '503': { description: No current validated snapshot is available. }
   /v1/fixtures/{id}:
     get:
       operationId: getFixture

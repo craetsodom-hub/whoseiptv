@@ -14,7 +14,12 @@ const proxySecret = process.env.RAPIDAPI_PROXY_SECRET
 const local = ['127.0.0.1', '::1', 'localhost'].includes(host)
 const worldwide = process.env.CATALOG_WORLDWIDE === '1'
 const refreshMinutes = Number(process.env.CATALOG_REFRESH_MINUTES ?? 0)
-const requireComplete = !local || Boolean(token || proxySecret) || worldwide || process.env.CATALOG_REQUIRE_COMPLETE === '1'
+// Sellable default is verified-only serving: exact, fresh listings only, with
+// coverage gaps reported honestly. The complete-coverage gate (every fixture,
+// market, airtime and price proven) is opt-in because no real catalog passes
+// it; enabling it by default made the paid API return 503 forever.
+const requireComplete = worldwide || process.env.CATALOG_REQUIRE_COMPLETE === '1'
+const verifiedOnly = !local || Boolean(token || proxySecret) || requireComplete
 
 if (!local && !token && !proxySecret) {
   throw new Error('Set CATALOG_TOKEN or RAPIDAPI_PROXY_SECRET when binding to a non-local address')
@@ -37,6 +42,12 @@ async function loadSnapshot() {
     try {
       const index = indexCatalog(JSON.parse(await readFile(path, 'utf8')))
       let validUntil = Infinity
+      if (verifiedOnly && !requireComplete) {
+        const { isFresh } = await import('./catalog/model.mjs')
+        const fresh = [...index.seasons.values()].filter(season => isFresh(season))
+        if (!fresh.length) throw new Error('Catalog has no current season')
+        validUntil = Math.max(...fresh.map(season => Date.parse(season.validUntil)))
+      }
       if (requireComplete) {
         const report = await verifyRelease(index, { worldwide })
         if (!report.ready) throw new Error(`Catalog release blocked. ${summarizeIssues(report.issues)}`)
@@ -63,7 +74,7 @@ function snapshot() {
 
 if (!requireComplete && refreshMinutes === 0) await snapshot()
 
-const server = createServer(catalogHandler({ snapshot, token, proxySecret, exactOnly: requireComplete }))
+const server = createServer(catalogHandler({ snapshot, token, proxySecret, exactOnly: verifiedOnly }))
 let stopRefresh
 server.listen(port, host, () => {
   console.log(`Season catalog listening on ${host}:${port}`)

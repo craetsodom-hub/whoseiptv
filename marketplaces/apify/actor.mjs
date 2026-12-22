@@ -25,7 +25,7 @@ await Actor.main(async () => {
     if (!filters.includes(key)) throw new Error(`The ${datasetName} dataset does not support the ${key} filter`)
     url.searchParams.set(key === 'organizationKind' ? 'kind' : key, value)
   }
-  const maxRecords = input.maxRecords ?? 10000
+  const maxRecords = input.maxRecords ?? 1000
   if (!Number.isInteger(maxRecords) || maxRecords < 1 || maxRecords > 100000) throw new Error('Choose a maxRecords value from 1 to 100000')
   const headers = { Accept: 'application/json' }
   if (process.env.CATALOG_TOKEN) headers.Authorization = `Bearer ${process.env.CATALOG_TOKEN}`

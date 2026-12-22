@@ -117,7 +117,7 @@ test('checks each RapidAPI tier and caps the test Apify export', async () => {
   const env = {
     CATALOG_PUBLIC_URL: 'https://catalog.example.test', CATALOG_TOKEN: 'origin-test',
     CATALOG_TEST_FIXTURE_ID: 'first', CATALOG_TEST_COUNTRY: 'GB', RAPIDAPI_HOST: 'example.p.rapidapi.com',
-    RAPIDAPI_FREE_KEY: 'free-test', RAPIDAPI_PRO_KEY: 'pro-test', RAPIDAPI_ULTRA_KEY: 'ultra-test',
+    RAPIDAPI_BASIC_KEY: 'basic-test', RAPIDAPI_PRO_KEY: 'pro-test', RAPIDAPI_ULTRA_KEY: 'ultra-test',
     APIFY_ACTOR_ID: 'owner~actor', APIFY_TOKEN: 'actor-test', APIFY_TEST_MAX_USD: '0.25'
   }
   const sample = {
@@ -150,7 +150,7 @@ test('checks each RapidAPI tier and caps the test Apify export', async () => {
     }
     if (url.hostname === env.RAPIDAPI_HOST) {
       const key = headers.get('X-RapidAPI-Key')
-      const quotas = { 'free-test': 100, 'pro-test': 10000, 'ultra-test': 50000 }
+      const quotas = { 'basic-test': 1000, 'pro-test': 10000, 'ultra-test': 100000 }
       assert.equal(url.pathname + url.search, '/v1/fixtures/first?country=GB')
       assert.equal(headers.get('X-RapidAPI-Host'), env.RAPIDAPI_HOST)
       assert.equal(headers.has('Authorization'), false)
@@ -170,13 +170,13 @@ test('checks each RapidAPI tier and caps the test Apify export', async () => {
   }
 
   assert.deepEqual(await verifyMarketplaceLaunch(env, request), {
-    origin: 'passed', rapidapi: ['Basic', 'Pro', 'Ultra'], apify: 'passed', fixtureId: 'first', country: 'GB'
+    origin: 'passed', rapidapi: ['BASIC', 'PRO', 'ULTRA'], apify: 'passed', fixtureId: 'first', country: 'GB'
   })
-  assert.deepEqual(checks, ['readiness', 'anonymous', 'origin fixture', 'free-test', 'pro-test', 'ultra-test', 'export'])
+  assert.deepEqual(checks, ['readiness', 'anonymous', 'origin fixture', 'basic-test', 'pro-test', 'ultra-test', 'export'])
 
   checks.length = 0
-  await assert.rejects(verifyMarketplaceLaunch({ ...env, RAPIDAPI_PRO_LIMIT: '999' }, request), /RapidAPI Pro.*quota/)
-  assert.deepEqual(checks, ['readiness', 'anonymous', 'origin fixture', 'free-test', 'pro-test'])
+  await assert.rejects(verifyMarketplaceLaunch({ ...env, RAPIDAPI_PRO_LIMIT: '999' }, request), /RapidAPI PRO.*quota/)
+  assert.deepEqual(checks, ['readiness', 'anonymous', 'origin fixture', 'basic-test', 'pro-test'])
 
   await assert.rejects(verifyMarketplaceLaunch(env, async (endpoint) => {
     assert.equal(endpoint, 'https://catalog.example.test/healthz')

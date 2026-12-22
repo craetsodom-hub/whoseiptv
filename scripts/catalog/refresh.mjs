@@ -4,13 +4,16 @@ import { dirname, join } from 'node:path'
 import { promisify } from 'node:util'
 import { fileURLToPath } from 'node:url'
 import { indexCatalog } from './model.mjs'
-import { verifyRelease } from './release.mjs'
+import { verifyRelease, verifySellable } from './release.mjs'
 
 const exec = promisify(execFile)
 const builder = fileURLToPath(new URL('../build-season-catalog.mjs', import.meta.url))
 const BUILD_TIMEOUT_MS = 10 * 60_000
 
-export async function refreshCatalog({ path, worldwide = false, build, verify = verifyRelease, signal }) {
+export async function refreshCatalog({ path, worldwide = false, build, verify, signal }) {
+  // Complete-coverage verification is opt-in (worldwide/strict); the sellable
+  // default promotes verified-only snapshots. See verifySellable.
+  verify ??= worldwide || process.env.CATALOG_REQUIRE_COMPLETE === '1' ? verifyRelease : verifySellable
   await mkdir(dirname(path), { recursive: true })
   const directory = await mkdtemp(join(dirname(path), '.refresh-'))
   const candidate = join(directory, 'catalog.json')

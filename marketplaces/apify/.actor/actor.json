@@ -1,8 +1,14 @@
 {
   "actorSpecification": 1,
   "name": "whoseiptv-season-catalog",
-  "title": "Sports season schedules, broadcasters and prices",
+  "title": "Sports schedules, broadcasters and viewing prices",
   "version": "0.1",
   "input": "./input_schema.json",
-  "dockerfile": "../Dockerfile"
+  "dockerfile": "../Dockerfile",
+  "description": "Verified sports fixtures with UTC kickoffs, exact per-country channel/service listings, airtimes and current viewing prices. No guessed channels: stale or unverified listings are omitted.",
+  "output": "./output_schema.json",
+  "categories": [
+    "SPORTS",
+    "DATA"
+  ]
 }

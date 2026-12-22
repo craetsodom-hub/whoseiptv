@@ -81,9 +81,9 @@ export async function verifyMarketplaceLaunch(env, request = fetch, { originOnly
     const apifyToken = required(env, 'APIFY_TOKEN')
     const budget = Number(required(env, 'APIFY_TEST_MAX_USD'))
     const plans = [
-      { label: 'Basic', key: required(env, 'RAPIDAPI_FREE_KEY'), expected: env.RAPIDAPI_FREE_LIMIT ?? '100' },
-      { label: 'Pro', key: required(env, 'RAPIDAPI_PRO_KEY'), expected: env.RAPIDAPI_PRO_LIMIT ?? '10000' },
-      { label: 'Ultra', key: required(env, 'RAPIDAPI_ULTRA_KEY'), expected: env.RAPIDAPI_ULTRA_LIMIT ?? '50000' }
+      { label: 'BASIC', key: required(env, 'RAPIDAPI_BASIC_KEY'), expected: env.RAPIDAPI_BASIC_LIMIT ?? '1000' },
+      { label: 'PRO', key: required(env, 'RAPIDAPI_PRO_KEY'), expected: env.RAPIDAPI_PRO_LIMIT ?? '10000' },
+      { label: 'ULTRA', key: required(env, 'RAPIDAPI_ULTRA_KEY'), expected: env.RAPIDAPI_ULTRA_LIMIT ?? '100000' }
     ]
     if (!/^[a-z0-9-]+\.p\.rapidapi\.com$/i.test(host)) throw new Error('Invalid RAPIDAPI_HOST')
     if (new Set(plans.map(plan => plan.key)).size !== plans.length) {

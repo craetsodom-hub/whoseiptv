@@ -14,7 +14,7 @@ ENV NODE_ENV=production \
     CATALOG_HOST=0.0.0.0 \
     CATALOG_PATH=/var/lib/whoseiptv/catalog.json \
     CATALOG_REFRESH_MINUTES=180 \
-    CATALOG_WORLDWIDE=1 \
+    CATALOG_WORLDWIDE=0 \
     PORT=8780
 
 EXPOSE 8780

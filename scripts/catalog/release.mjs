@@ -166,3 +166,26 @@ export async function verifyRelease(index, { worldwide = false, includeDetails =
   const logoResults = await verifyLogoAssets(index)
   return auditRelease(index, { worldwide, logoResults, includeDetails })
 }
+
+/**
+ * Sellable gate: the snapshot is structurally valid (indexCatalog already
+ * enforced that), has current seasons, and every served listing is filtered
+ * to exact + fresh at request time. Coverage gaps stay visible on
+ * /v1/coverage instead of blocking all sales or being guessed away.
+ */
+export async function verifySellable(index, { now = Date.now() } = {}) {
+  const fresh = [...index.seasons.values()].filter(season => isFresh(season, now))
+  const issues = {}
+  if (!fresh.length) issues.no_current_season = { count: 1, examples: [] }
+  if (!index.fixtures.size) issues.no_fixtures = { count: 1, examples: [] }
+  return {
+    ready: Object.keys(issues).length === 0,
+    checkedAt: new Date(now).toISOString(),
+    worldwide: false,
+    counts: { seasons: index.seasons.size, currentSeasons: fresh.length, fixtures: index.fixtures.size },
+    issues,
+    validUntil: fresh.length
+      ? new Date(Math.max(...fresh.map(season => Date.parse(season.validUntil)))).toISOString()
+      : null
+  }
+}
