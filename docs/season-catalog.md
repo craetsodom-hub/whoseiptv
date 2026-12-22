@@ -136,13 +136,13 @@ Paid listing only. No free tier and no free sample: a sample is a paid run.
 
 | Plan | Monthly price | Requests per month |
 | --- | --- | --- |
-| BASIC | $19 | 1,000 |
-| PRO | $49 | 10,000 |
-| ULTRA | $149 | 100,000 |
+| BASIC | $9 | 1,000 |
+| PRO | $29 | 10,000 |
+| ULTRA | $79 | 100,000 |
 
-Set a hard limit on the Requests object for each plan. All plans return the same verified data fields; plans differ by request quota only. Overage, if enabled, is $0.005 per request. Test each paid subscription before enabling public sales.
+Set a hard limit on the Requests object for each plan. All plans return the same verified data fields; plans differ by request quota only. Overage is $0.002 per request. Test each paid subscription before enabling public sales.
 
-Apify customers use their own Apify account and token. In the Actor's Publishing tab, select pay per event and set `apify-default-dataset-item` as the primary event. Set $0.005 per exported record ($5 per 1,000) and a $5 minimum charge per run if the console offers it. The Actor checks the customer's spending limit against the entire result before writing rows. There is no free sample: the sample is a paid run capped at 1,000 records.
+Apify customers use their own Apify account and token. In the Actor's Publishing tab, select pay per event and set `apify-default-dataset-item` as the primary event. Set $0.002 per exported record ($2 per 1,000) and a $2 minimum charge per run if the console offers it. The Actor checks the customer's spending limit against the entire result before writing rows. There is no free sample: the sample is a paid run capped at 1,000 records.
 
 ### Verify the live setup
 

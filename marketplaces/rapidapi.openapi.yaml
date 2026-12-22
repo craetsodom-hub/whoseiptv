@@ -2,9 +2,9 @@ openapi: 3.0.3
 info:
   title: WhoseIPTV Sports Season Catalog
   version: 1.0.0
-  description: 'Season fixtures with UTC kickoffs, participant and competition logos, and per-country broadcast listings with airtimes and current viewing prices. Accuracy rules: only exact, currently verified channel/service listings are returned; network-level rights holders are never sold as an exact channel; stale listings and expired prices are removed; missing data stays missing and is reported through status fields and the coverage endpoint. Check /v1/coverage for available season and market combinations before buying a plan. Hosted on Cloudflare Workers (free tier) from a snapshot refreshed every 3 hours; when no current verified snapshot exists the API answers 503 instead of selling stale data. Paid plans only: BASIC $19/mo 1,000 requests, PRO $49/mo 10,000 requests, ULTRA $149/mo 100,000 requests.'
+  description: 'Season fixtures with UTC kickoffs, participant and competition logos, and per-country broadcast listings with airtimes and current viewing prices. Accuracy rules: only exact, currently verified channel/service listings are returned; network-level rights holders are never sold as an exact channel; stale listings and expired prices are removed; missing data stays missing and is reported through status fields and the coverage endpoint. Check /v1/coverage for available season and market combinations before buying a plan. Hosted on Cloudflare Workers (free tier) from a snapshot refreshed every 3 hours; when no current verified snapshot exists the API answers 503 instead of selling stale data. Paid plans only: BASIC $9/mo 1,000 requests, PRO $29/mo 10,000 requests, ULTRA $79/mo 100,000 requests.'
 servers:
-  - url: https://whoseiptv-sports-api.workers.dev
+  - url: https://whoseiptv-sports-api.craetsodom.workers.dev
     description: Cloudflare Worker origin (replace with the deployed workers.dev or custom-domain URL when importing into RapidAPI).
 paths:
   /v1/fixtures:

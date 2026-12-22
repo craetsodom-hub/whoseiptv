@@ -23,7 +23,7 @@ status fields (`scheduleStatus`, `broadcastStatus`, `airtimeStatus`,
 
 ## Pricing
 
-Pay per result: **$5 per 1,000 records** ($0.005 per record), **$5 minimum per
+Pay per result: **$2 per 1,000 records** ($0.002 per record), **$2 minimum per
 run**. There is no free sample — a sample is a paid run capped at 1,000 records
 (set `maxRecords` to 1000 and narrow the filters, for example one competition,
 one season, one country, next 7 days).
