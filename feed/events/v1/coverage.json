@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:54:34.778Z",
+  "generatedAt": "2026-12-24T01:42:32.805Z",
   "adapters": [
     {
       "id": "bein-mena",
@@ -119,6 +119,88 @@
       "eventId": "tsdb-2623117",
       "sport": "cricket",
       "competition": "ICC World Test Championship",
+      "territory": "GB",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2494524",
+      "sport": "football",
+      "competition": "Scottish Premier League",
+      "territory": "GB",
+      "sourcesAttempted": [
+        {
+          "id": "sky-sports-uk",
+          "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
+          "parserTypes": [
+            "embedded-page-state",
+            "json-ld",
+            "semantic-html"
+          ],
+          "success": true,
+          "candidates": 15
+        },
+        {
+          "id": "premier-league-selections",
+          "sourceUrl": "https://www.premierleague.com/en/fixtures",
+          "parserTypes": [
+            "embedded-page-state",
+            "json-ld"
+          ],
+          "success": true,
+          "candidates": 0
+        }
+      ],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2540152",
+      "sport": "football",
+      "competition": "Australian A-League",
+      "territory": "US",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2602090",
+      "sport": "basketball",
+      "competition": "NBA",
+      "territory": "US",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2620647",
+      "sport": "cricket",
+      "competition": "Australian Big Bash League",
+      "territory": "AU",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2620647",
+      "sport": "cricket",
+      "competition": "Australian Big Bash League",
+      "territory": "GB",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2550150",
+      "sport": "rugby",
+      "competition": "United Rugby Championship",
       "territory": "GB",
       "sourcesAttempted": [],
       "exactDestinations": [],
@@ -20255,30 +20337,44 @@
     "sport": [
       {
         "sport": "basketball",
-        "total": 2,
+        "total": 3,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "sport": "cricket",
-        "total": 4,
+        "total": 6,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "sport": "football",
-        "total": 1350,
-        "attempted": 90,
+        "total": 1352,
+        "attempted": 91,
         "exactCovered": 15,
         "coveragePercentage": 1.1
+      },
+      {
+        "sport": "rugby",
+        "total": 1,
+        "attempted": 0,
+        "exactCovered": 0,
+        "coveragePercentage": 0
       }
     ],
     "competition": [
       {
+        "competition": "Australian A-League",
+        "total": 1,
+        "attempted": 0,
+        "exactCovered": 0,
+        "coveragePercentage": 0
+      },
+      {
         "competition": "Australian Big Bash League",
-        "total": 2,
+        "total": 4,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -20292,7 +20388,7 @@
       },
       {
         "competition": "NBA",
-        "total": 2,
+        "total": 3,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -20303,6 +20399,20 @@
         "attempted": 90,
         "exactCovered": 15,
         "coveragePercentage": 1.1
+      },
+      {
+        "competition": "Scottish Premier League",
+        "total": 1,
+        "attempted": 1,
+        "exactCovered": 0,
+        "coveragePercentage": 0
+      },
+      {
+        "competition": "United Rugby Championship",
+        "total": 1,
+        "attempted": 0,
+        "exactCovered": 0,
+        "coveragePercentage": 0
       }
     ],
     "territory": [
@@ -20336,7 +20446,7 @@
       },
       {
         "territory": "AU",
-        "total": 17,
+        "total": 18,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -20525,10 +20635,10 @@
       },
       {
         "territory": "GB",
-        "total": 17,
-        "attempted": 15,
+        "total": 20,
+        "attempted": 16,
         "exactCovered": 15,
-        "coveragePercentage": 88.2
+        "coveragePercentage": 75
       },
       {
         "territory": "GH",
@@ -20889,7 +20999,7 @@
       },
       {
         "territory": "US",
-        "total": 17,
+        "total": 19,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -22078,164 +22188,20 @@
     }
   ],
   "pipeline": {
-    "generatedAt": "2026-12-23T20:38:37.000Z",
+    "generatedAt": "2026-12-24T01:24:17.000Z",
     "scheduleMode": "priority-plus-rotating-secondary-markets",
     "requests": 72,
     "succeeded": 72,
     "failed": 0,
     "successRatio": 1,
     "minimumSuccessRatio": 0.8,
-    "detailRequests": 1,
+    "detailRequests": 5,
     "maximumDetailRequests": 12,
     "maximumArtworkRequests": 8,
     "sourceAttempts": [
       {
         "sport": "football",
         "territory": "GB",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "US",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "ES",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "FR",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "DE",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "IT",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "DZ",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "US",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "ES",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "FR",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "DE",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "SI",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "tennis",
-        "territory": "GB",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "tennis",
-        "territory": "US",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "tennis",
-        "territory": "ES",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "tennis",
-        "territory": "CH",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "cricket",
-        "territory": "GB",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "cricket",
-        "territory": "IN",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "cricket",
-        "territory": "AU",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "cricket",
-        "territory": "AE",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "rugby",
-        "territory": "GB",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "rugby",
-        "territory": "FR",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "rugby",
-        "territory": "ZA",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "rugby",
-        "territory": "FJ",
-        "date": "2026-12-23",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "GB",
         "date": "2026-12-24",
         "status": "success"
       },
@@ -22271,7 +22237,7 @@
       },
       {
         "sport": "football",
-        "territory": "DZ",
+        "territory": "ZA",
         "date": "2026-12-24",
         "status": "success"
       },
@@ -22301,7 +22267,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "SI",
+        "territory": "PL",
         "date": "2026-12-24",
         "status": "success"
       },
@@ -22325,7 +22291,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "CH",
+        "territory": "CZ",
         "date": "2026-12-24",
         "status": "success"
       },
@@ -22349,7 +22315,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "AE",
+        "territory": "JM",
         "date": "2026-12-24",
         "status": "success"
       },
@@ -22373,7 +22339,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "FJ",
+        "territory": "TO",
         "date": "2026-12-24",
         "status": "success"
       },
@@ -22415,7 +22381,7 @@
       },
       {
         "sport": "football",
-        "territory": "DZ",
+        "territory": "ZA",
         "date": "2026-12-25",
         "status": "success"
       },
@@ -22445,7 +22411,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "SI",
+        "territory": "PL",
         "date": "2026-12-25",
         "status": "success"
       },
@@ -22469,7 +22435,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "CH",
+        "territory": "CZ",
         "date": "2026-12-25",
         "status": "success"
       },
@@ -22493,7 +22459,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "AE",
+        "territory": "JM",
         "date": "2026-12-25",
         "status": "success"
       },
@@ -22517,8 +22483,152 @@
       },
       {
         "sport": "rugby",
-        "territory": "FJ",
+        "territory": "TO",
         "date": "2026-12-25",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "GB",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "US",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "ES",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "FR",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "DE",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "IT",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "ZA",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "US",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "ES",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "FR",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "DE",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "PL",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "tennis",
+        "territory": "GB",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "tennis",
+        "territory": "US",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "tennis",
+        "territory": "ES",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "tennis",
+        "territory": "CZ",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "cricket",
+        "territory": "GB",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "cricket",
+        "territory": "IN",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "cricket",
+        "territory": "AU",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "cricket",
+        "territory": "JM",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "rugby",
+        "territory": "GB",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "rugby",
+        "territory": "FR",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "rugby",
+        "territory": "ZA",
+        "date": "2026-12-26",
+        "status": "success"
+      },
+      {
+        "sport": "rugby",
+        "territory": "TO",
+        "date": "2026-12-26",
         "status": "success"
       }
     ]
