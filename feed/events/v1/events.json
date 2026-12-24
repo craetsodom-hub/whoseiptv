@@ -1,97 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAtEpochSeconds": 1798107284,
-  "validUntilEpochSeconds": 1798150484,
+  "generatedAtEpochSeconds": 1798137716,
+  "validUntilEpochSeconds": 1798180916,
   "events": [
     {
-      "id": "tsdb-2487982",
+      "id": "tsdb-2602087",
       "sourceIds": {
-        "thesportsdb": "2487982"
+        "thesportsdb": "2602087"
       },
-      "title": "Adelaide 36ers vs Perth Wildcats",
+      "title": "New York Knicks vs San Antonio Spurs",
       "sport": "basketball",
-      "startUtcEpochSeconds": 1798099200,
+      "startUtcEpochSeconds": 1798218000,
       "status": "confirmed",
       "broadcasts": [
         {
-          "channelName": "ESPN Australia",
-          "originalChannelName": "ESPN Australia",
-          "channelId": "territory:au|espn australia|",
-          "aliases": [],
-          "territory": "AU",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-12-24",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        }
-      ],
-      "homeTeam": {
-        "name": "Adelaide 36ers",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/zp72061755701355.png",
-        "sourceIds": {
-          "thesportsdb": "135394"
-        }
-      },
-      "awayTeam": {
-        "name": "Perth Wildcats",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/7gkvnd1755701286.png",
-        "sourceIds": {
-          "thesportsdb": "135399"
-        }
-      },
-      "competition": "Australian NBL"
-    },
-    {
-      "id": "tsdb-2620645",
-      "sourceIds": {
-        "thesportsdb": "2620645"
-      },
-      "title": "Melbourne Renegades vs Hobart Hurricanes",
-      "sport": "cricket",
-      "startUtcEpochSeconds": 1798100100,
-      "status": "confirmed",
-      "broadcasts": [
-        {
-          "channelName": "FOX Cricket",
-          "originalChannelName": "FOX Cricket",
-          "channelId": "territory:au|fox cricket|",
-          "aliases": [],
-          "territory": "AU",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-12-24",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        },
-        {
-          "channelName": "Sky Sports Main Event",
-          "originalChannelName": "Sky Sports Main Event",
-          "channelId": "territory:gb|sky sports main event|",
-          "aliases": [
-            "Sky Sports Main Event UK",
-            "UK Sky Sports Main Event",
-            "Sky Sports Main Event HD",
-            "Sky Sports Main Event FHD",
-            "SkySports Main Event"
-          ],
-          "territory": "GB",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-12-24",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        },
-        {
-          "channelName": "Willow US",
-          "originalChannelName": "Willow US",
-          "channelId": "territory:us|willow us|",
+          "channelName": "ABC",
+          "originalChannelName": "ABC",
+          "channelId": "territory:us|abc|",
           "aliases": [],
           "territory": "US",
           "confirmed": true,
@@ -104,20 +29,80 @@
         }
       ],
       "homeTeam": {
-        "name": "Melbourne Renegades",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/fy0wik1492607045.png",
+        "name": "New York Knicks",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png",
         "sourceIds": {
-          "thesportsdb": "135751"
+          "thesportsdb": "134862"
         }
       },
       "awayTeam": {
-        "name": "Hobart Hurricanes",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/vdcla41492606553.png",
+        "name": "San Antonio Spurs",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
         "sourceIds": {
-          "thesportsdb": "135750"
+          "thesportsdb": "134879"
         }
       },
-      "competition": "Australian Big Bash League"
+      "competition": "NBA"
+    },
+    {
+      "id": "tsdb-2623117",
+      "sourceIds": {
+        "thesportsdb": "2623117"
+      },
+      "title": "Australia Cricket vs New Zealand Cricket",
+      "sport": "cricket",
+      "startUtcEpochSeconds": 1798241400,
+      "status": "confirmed",
+      "broadcasts": [
+        {
+          "channelName": "7plus Sport",
+          "originalChannelName": "7plus Sport",
+          "channelId": "territory:au|7plus sport|",
+          "aliases": [],
+          "territory": "AU",
+          "confirmed": true,
+          "sourceType": "source-event",
+          "matchingMethod": "source-event-id",
+          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
+          "verifiedAt": "2026-12-24",
+          "exclusive": false,
+          "destinationPrecision": "channel"
+        },
+        {
+          "channelName": "TNT Sports 1",
+          "originalChannelName": "TNT Sports 1",
+          "channelId": "territory:gb|tnt sports 1|",
+          "aliases": [
+            "TNT Sports One",
+            "UK TNT Sports 1",
+            "TNT Sports 1 HD",
+            "TNT Sports 1 FHD"
+          ],
+          "territory": "GB",
+          "confirmed": true,
+          "sourceType": "source-event",
+          "matchingMethod": "source-event-id",
+          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
+          "verifiedAt": "2026-12-24",
+          "exclusive": false,
+          "destinationPrecision": "channel"
+        }
+      ],
+      "homeTeam": {
+        "name": "Australia Cricket",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/zvm8581646775132.png",
+        "sourceIds": {
+          "thesportsdb": "137146"
+        }
+      },
+      "awayTeam": {
+        "name": "New Zealand Cricket",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/1yyh9s1646775166.png",
+        "sourceIds": {
+          "thesportsdb": "137145"
+        }
+      },
+      "competition": "ICC World Test Championship"
     },
     {
       "id": "sky-Newcastle United-Manchester City-1798315200000",
@@ -187,7 +172,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -227,7 +212,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -1641,21 +1626,21 @@
       "competition": "United Rugby Championship"
     },
     {
-      "id": "tsdb-2487983",
+      "id": "tsdb-2602088",
       "sourceIds": {
-        "thesportsdb": "2487983"
+        "thesportsdb": "2602088"
       },
-      "title": "Sydney Kings vs Illawarra Hawks",
+      "title": "Boston Celtics vs Miami Heat",
       "sport": "basketball",
-      "startUtcEpochSeconds": 1798187400,
+      "startUtcEpochSeconds": 1798227000,
       "status": "confirmed",
       "broadcasts": [
         {
-          "channelName": "Channel Nine Sydney",
-          "originalChannelName": "Channel Nine Sydney",
-          "channelId": "territory:au|channel nine sydney|",
+          "channelName": "DAZN España",
+          "originalChannelName": "DAZN España",
+          "channelId": "territory:es|dazn españa|",
           "aliases": [],
-          "territory": "AU",
+          "territory": "ES",
           "confirmed": true,
           "sourceType": "source-event",
           "matchingMethod": "source-event-id",
@@ -1666,29 +1651,29 @@
         }
       ],
       "homeTeam": {
-        "name": "Sydney Kings",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/gsfe5x1550073324.png",
+        "name": "Boston Celtics",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/4j85bn1667936589.png",
         "sourceIds": {
-          "thesportsdb": "135400"
+          "thesportsdb": "134860"
         }
       },
       "awayTeam": {
-        "name": "Illawarra Hawks",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/juj7y91725980615.png",
+        "name": "Miami Heat",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png",
         "sourceIds": {
-          "thesportsdb": "135402"
+          "thesportsdb": "134882"
         }
       },
-      "competition": "Australian NBL"
+      "competition": "NBA"
     },
     {
-      "id": "tsdb-2623117",
+      "id": "tsdb-2620647",
       "sourceIds": {
-        "thesportsdb": "2623117"
+        "thesportsdb": "2620647"
       },
-      "title": "Australia Cricket vs New Zealand Cricket",
+      "title": "Sydney Sixers vs Brisbane Heat",
       "sport": "cricket",
-      "startUtcEpochSeconds": 1798241400,
+      "startUtcEpochSeconds": 1798268700,
       "status": "confirmed",
       "broadcasts": [
         {
@@ -1706,30 +1691,11 @@
           "destinationPrecision": "channel"
         },
         {
-          "channelName": "TNT Sports 1",
-          "originalChannelName": "TNT Sports 1",
-          "channelId": "territory:gb|tnt sports 1|",
-          "aliases": [
-            "TNT Sports One",
-            "UK TNT Sports 1",
-            "TNT Sports 1 HD",
-            "TNT Sports 1 FHD"
-          ],
-          "territory": "GB",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-12-24",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        },
-        {
-          "channelName": "Willow US",
-          "originalChannelName": "Willow US",
-          "channelId": "territory:us|willow us|",
+          "channelName": "Sky Sports Mix",
+          "originalChannelName": "Sky Sports Mix",
+          "channelId": "territory:gb|sky sports mix|",
           "aliases": [],
-          "territory": "US",
+          "territory": "GB",
           "confirmed": true,
           "sourceType": "source-event",
           "matchingMethod": "source-event-id",
@@ -1740,20 +1706,20 @@
         }
       ],
       "homeTeam": {
-        "name": "Australia Cricket",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/zvm8581646775132.png",
+        "name": "Sydney Sixers",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/jtkm601492607206.png",
         "sourceIds": {
-          "thesportsdb": "137146"
+          "thesportsdb": "135754"
         }
       },
       "awayTeam": {
-        "name": "New Zealand Cricket",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/1yyh9s1646775166.png",
+        "name": "Brisbane Heat",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/6r5cly1492606239.png",
         "sourceIds": {
-          "thesportsdb": "137145"
+          "thesportsdb": "135749"
         }
       },
-      "competition": "ICC World Test Championship"
+      "competition": "Australian Big Bash League"
     },
     {
       "id": "sky-Aston Villa-Liverpool-1798661700000",
@@ -1817,7 +1783,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -3206,13 +3172,54 @@
       ]
     },
     {
-      "id": "tsdb-2602087",
+      "id": "tsdb-2553419",
       "sourceIds": {
-        "thesportsdb": "2602087"
+        "thesportsdb": "2553419"
       },
-      "title": "New York Knicks vs San Antonio Spurs",
+      "title": "Sale Sharks vs Gloucester",
+      "sport": "rugby",
+      "startUtcEpochSeconds": 1798306200,
+      "status": "confirmed",
+      "broadcasts": [
+        {
+          "channelName": "Sky Sport 1 NZ",
+          "originalChannelName": "Sky Sport 1 NZ",
+          "channelId": "territory:nz|sky sport 1 nz|",
+          "aliases": [],
+          "territory": "NZ",
+          "confirmed": true,
+          "sourceType": "source-event",
+          "matchingMethod": "source-event-id",
+          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
+          "verifiedAt": "2026-12-24",
+          "exclusive": false,
+          "destinationPrecision": "channel"
+        }
+      ],
+      "homeTeam": {
+        "name": "Sale Sharks",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/nbl5tt1552065785.png",
+        "sourceIds": {
+          "thesportsdb": "135207"
+        }
+      },
+      "awayTeam": {
+        "name": "Gloucester",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/v9unxi1536943971.png",
+        "sourceIds": {
+          "thesportsdb": "135201"
+        }
+      },
+      "competition": "English Prem Rugby"
+    },
+    {
+      "id": "tsdb-2602090",
+      "sourceIds": {
+        "thesportsdb": "2602090"
+      },
+      "title": "Minnesota Timberwolves vs Oklahoma City Thunder",
       "sport": "basketball",
-      "startUtcEpochSeconds": 1798218000,
+      "startUtcEpochSeconds": 1798246800,
       "status": "confirmed",
       "broadcasts": [
         {
@@ -3231,75 +3238,20 @@
         }
       ],
       "homeTeam": {
-        "name": "New York Knicks",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png",
+        "name": "Minnesota Timberwolves",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png",
         "sourceIds": {
-          "thesportsdb": "134862"
+          "thesportsdb": "134886"
         }
       },
       "awayTeam": {
-        "name": "San Antonio Spurs",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
+        "name": "Oklahoma City Thunder",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
         "sourceIds": {
-          "thesportsdb": "134879"
+          "thesportsdb": "134887"
         }
       },
       "competition": "NBA"
-    },
-    {
-      "id": "tsdb-2620647",
-      "sourceIds": {
-        "thesportsdb": "2620647"
-      },
-      "title": "Sydney Sixers vs Brisbane Heat",
-      "sport": "cricket",
-      "startUtcEpochSeconds": 1798268700,
-      "status": "confirmed",
-      "broadcasts": [
-        {
-          "channelName": "7plus Sport",
-          "originalChannelName": "7plus Sport",
-          "channelId": "territory:au|7plus sport|",
-          "aliases": [],
-          "territory": "AU",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-12-24",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        },
-        {
-          "channelName": "Sky Sports Mix",
-          "originalChannelName": "Sky Sports Mix",
-          "channelId": "territory:gb|sky sports mix|",
-          "aliases": [],
-          "territory": "GB",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-12-24",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        }
-      ],
-      "homeTeam": {
-        "name": "Sydney Sixers",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/jtkm601492607206.png",
-        "sourceIds": {
-          "thesportsdb": "135754"
-        }
-      },
-      "awayTeam": {
-        "name": "Brisbane Heat",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/6r5cly1492606239.png",
-        "sourceIds": {
-          "thesportsdb": "135749"
-        }
-      },
-      "competition": "Australian Big Bash League"
     },
     {
       "id": "sky-Hull City-Liverpool-1798306200000",
@@ -3369,7 +3321,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -3409,7 +3361,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -4780,88 +4732,6 @@
           "season": "2026/27"
         }
       ]
-    },
-    {
-      "id": "tsdb-2602090",
-      "sourceIds": {
-        "thesportsdb": "2602090"
-      },
-      "title": "Minnesota Timberwolves vs Oklahoma City Thunder",
-      "sport": "basketball",
-      "startUtcEpochSeconds": 1798246800,
-      "status": "confirmed",
-      "broadcasts": [
-        {
-          "channelName": "ABC",
-          "originalChannelName": "ABC",
-          "channelId": "territory:us|abc|",
-          "aliases": [],
-          "territory": "US",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-12-24",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        }
-      ],
-      "homeTeam": {
-        "name": "Minnesota Timberwolves",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png",
-        "sourceIds": {
-          "thesportsdb": "134886"
-        }
-      },
-      "awayTeam": {
-        "name": "Oklahoma City Thunder",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
-        "sourceIds": {
-          "thesportsdb": "134887"
-        }
-      },
-      "competition": "NBA"
-    },
-    {
-      "id": "tsdb-2623118",
-      "sourceIds": {
-        "thesportsdb": "2623118"
-      },
-      "title": "South Africa Cricket vs England Cricket",
-      "sport": "cricket",
-      "startUtcEpochSeconds": 1798272000,
-      "status": "confirmed",
-      "broadcasts": [
-        {
-          "channelName": "Willow US",
-          "originalChannelName": "Willow US",
-          "channelId": "territory:us|willow us|",
-          "aliases": [],
-          "territory": "US",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-12-24",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        }
-      ],
-      "homeTeam": {
-        "name": "South Africa Cricket",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/hn47e51646775185.png",
-        "sourceIds": {
-          "thesportsdb": "137150"
-        }
-      },
-      "awayTeam": {
-        "name": "England Cricket",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/y5wcl81646775152.png",
-        "sourceIds": {
-          "thesportsdb": "137142"
-        }
-      },
-      "competition": "ICC World Test Championship"
     },
     {
       "id": "sky-Manchester United-Nottingham Forest-1798389000000",
@@ -4931,7 +4801,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -4971,7 +4841,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -6344,47 +6214,6 @@
       ]
     },
     {
-      "id": "tsdb-2487984",
-      "sourceIds": {
-        "thesportsdb": "2487984"
-      },
-      "title": "Tasmania JackJumpers vs South East Melbourne Phoenix",
-      "sport": "basketball",
-      "startUtcEpochSeconds": 1798273800,
-      "status": "confirmed",
-      "broadcasts": [
-        {
-          "channelName": "ESPN Australia",
-          "originalChannelName": "ESPN Australia",
-          "channelId": "territory:au|espn australia|",
-          "aliases": [],
-          "territory": "AU",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2026-12-24",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        }
-      ],
-      "homeTeam": {
-        "name": "Tasmania JackJumpers",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/xbmi6c1755702783.png",
-        "sourceIds": {
-          "thesportsdb": "144011"
-        }
-      },
-      "awayTeam": {
-        "name": "South East Melbourne Phoenix",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/73xo0d1755702709.png",
-        "sourceIds": {
-          "thesportsdb": "136401"
-        }
-      },
-      "competition": "Australian NBL"
-    },
-    {
       "id": "sky-Everton-Manchester City-1798575300000",
       "title": "Everton vs Manchester City",
       "sport": "football",
@@ -6452,7 +6281,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -7908,7 +7737,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -9364,7 +9193,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -9404,7 +9233,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -10844,7 +10673,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -10884,7 +10713,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -12324,7 +12153,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -13779,7 +13608,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -15235,7 +15064,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -16685,7 +16514,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -18140,7 +17969,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -19590,7 +19419,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -21040,7 +20869,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2026-12-24",
-          "checkedAt": "2026-12-24T10:14:44.000Z",
+          "checkedAt": "2026-12-24T18:41:56.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
