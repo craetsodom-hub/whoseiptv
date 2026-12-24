@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:42:32.805Z",
+  "generatedAt": "2026-12-24T10:33:34.685Z",
   "adapters": [
     {
       "id": "bein-mena",
@@ -66,10 +66,10 @@
   ],
   "events": [
     {
-      "eventId": "tsdb-2602073",
+      "eventId": "tsdb-2487982",
       "sport": "basketball",
-      "competition": "NBA",
-      "territory": "US",
+      "competition": "Australian NBL",
+      "territory": "AU",
       "sourcesAttempted": [],
       "exactDestinations": [],
       "rightsWithoutEventDestination": [],
@@ -90,6 +90,16 @@
       "sport": "cricket",
       "competition": "Australian Big Bash League",
       "territory": "GB",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2620645",
+      "sport": "cricket",
+      "competition": "Australian Big Bash League",
+      "territory": "US",
       "sourcesAttempted": [],
       "exactDestinations": [],
       "rightsWithoutEventDestination": [],
@@ -106,6 +116,16 @@
       "rejectionReason": "No permitted official source returned a verified event-level destination."
     },
     {
+      "eventId": "tsdb-2487983",
+      "sport": "basketball",
+      "competition": "Australian NBL",
+      "territory": "AU",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
       "eventId": "tsdb-2623117",
       "sport": "cricket",
       "competition": "ICC World Test Championship",
@@ -120,6 +140,16 @@
       "sport": "cricket",
       "competition": "ICC World Test Championship",
       "territory": "GB",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2623117",
+      "sport": "cricket",
+      "competition": "ICC World Test Championship",
+      "territory": "US",
       "sourcesAttempted": [],
       "exactDestinations": [],
       "rightsWithoutEventDestination": [],
@@ -178,6 +208,16 @@
       "rejectionReason": "No permitted official source returned a verified event-level destination."
     },
     {
+      "eventId": "tsdb-2487984",
+      "sport": "basketball",
+      "competition": "Australian NBL",
+      "territory": "AU",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
       "eventId": "tsdb-2620647",
       "sport": "cricket",
       "competition": "Australian Big Bash League",
@@ -192,6 +232,16 @@
       "sport": "cricket",
       "competition": "Australian Big Bash League",
       "territory": "GB",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2623118",
+      "sport": "cricket",
+      "competition": "ICC World Test Championship",
+      "territory": "US",
       "sourcesAttempted": [],
       "exactDestinations": [],
       "rightsWithoutEventDestination": [],
@@ -20337,14 +20387,14 @@
     "sport": [
       {
         "sport": "basketball",
-        "total": 3,
+        "total": 5,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "sport": "cricket",
-        "total": 6,
+        "total": 9,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -20374,21 +20424,28 @@
       },
       {
         "competition": "Australian Big Bash League",
-        "total": 4,
+        "total": 5,
+        "attempted": 0,
+        "exactCovered": 0,
+        "coveragePercentage": 0
+      },
+      {
+        "competition": "Australian NBL",
+        "total": 3,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "competition": "ICC World Test Championship",
-        "total": 2,
+        "total": 4,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "competition": "NBA",
-        "total": 3,
+        "total": 2,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -20446,7 +20503,7 @@
       },
       {
         "territory": "AU",
-        "total": 18,
+        "total": 21,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -20999,7 +21056,7 @@
       },
       {
         "territory": "US",
-        "total": 19,
+        "total": 21,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -22188,14 +22245,14 @@
     }
   ],
   "pipeline": {
-    "generatedAt": "2026-12-24T01:24:17.000Z",
+    "generatedAt": "2026-12-24T10:14:44.000Z",
     "scheduleMode": "priority-plus-rotating-secondary-markets",
     "requests": 72,
     "succeeded": 72,
     "failed": 0,
     "successRatio": 1,
     "minimumSuccessRatio": 0.8,
-    "detailRequests": 5,
+    "detailRequests": 4,
     "maximumDetailRequests": 12,
     "maximumArtworkRequests": 8,
     "sourceAttempts": [
@@ -22237,7 +22294,7 @@
       },
       {
         "sport": "football",
-        "territory": "ZA",
+        "territory": "KR",
         "date": "2026-12-24",
         "status": "success"
       },
@@ -22267,7 +22324,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "PL",
+        "territory": "AU",
         "date": "2026-12-24",
         "status": "success"
       },
@@ -22291,7 +22348,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "CZ",
+        "territory": "GR",
         "date": "2026-12-24",
         "status": "success"
       },
@@ -22315,7 +22372,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "JM",
+        "territory": "US",
         "date": "2026-12-24",
         "status": "success"
       },
@@ -22339,7 +22396,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "TO",
+        "territory": "IE",
         "date": "2026-12-24",
         "status": "success"
       },
@@ -22381,7 +22438,7 @@
       },
       {
         "sport": "football",
-        "territory": "ZA",
+        "territory": "KR",
         "date": "2026-12-25",
         "status": "success"
       },
@@ -22411,7 +22468,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "PL",
+        "territory": "AU",
         "date": "2026-12-25",
         "status": "success"
       },
@@ -22435,7 +22492,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "CZ",
+        "territory": "GR",
         "date": "2026-12-25",
         "status": "success"
       },
@@ -22459,7 +22516,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "JM",
+        "territory": "US",
         "date": "2026-12-25",
         "status": "success"
       },
@@ -22483,7 +22540,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "TO",
+        "territory": "IE",
         "date": "2026-12-25",
         "status": "success"
       },
@@ -22525,7 +22582,7 @@
       },
       {
         "sport": "football",
-        "territory": "ZA",
+        "territory": "KR",
         "date": "2026-12-26",
         "status": "success"
       },
@@ -22555,7 +22612,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "PL",
+        "territory": "AU",
         "date": "2026-12-26",
         "status": "success"
       },
@@ -22579,7 +22636,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "CZ",
+        "territory": "GR",
         "date": "2026-12-26",
         "status": "success"
       },
@@ -22603,7 +22660,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "JM",
+        "territory": "US",
         "date": "2026-12-26",
         "status": "success"
       },
@@ -22627,7 +22684,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "TO",
+        "territory": "IE",
         "date": "2026-12-26",
         "status": "success"
       }
