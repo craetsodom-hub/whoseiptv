@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:41:01.149Z",
+  "generatedAt": "2026-12-29T07:18:17.058Z",
   "adapters": [
     {
       "id": "bein-mena",
@@ -10,7 +10,7 @@
         "embedded-json"
       ],
       "success": true,
-      "candidates": 7
+      "candidates": 10
     },
     {
       "id": "sky-sports-uk",
@@ -30,8 +30,9 @@
         "embedded-page-state",
         "json-ld"
       ],
-      "success": true,
-      "candidates": 0
+      "success": false,
+      "candidates": 0,
+      "failure": "HTTP 403"
     },
     {
       "id": "laliga-spain",
@@ -66,16 +67,6 @@
   ],
   "events": [
     {
-      "eventId": "tsdb-2553421",
-      "sport": "rugby",
-      "competition": "English Prem Rugby",
-      "territory": "GB",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
       "eventId": "tsdb-2494177",
       "sport": "football",
       "competition": "English Premier League",
@@ -90,7 +81,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -545,8 +536,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -798,7 +790,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -1020,7 +1012,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -1060,7 +1052,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -1278,7 +1270,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -1426,16 +1418,6 @@
       "rejectionReason": "No permitted official source returned a verified event-level destination."
     },
     {
-      "eventId": "tsdb-2596994",
-      "sport": "basketball",
-      "competition": "NBA G League",
-      "territory": "US",
-      "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
-    },
-    {
       "eventId": "tsdb-2620652",
       "sport": "cricket",
       "competition": "Australian Big Bash League",
@@ -1479,13 +1461,14 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [],
       "rightsWithoutEventDestination": [],
-      "rejectionReason": "No permitted official source returned a verified event-level destination."
+      "rejectionReason": "A permitted official source failed; no event-level destination was emitted."
     },
     {
       "eventId": "tsdb-2580943",
@@ -1538,6 +1521,66 @@
       "rejectionReason": "No permitted official source returned a verified event-level destination."
     },
     {
+      "eventId": "tsdb-2580944",
+      "sport": "football",
+      "competition": "Australian A-League Women",
+      "territory": "US",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2597007",
+      "sport": "basketball",
+      "competition": "NBA G League",
+      "territory": "US",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2602135",
+      "sport": "basketball",
+      "competition": "NBA",
+      "territory": "DE",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2620654",
+      "sport": "cricket",
+      "competition": "Australian Big Bash League",
+      "territory": "AU",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2620654",
+      "sport": "cricket",
+      "competition": "Australian Big Bash League",
+      "territory": "GB",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
+      "eventId": "tsdb-2620654",
+      "sport": "cricket",
+      "competition": "Australian Big Bash League",
+      "territory": "US",
+      "sourcesAttempted": [],
+      "exactDestinations": [],
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": "No permitted official source returned a verified event-level destination."
+    },
+    {
       "eventId": "sky-Tottenham Hotspur-Brighton and Hove Albion-1798572600000",
       "sport": "football",
       "competition": "Premier League",
@@ -1552,7 +1595,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -2007,8 +2050,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -2260,7 +2304,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -2482,7 +2526,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -2522,7 +2566,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -2740,7 +2784,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -2892,7 +2936,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -3347,8 +3391,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -3600,7 +3645,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -3822,7 +3867,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -3862,7 +3907,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -4080,7 +4125,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -4232,7 +4277,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -4687,8 +4732,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -4940,7 +4986,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -5162,7 +5208,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -5202,7 +5248,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -5420,7 +5466,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -5572,7 +5618,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -6027,8 +6073,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -6280,7 +6327,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -6502,7 +6549,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -6542,7 +6589,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -6760,7 +6807,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -6912,7 +6959,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -7367,8 +7414,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -7620,7 +7668,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -7842,7 +7890,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -7882,7 +7930,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -8100,7 +8148,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -8252,7 +8300,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -8707,8 +8755,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -8960,7 +9009,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -9182,7 +9231,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -9222,7 +9271,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -9440,7 +9489,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -9592,7 +9641,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -10047,8 +10096,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -10300,7 +10350,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -10522,7 +10572,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -10562,7 +10612,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -10780,7 +10830,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -10932,7 +10982,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -11387,8 +11437,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -11640,7 +11691,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -11862,7 +11913,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -11902,7 +11953,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -12120,7 +12171,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -12272,7 +12323,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -12727,8 +12778,9 @@
             "embedded-page-state",
             "json-ld"
           ],
-          "success": true,
-          "candidates": 0
+          "success": false,
+          "candidates": 0,
+          "failure": "HTTP 403"
         }
       ],
       "exactDestinations": [
@@ -12980,7 +13032,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -13202,7 +13254,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -13242,7 +13294,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -13460,7 +13512,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -13612,14 +13664,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13665,7 +13717,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13711,7 +13763,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13727,7 +13779,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13795,7 +13847,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13831,7 +13883,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13847,7 +13899,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13863,7 +13915,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13879,7 +13931,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13900,14 +13952,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13933,7 +13985,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13949,7 +14001,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -13980,14 +14032,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14008,14 +14060,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14041,7 +14093,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14057,7 +14109,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14088,7 +14140,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4100"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14109,7 +14161,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -14379,7 +14431,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -14453,7 +14505,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -14479,7 +14531,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -14572,14 +14624,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14625,7 +14677,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14671,7 +14723,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14687,7 +14739,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14756,7 +14808,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14792,7 +14844,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14808,7 +14860,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14824,7 +14876,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14840,7 +14892,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14861,14 +14913,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14894,7 +14946,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14910,7 +14962,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14941,14 +14993,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -14969,14 +15021,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15002,7 +15054,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15018,7 +15070,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15049,7 +15101,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4600"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4300"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15070,16 +15122,18 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15117,13 +15171,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "BH",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15161,13 +15217,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "DZ",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15175,13 +15233,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "EG",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15241,13 +15301,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "IQ",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15275,13 +15337,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "JO",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15289,13 +15353,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "KW",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15303,13 +15369,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "LB",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15317,13 +15385,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "LY",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15340,16 +15410,18 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15367,13 +15439,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "OM",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15381,13 +15455,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "PS",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15414,16 +15490,18 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15440,16 +15518,18 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15467,13 +15547,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "SY",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15481,13 +15563,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "TN",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102421",
@@ -15510,13 +15594,15 @@
       "competition": "LALIGA EA SPORTS",
       "territory": "YE",
       "sourcesAttempted": [],
-      "exactDestinations": [],
-      "rightsWithoutEventDestination": [
-        [
-          "beIN Sports"
-        ]
+      "exactDestinations": [
+        {
+          "channelName": "beIN SPORTS 1",
+          "normalizedName": "beinsports1",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4400"
+        }
       ],
-      "rejectionReason": "Rights-holder information exists but no verified event-level channel destination was found."
+      "rightsWithoutEventDestination": [],
+      "rejectionReason": null
     },
     {
       "eventId": "laliga-102428",
@@ -15533,14 +15619,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15586,7 +15672,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15632,7 +15718,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15648,7 +15734,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15717,7 +15803,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15753,7 +15839,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15769,7 +15855,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15785,7 +15871,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15801,7 +15887,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15822,14 +15908,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15855,7 +15941,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15871,7 +15957,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15902,14 +15988,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15930,14 +16016,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15963,7 +16049,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -15979,7 +16065,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16010,7 +16096,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=4900"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16031,14 +16117,19 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16082,9 +16173,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16128,9 +16224,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16144,9 +16245,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16223,9 +16329,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16259,9 +16370,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16275,9 +16391,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16291,9 +16412,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16307,9 +16433,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16330,14 +16461,19 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16361,9 +16497,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16377,9 +16518,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16410,14 +16556,19 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16438,14 +16589,19 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16469,9 +16625,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16485,9 +16646,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16516,9 +16682,14 @@
       "sourcesAttempted": [],
       "exactDestinations": [
         {
+          "channelName": "beIN SPORTS 2",
+          "normalizedName": "beinsports2",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
+        },
+        {
           "channelName": "beIN SPORTS EN 2",
           "normalizedName": "beinsportsen2",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5200"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16539,14 +16710,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16592,7 +16763,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16638,7 +16809,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16654,7 +16825,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16722,7 +16893,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16758,7 +16929,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16774,7 +16945,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16790,7 +16961,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16806,7 +16977,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16827,14 +16998,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16860,7 +17031,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16876,7 +17047,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16907,14 +17078,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16935,14 +17106,14 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16968,7 +17139,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -16984,7 +17155,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -17015,7 +17186,7 @@
         {
           "channelName": "beIN SPORTS 3",
           "normalizedName": "beinsports3",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5300"
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=5000"
         }
       ],
       "rightsWithoutEventDestination": [],
@@ -17036,7 +17207,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -17312,7 +17483,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -17386,7 +17557,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -17412,7 +17583,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -17505,7 +17676,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -17776,7 +17947,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -17850,7 +18021,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -17876,7 +18047,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -17969,7 +18140,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -18239,7 +18410,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -18313,7 +18484,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -18339,7 +18510,7 @@
             "embedded-json"
           ],
           "success": true,
-          "candidates": 7
+          "candidates": 10
         }
       ],
       "exactDestinations": [],
@@ -18566,51 +18737,37 @@
     "sport": [
       {
         "sport": "basketball",
-        "total": 3,
+        "total": 4,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "sport": "cricket",
-        "total": 4,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "sport": "football",
-        "total": 1232,
+        "total": 1233,
         "attempted": 111,
-        "exactCovered": 109,
-        "coveragePercentage": 8.8
-      },
-      {
-        "sport": "rugby",
-        "total": 1,
-        "attempted": 0,
-        "exactCovered": 0,
-        "coveragePercentage": 0
+        "exactCovered": 126,
+        "coveragePercentage": 10.2
       }
     ],
     "competition": [
       {
         "competition": "Australian A-League Women",
-        "total": 2,
+        "total": 3,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
       },
       {
         "competition": "Australian Big Bash League",
-        "total": 4,
-        "attempted": 0,
-        "exactCovered": 0,
-        "coveragePercentage": 0
-      },
-      {
-        "competition": "English Prem Rugby",
-        "total": 1,
+        "total": 7,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -18626,8 +18783,8 @@
         "competition": "LALIGA EA SPORTS",
         "total": 320,
         "attempted": 50,
-        "exactCovered": 90,
-        "coveragePercentage": 28.1
+        "exactCovered": 107,
+        "coveragePercentage": 33.4
       },
       {
         "competition": "Ligue 1",
@@ -18635,6 +18792,13 @@
         "attempted": 0,
         "exactCovered": 9,
         "coveragePercentage": 100
+      },
+      {
+        "competition": "NBA",
+        "total": 1,
+        "attempted": 0,
+        "exactCovered": 0,
+        "coveragePercentage": 0
       },
       {
         "competition": "NBA G League",
@@ -18677,8 +18841,8 @@
         "territory": "AE",
         "total": 20,
         "attempted": 20,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "AO",
@@ -18703,7 +18867,7 @@
       },
       {
         "territory": "AU",
-        "total": 22,
+        "total": 23,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -18726,8 +18890,8 @@
         "territory": "BH",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "BI",
@@ -18836,7 +19000,7 @@
       },
       {
         "territory": "DE",
-        "total": 20,
+        "total": 21,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -18859,8 +19023,8 @@
         "territory": "DZ",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "EC",
@@ -18873,8 +19037,8 @@
         "territory": "EG",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "ER",
@@ -18971,8 +19135,8 @@
         "territory": "IQ",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "IS",
@@ -18992,8 +19156,8 @@
         "territory": "JO",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "KE",
@@ -19013,15 +19177,15 @@
         "territory": "KW",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "LB",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "LR",
@@ -19041,15 +19205,15 @@
         "territory": "LY",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "MA",
         "total": 20,
         "attempted": 20,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "MG",
@@ -19125,8 +19289,8 @@
         "territory": "OM",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "PE",
@@ -19139,8 +19303,8 @@
         "territory": "PS",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "PT",
@@ -19160,8 +19324,8 @@
         "territory": "QA",
         "total": 20,
         "attempted": 20,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "RW",
@@ -19174,8 +19338,8 @@
         "territory": "SA",
         "total": 20,
         "attempted": 20,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "SC",
@@ -19251,8 +19415,8 @@
         "territory": "SY",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "SZ",
@@ -19279,8 +19443,8 @@
         "territory": "TN",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "TR",
@@ -19305,7 +19469,7 @@
       },
       {
         "territory": "US",
-        "total": 24,
+        "total": 26,
         "attempted": 0,
         "exactCovered": 0,
         "coveragePercentage": 0
@@ -19328,8 +19492,8 @@
         "territory": "YE",
         "total": 20,
         "attempted": 0,
-        "exactCovered": 5,
-        "coveragePercentage": 25
+        "exactCovered": 6,
+        "coveragePercentage": 30
       },
       {
         "territory": "ZA",
@@ -20494,164 +20658,20 @@
     }
   ],
   "pipeline": {
-    "generatedAt": "2026-12-28T22:22:49.000Z",
+    "generatedAt": "2026-12-29T06:59:48.000Z",
     "scheduleMode": "priority-plus-rotating-secondary-markets",
     "requests": 72,
     "succeeded": 72,
     "failed": 0,
     "successRatio": 1,
     "minimumSuccessRatio": 0.8,
-    "detailRequests": 3,
+    "detailRequests": 4,
     "maximumDetailRequests": 12,
     "maximumArtworkRequests": 8,
     "sourceAttempts": [
       {
         "sport": "football",
         "territory": "GB",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "US",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "ES",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "FR",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "DE",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "IT",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "CI",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "US",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "ES",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "FR",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "DE",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "basketball",
-        "territory": "AR",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "tennis",
-        "territory": "GB",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "tennis",
-        "territory": "US",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "tennis",
-        "territory": "ES",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "tennis",
-        "territory": "BR",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "cricket",
-        "territory": "GB",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "cricket",
-        "territory": "IN",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "cricket",
-        "territory": "AU",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "cricket",
-        "territory": "JM",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "rugby",
-        "territory": "GB",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "rugby",
-        "territory": "FR",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "rugby",
-        "territory": "ZA",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "rugby",
-        "territory": "TO",
-        "date": "2026-12-28",
-        "status": "success"
-      },
-      {
-        "sport": "football",
-        "territory": "GB",
         "date": "2026-12-29",
         "status": "success"
       },
@@ -20687,7 +20707,7 @@
       },
       {
         "sport": "football",
-        "territory": "CI",
+        "territory": "IN",
         "date": "2026-12-29",
         "status": "success"
       },
@@ -20717,7 +20737,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "AR",
+        "territory": "GR",
         "date": "2026-12-29",
         "status": "success"
       },
@@ -20741,7 +20761,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "BR",
+        "territory": "CN",
         "date": "2026-12-29",
         "status": "success"
       },
@@ -20765,7 +20785,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "JM",
+        "territory": "US",
         "date": "2026-12-29",
         "status": "success"
       },
@@ -20789,7 +20809,7 @@
       },
       {
         "sport": "rugby",
-        "territory": "TO",
+        "territory": "IE",
         "date": "2026-12-29",
         "status": "success"
       },
@@ -20831,7 +20851,7 @@
       },
       {
         "sport": "football",
-        "territory": "CI",
+        "territory": "IN",
         "date": "2026-12-30",
         "status": "success"
       },
@@ -20861,7 +20881,7 @@
       },
       {
         "sport": "basketball",
-        "territory": "AR",
+        "territory": "GR",
         "date": "2026-12-30",
         "status": "success"
       },
@@ -20885,7 +20905,7 @@
       },
       {
         "sport": "tennis",
-        "territory": "BR",
+        "territory": "CN",
         "date": "2026-12-30",
         "status": "success"
       },
@@ -20909,7 +20929,7 @@
       },
       {
         "sport": "cricket",
-        "territory": "JM",
+        "territory": "US",
         "date": "2026-12-30",
         "status": "success"
       },
@@ -20933,8 +20953,152 @@
       },
       {
         "sport": "rugby",
-        "territory": "TO",
+        "territory": "IE",
         "date": "2026-12-30",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "GB",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "US",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "ES",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "FR",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "DE",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "IT",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "football",
+        "territory": "IN",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "US",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "ES",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "FR",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "DE",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "basketball",
+        "territory": "GR",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "tennis",
+        "territory": "GB",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "tennis",
+        "territory": "US",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "tennis",
+        "territory": "ES",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "tennis",
+        "territory": "CN",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "cricket",
+        "territory": "GB",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "cricket",
+        "territory": "IN",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "cricket",
+        "territory": "AU",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "cricket",
+        "territory": "US",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "rugby",
+        "territory": "GB",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "rugby",
+        "territory": "FR",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "rugby",
+        "territory": "ZA",
+        "date": "2026-12-31",
+        "status": "success"
+      },
+      {
+        "sport": "rugby",
+        "territory": "IE",
+        "date": "2026-12-31",
         "status": "success"
       }
     ]
