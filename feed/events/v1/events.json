@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAtEpochSeconds": 1798869672,
-  "validUntilEpochSeconds": 1798912872,
+  "generatedAtEpochSeconds": 1798897013,
+  "validUntilEpochSeconds": 1798940213,
   "events": [
     {
       "id": "sky-Manchester City-Tottenham Hotspur-1798993800000",
@@ -71,7 +71,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -111,7 +111,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -1525,21 +1525,35 @@
       "competition": "Spanish Liga ACB"
     },
     {
-      "id": "tsdb-2627872",
+      "id": "tsdb-2620657",
       "sourceIds": {
-        "thesportsdb": "2627872"
+        "thesportsdb": "2620657"
       },
-      "title": "Wellington Firebirds vs Otago Volts",
+      "title": "Sydney Thunder vs Perth Scorchers",
       "sport": "cricket",
-      "startUtcEpochSeconds": 1798859700,
+      "startUtcEpochSeconds": 1798877700,
       "status": "confirmed",
       "broadcasts": [
         {
-          "channelName": "TVNZ+",
-          "originalChannelName": "TVNZ+",
-          "channelId": "territory:nz|tvnz+|",
+          "channelName": "FOX Cricket",
+          "originalChannelName": "FOX Cricket",
+          "channelId": "territory:au|fox cricket|",
           "aliases": [],
-          "territory": "NZ",
+          "territory": "AU",
+          "confirmed": true,
+          "sourceType": "source-event",
+          "matchingMethod": "source-event-id",
+          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
+          "verifiedAt": "2027-01-02",
+          "exclusive": false,
+          "destinationPrecision": "channel"
+        },
+        {
+          "channelName": "Sky Sports Cricket",
+          "originalChannelName": "Sky Sports Cricket",
+          "channelId": "territory:gb|sky sports cricket|",
+          "aliases": [],
+          "territory": "GB",
           "confirmed": true,
           "sourceType": "source-event",
           "matchingMethod": "source-event-id",
@@ -1550,20 +1564,20 @@
         }
       ],
       "homeTeam": {
-        "name": "Wellington Firebirds",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/ep5kr31705391899.png",
+        "name": "Sydney Thunder",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/t0tooq1492606384.png",
         "sourceIds": {
-          "thesportsdb": "144881"
+          "thesportsdb": "135755"
         }
       },
       "awayTeam": {
-        "name": "Otago Volts",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/am7ce21705391910.png",
+        "name": "Perth Scorchers",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/ithlp51546681732.png",
         "sourceIds": {
-          "thesportsdb": "144880"
+          "thesportsdb": "135753"
         }
       },
-      "competition": "New Zealand Super Smash"
+      "competition": "Australian Big Bash League"
     },
     {
       "id": "tsdb-2550156",
@@ -1679,7 +1693,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -1721,7 +1735,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -3152,34 +3166,25 @@
       "competition": "NBA"
     },
     {
-      "id": "tsdb-2620657",
+      "id": "tsdb-2620658",
       "sourceIds": {
-        "thesportsdb": "2620657"
+        "thesportsdb": "2620658"
       },
-      "title": "Sydney Thunder vs Perth Scorchers",
+      "title": "Sydney Sixers vs Adelaide Strikers",
       "sport": "cricket",
-      "startUtcEpochSeconds": 1798877700,
+      "startUtcEpochSeconds": 1798964100,
       "status": "confirmed",
       "broadcasts": [
         {
-          "channelName": "FOX Cricket",
-          "originalChannelName": "FOX Cricket",
-          "channelId": "territory:au|fox cricket|",
-          "aliases": [],
-          "territory": "AU",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2027-01-02",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        },
-        {
-          "channelName": "Sky Sports Cricket",
-          "originalChannelName": "Sky Sports Cricket",
-          "channelId": "territory:gb|sky sports cricket|",
-          "aliases": [],
+          "channelName": "Sky Sports+",
+          "originalChannelName": "Sky Sports+",
+          "channelId": "territory:gb|sky sports+|",
+          "aliases": [
+            "Sky Sports+ UK",
+            "UK Sky Sports+",
+            "Sky Sports+ HD",
+            "Sky Sports+ FHD"
+          ],
           "territory": "GB",
           "confirmed": true,
           "sourceType": "source-event",
@@ -3191,17 +3196,17 @@
         }
       ],
       "homeTeam": {
-        "name": "Sydney Thunder",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/t0tooq1492606384.png",
+        "name": "Sydney Sixers",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/jtkm601492607206.png",
         "sourceIds": {
-          "thesportsdb": "135755"
+          "thesportsdb": "135754"
         }
       },
       "awayTeam": {
-        "name": "Perth Scorchers",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/ithlp51546681732.png",
+        "name": "Adelaide Strikers",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/c36k301492606884.png",
         "sourceIds": {
-          "thesportsdb": "135753"
+          "thesportsdb": "135748"
         }
       },
       "competition": "Australian Big Bash League"
@@ -3291,9 +3296,9 @@
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "bein-epg-title-competition-programme-window",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=600",
-          "verifiedAt": "2027-01-02T06:01:12.000Z",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300",
+          "verifiedAt": "2027-01-02T13:36:53.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -3427,7 +3432,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "service",
           "rightsHolder": "DAZN",
@@ -4031,40 +4036,21 @@
       "competition": "NCAA Division I Basketball Mens"
     },
     {
-      "id": "tsdb-2620658",
+      "id": "tsdb-2623120",
       "sourceIds": {
-        "thesportsdb": "2620658"
+        "thesportsdb": "2623120"
       },
-      "title": "Sydney Sixers vs Adelaide Strikers",
+      "title": "Australia Cricket vs New Zealand Cricket",
       "sport": "cricket",
-      "startUtcEpochSeconds": 1798964100,
+      "startUtcEpochSeconds": 1799019000,
       "status": "confirmed",
       "broadcasts": [
         {
-          "channelName": "Sky Sports+",
-          "originalChannelName": "Sky Sports+",
-          "channelId": "territory:gb|sky sports+|",
-          "aliases": [
-            "Sky Sports+ UK",
-            "UK Sky Sports+",
-            "Sky Sports+ HD",
-            "Sky Sports+ FHD"
-          ],
-          "territory": "GB",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2027-01-02",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        },
-        {
-          "channelName": "Sky Sport 2 NZ",
-          "originalChannelName": "Sky Sport 2 NZ",
-          "channelId": "territory:nz|sky sport 2 nz|",
+          "channelName": "FOX Cricket",
+          "originalChannelName": "FOX Cricket",
+          "channelId": "territory:au|fox cricket|",
           "aliases": [],
-          "territory": "NZ",
+          "territory": "AU",
           "confirmed": true,
           "sourceType": "source-event",
           "matchingMethod": "source-event-id",
@@ -4075,20 +4061,20 @@
         }
       ],
       "homeTeam": {
-        "name": "Sydney Sixers",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/jtkm601492607206.png",
+        "name": "Australia Cricket",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/zvm8581646775132.png",
         "sourceIds": {
-          "thesportsdb": "135754"
+          "thesportsdb": "137146"
         }
       },
       "awayTeam": {
-        "name": "Adelaide Strikers",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/c36k301492606884.png",
+        "name": "New Zealand Cricket",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/1yyh9s1646775166.png",
         "sourceIds": {
-          "thesportsdb": "135748"
+          "thesportsdb": "137145"
         }
       },
-      "competition": "Australian Big Bash League"
+      "competition": "ICC World Test Championship"
     },
     {
       "id": "sky-Sunderland-Liverpool-1799180100000",
@@ -4158,7 +4144,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -5588,19 +5574,19 @@
       "competition": "Spanish Liga ACB"
     },
     {
-      "id": "tsdb-2623120",
+      "id": "tsdb-2620659",
       "sourceIds": {
-        "thesportsdb": "2623120"
+        "thesportsdb": "2620659"
       },
-      "title": "Australia Cricket vs New Zealand Cricket",
+      "title": "Melbourne Stars vs Melbourne Renegades",
       "sport": "cricket",
-      "startUtcEpochSeconds": 1799019000,
+      "startUtcEpochSeconds": 1799046300,
       "status": "confirmed",
       "broadcasts": [
         {
-          "channelName": "FOX Cricket",
-          "originalChannelName": "FOX Cricket",
-          "channelId": "territory:au|fox cricket|",
+          "channelName": "7mate NSW",
+          "originalChannelName": "7mate NSW",
+          "channelId": "territory:au|7mate nsw|",
           "aliases": [],
           "territory": "AU",
           "confirmed": true,
@@ -5613,20 +5599,20 @@
         }
       ],
       "homeTeam": {
-        "name": "Australia Cricket",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/zvm8581646775132.png",
+        "name": "Melbourne Stars",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/l0t7v31715269757.png",
         "sourceIds": {
-          "thesportsdb": "137146"
+          "thesportsdb": "135752"
         }
       },
       "awayTeam": {
-        "name": "New Zealand Cricket",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/1yyh9s1646775166.png",
+        "name": "Melbourne Renegades",
+        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/fy0wik1492607045.png",
         "sourceIds": {
-          "thesportsdb": "137145"
+          "thesportsdb": "135751"
         }
       },
-      "competition": "ICC World Test Championship"
+      "competition": "Australian Big Bash League"
     },
     {
       "id": "sky-Leeds United-Manchester City-1799266500000",
@@ -5696,7 +5682,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -7126,47 +7112,6 @@
       "competition": "NBA"
     },
     {
-      "id": "tsdb-2627875",
-      "sourceIds": {
-        "thesportsdb": "2627875"
-      },
-      "title": "Canterbury Kings vs Otago Volts",
-      "sport": "cricket",
-      "startUtcEpochSeconds": 1799037900,
-      "status": "confirmed",
-      "broadcasts": [
-        {
-          "channelName": "TVNZ+",
-          "originalChannelName": "TVNZ+",
-          "channelId": "territory:nz|tvnz+|",
-          "aliases": [],
-          "territory": "NZ",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2027-01-02",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        }
-      ],
-      "homeTeam": {
-        "name": "Canterbury Kings",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/uex7eq1705391931.png",
-        "sourceIds": {
-          "thesportsdb": "144877"
-        }
-      },
-      "awayTeam": {
-        "name": "Otago Volts",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/am7ce21705391910.png",
-        "sourceIds": {
-          "thesportsdb": "144880"
-        }
-      },
-      "competition": "New Zealand Super Smash"
-    },
-    {
       "id": "sky-Arsenal-Brentford-1799177400000",
       "title": "Arsenal vs Brentford",
       "sport": "football",
@@ -7234,7 +7179,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -8664,47 +8609,6 @@
       "competition": "Spanish Liga ACB"
     },
     {
-      "id": "tsdb-2620659",
-      "sourceIds": {
-        "thesportsdb": "2620659"
-      },
-      "title": "Melbourne Stars vs Melbourne Renegades",
-      "sport": "cricket",
-      "startUtcEpochSeconds": 1799046300,
-      "status": "confirmed",
-      "broadcasts": [
-        {
-          "channelName": "7mate NSW",
-          "originalChannelName": "7mate NSW",
-          "channelId": "territory:au|7mate nsw|",
-          "aliases": [],
-          "territory": "AU",
-          "confirmed": true,
-          "sourceType": "source-event",
-          "matchingMethod": "source-event-id",
-          "sourceUrl": "https://www.thesportsdb.com/api/v1/json/123/eventstv.php",
-          "verifiedAt": "2027-01-02",
-          "exclusive": false,
-          "destinationPrecision": "channel"
-        }
-      ],
-      "homeTeam": {
-        "name": "Melbourne Stars",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/l0t7v31715269757.png",
-        "sourceIds": {
-          "thesportsdb": "135752"
-        }
-      },
-      "awayTeam": {
-        "name": "Melbourne Renegades",
-        "badgeUrl": "https://r2.thesportsdb.com/images/media/team/badge/fy0wik1492607045.png",
-        "sourceIds": {
-          "thesportsdb": "135751"
-        }
-      },
-      "competition": "Australian Big Bash League"
-    },
-    {
       "id": "sky-Crystal Palace-Chelsea-1799263800000",
       "title": "Crystal Palace vs Chelsea",
       "sport": "football",
@@ -8772,7 +8676,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -10222,7 +10126,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -11678,7 +11582,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -11718,7 +11622,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -13152,7 +13056,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -14571,7 +14475,7 @@
           "matchingMethod": "official-match-id",
           "sourceUrl": "https://ma-api.ligue1.fr/championship-match/l1_championship_match_73949",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Ligue 1+"
@@ -14651,7 +14555,7 @@
           "matchingMethod": "official-match-id",
           "sourceUrl": "https://ma-api.ligue1.fr/championship-match/l1_championship_match_73947",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Ligue 1+"
@@ -14767,7 +14671,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -16217,7 +16121,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -17672,7 +17576,7 @@
           "matchingMethod": "sky-fixture-row-teams-london-kickoff",
           "sourceUrl": "https://www.skysports.com/watch/football-on-sky/competitions/premier-league",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -19091,7 +18995,7 @@
           "matchingMethod": "official-match-id",
           "sourceUrl": "https://ma-api.ligue1.fr/championship-match/l1_championship_match_73951",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Ligue 1+"
@@ -19171,7 +19075,7 @@
           "matchingMethod": "official-match-id",
           "sourceUrl": "https://ma-api.ligue1.fr/championship-match/l1_championship_match_73952",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Ligue 1+"
@@ -19251,7 +19155,7 @@
           "matchingMethod": "official-match-id",
           "sourceUrl": "https://ma-api.ligue1.fr/championship-match/l1_championship_match_73954",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Ligue 1+"
@@ -19331,7 +19235,7 @@
           "matchingMethod": "official-match-id",
           "sourceUrl": "https://ma-api.ligue1.fr/championship-match/l1_championship_match_73955",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Ligue 1+"
@@ -19411,7 +19315,7 @@
           "matchingMethod": "official-match-id",
           "sourceUrl": "https://ma-api.ligue1.fr/championship-match/l1_championship_match_73948",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Ligue 1+"
@@ -19491,7 +19395,7 @@
           "matchingMethod": "official-match-id",
           "sourceUrl": "https://ma-api.ligue1.fr/championship-match/l1_championship_match_73953",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Ligue 1+"
@@ -19579,7 +19483,7 @@
           "matchingMethod": "official-match-id",
           "sourceUrl": "https://ma-api.ligue1.fr/championship-match/l1_championship_match_73950",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Ligue 1+",
@@ -19701,9 +19605,9 @@
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "bein-epg-title-competition-programme-window",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1300",
-          "verifiedAt": "2027-01-02T06:01:12.000Z",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1000",
+          "verifiedAt": "2027-01-02T13:36:53.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -19834,7 +19738,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Movistar Plus+"
@@ -20032,9 +19936,9 @@
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "bein-epg-title-competition-programme-window",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1300",
-          "verifiedAt": "2027-01-02T06:01:12.000Z",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1000",
+          "verifiedAt": "2027-01-02T13:36:53.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -20070,7 +19974,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Movistar Plus+"
@@ -20121,7 +20025,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Orange"
@@ -20499,9 +20403,9 @@
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "bein-epg-title-competition-programme-window",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=300",
-          "verifiedAt": "2027-01-02T06:01:12.000Z",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=0",
+          "verifiedAt": "2027-01-02T13:36:53.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -20635,7 +20539,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "service",
           "rightsHolder": "DAZN"
@@ -21215,9 +21119,9 @@
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "bein-epg-title-competition-programme-window",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=500",
-          "verifiedAt": "2027-01-02T06:01:12.000Z",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=200",
+          "verifiedAt": "2027-01-02T13:36:53.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -21348,7 +21252,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Movistar Plus+"
@@ -21928,9 +21832,9 @@
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "bein-epg-title-competition-programme-window",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1200",
-          "verifiedAt": "2027-01-02T06:01:12.000Z",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=900",
+          "verifiedAt": "2027-01-02T13:36:53.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -22061,7 +21965,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Movistar Plus+"
@@ -22641,9 +22545,9 @@
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "bein-epg-title-competition-programme-window",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1400",
-          "verifiedAt": "2027-01-02T06:01:12.000Z",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=1100",
+          "verifiedAt": "2027-01-02T13:36:53.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -22777,7 +22681,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "service",
           "rightsHolder": "DAZN"
@@ -23452,7 +23356,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "DAZN"
@@ -23637,7 +23541,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Movistar Plus+"
@@ -24141,7 +24045,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "channel",
           "rightsHolder": "Movistar Plus+"
@@ -24726,9 +24630,9 @@
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "bein-epg-title-competition-programme-window",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=2500",
-          "verifiedAt": "2027-01-02T06:01:12.000Z",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=2200",
+          "verifiedAt": "2027-01-02T13:36:53.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -24862,7 +24766,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "service",
           "rightsHolder": "DAZN"
@@ -25060,9 +24964,9 @@
           "confirmed": true,
           "sourceType": "official-broadcaster-schedule",
           "matchingMethod": "bein-epg-title-competition-programme-window",
-          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=2500",
-          "verifiedAt": "2027-01-02T06:01:12.000Z",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "sourceUrl": "https://www.beinsports.com/api/opta/tv-event?region=en-mena&limit=100&offset=2200",
+          "verifiedAt": "2027-01-02T13:36:53.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationType": "linear",
           "destinationPrecision": "channel",
@@ -25974,7 +25878,7 @@
           "matchingMethod": "embedded-match-object",
           "sourceUrl": "https://www.laliga.com/laliga-easports/resultados",
           "verifiedAt": "2027-01-02",
-          "checkedAt": "2027-01-02T06:01:12.000Z",
+          "checkedAt": "2027-01-02T13:36:53.000Z",
           "exclusive": false,
           "destinationPrecision": "service",
           "rightsHolder": "DAZN"
